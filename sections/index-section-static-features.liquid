@@ -1,0 +1,67 @@
+<section id="static-feat" style="background-color:{{ section.settings.background_color }}; color: {{ section.settings.text_color }};">
+  <div class="custom-container">
+    <div id="slick-static-feat">
+      {% for block in section.blocks %}
+      <div class="items">
+        {% if block.settings.icon != blank %}
+        <div class="icon">
+          <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.icon | image_url }}">  
+        </div>
+        {% endif %}
+        {% if block.settings.text != blank or block.settings.desc %}
+        <div class="text">
+          <h6>{{ block.settings.text }}</h6>
+          <p>{{ block.settings.desc }}</p>
+        </div>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Static Features",
+  "settings": [
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Image"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "content",
+      "name": "Static text block",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Static Features"
+    }
+  ]
+}
+{% endschema %}

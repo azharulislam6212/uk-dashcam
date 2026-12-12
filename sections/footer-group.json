@@ -1,0 +1,82 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "contact_info_NPXRiV": {
+          "type": "contact_info",
+          "settings": {
+            "logo": "shopify://shop_images/DashVision_750_x_450px_9d7f57fd-9ff5-441f-8f24-2b7ae306cd25.png",
+            "link_text_1": "",
+            "link_text_2": "",
+            "info_text": "<p>Business Address:DashVision, 124 City Road, London, EC1V 2NX, United Kingdom</p><p>Email Address: <a href=\"mailto:support@dashvision.co.uk\" title=\"mailto:support@dashvision.co.uk\">support@dashvision.co.uk</a></p>"
+          }
+        },
+        "links_ArATK7": {
+          "type": "links",
+          "settings": {
+            "menu": "shop-now",
+            "show_menu_title": true
+          }
+        },
+        "links_W7eYYq": {
+          "type": "links",
+          "settings": {
+            "menu": "quick-links",
+            "show_menu_title": true
+          }
+        },
+        "links": {
+          "type": "links",
+          "settings": {
+            "menu": "legal-policy-ireland",
+            "show_menu_title": true
+          }
+        },
+        "newsletter": {
+          "type": "newsletter",
+          "settings": {
+            "image_width": 150,
+            "heading_size": "h3",
+            "title": "Subscribe to DashVision Newsletter for Exclusive Updates on Products & Offers",
+            "content": "<p>By signing up you're agreeing to our terms and conditions</p>"
+          }
+        }
+      },
+      "block_order": [
+        "contact_info_NPXRiV",
+        "links_ArATK7",
+        "links_W7eYYq",
+        "links",
+        "newsletter"
+      ],
+      "settings": {
+        "bg_color": "",
+        "text_color": "",
+        "btm_bg_color": "",
+        "btm_text_color": "",
+        "show_social_media": false,
+        "link_1": "#",
+        "link_2": "#",
+        "link_3": "#",
+        "link_4": "",
+        "copy_right_text": "",
+        "show_payment_icons": true
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

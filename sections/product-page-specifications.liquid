@@ -1,0 +1,83 @@
+<!-- Dashcam Features -->
+<section id="specification" style="background-color:{{ section.settings.section_bg_color }};color: {{ section.settings.section_text_color }}">
+  <div class="custom-container">
+    <div class="title-area">
+      {% if section.settings.section_title != blank %}<h2 class="heading gradient-text">{{ section.settings.section_title }}</h2>{% endif %}
+      {% if section.settings.section_des != blank %}<p>{{ section.settings.section_des }}</p>{% endif %}
+    </div>
+    <div class="custom-row">
+    {% for block in section.blocks %}
+    <div class="custom-col-4">
+      <div class="content">
+        {% if block.settings.spec_count != blank %}
+            <div class="count">{{ block.settings.spec_count}}</div>
+        {% endif %}
+        {% if block.settings.spec_title != blank %}
+        <h2 class="heading">{{ block.settings.spec_title}}</h2>
+        {% endif %}
+        {% if block.settings.spec_text != blank %}
+        <div class="spec-text">{{ block.settings.spec_text}}</div>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Specification",
+  "settings": [
+    {
+      "type": "color",
+      "id": "section_bg_color",
+      "label": "Section Background color"
+    },
+    {
+      "type": "color",
+      "id": "section_text_color",
+      "label": "Section text color"
+    },
+    {
+      "type": "text",
+      "id": "section_title",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "section_des",
+      "label": "Description"
+    }
+  ],
+  "blocks":[
+    {
+      "type": "need_block",
+      "name": "Specification Block",
+      "settings": [
+        {
+          "type": "text",
+          "id": "spec_count",
+          "label": "Block Count"
+        },
+        {
+          "type": "text",
+          "id": "spec_title",
+          "label": "Block Title"
+        },
+        {
+          "type": "text",
+          "id": "spec_text",
+          "label": "Block Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Specification"
+    }
+  ]
+}
+{% endschema %}
+

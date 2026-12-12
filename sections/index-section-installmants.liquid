@@ -1,0 +1,198 @@
+
+<!-- Installments -->
+<section id="installments">
+  <div class="custom-container">
+    <div class="custom-row">
+      <div class="custom-col-6">
+        <div class="installment-blk" style="background-image: url('{{ section.settings.background_1 | image_url }}');">
+          <div class="content" style="color: {{ section.settings.text_color_1 }}">
+            {% if section.settings.content_1 != blank %}
+              <h2 class="heading">{{ section.settings.content_1 }}</h2>
+            {% endif %}
+            <ul class="payment-logo-holdre">
+              {% if section.settings.blk_icon_1 != blank %}
+              <li style="background-color: {{ section.settings.blk_icon_bg_1 }}; border-color: {{ section.settings.blk_icon_border_1 }};">
+                <img src="{{ section.settings.blk_icon_1 | image_url }}">
+              </li>
+              {% endif %}
+              {% if section.settings.blk_icon_2 != blank %}
+              <li style="background-color: {{ section.settings.blk_icon_bg_2 }}; border-color: {{ section.settings.blk_icon_border_2 }};">
+                <img src="{{ section.settings.blk_icon_2 | image_url }}">
+              </li>
+              {% endif %}
+              {% if section.settings.blk_icon_3 != blank %}
+              <li style="background-color: {{ section.settings.blk_icon_bg_3 }}; border-color: {{ section.settings.blk_icon_border_3 }};">
+                <img src="{{ section.settings.blk_icon_3 | image_url }}">
+              </li>
+              {% endif %}
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="custom-col-6">
+        <div class="installment-blk blk-2" style="background-image: url('{{ section.settings.background_2 | image_url }}');">
+          <div class="content" style="color: {{ section.settings.text_color_2 }}">
+            <ul class="dashcam-icon">
+              {% if section.settings.blk_icon_4 != blank %}
+              <li>
+                <img src="{{ section.settings.blk_icon_4 | image_url }}">
+              </li>
+              {% endif %}
+              {% if section.settings.blk_icon_5 != blank %}
+              <li>
+                <img src="{{ section.settings.blk_icon_5 | image_url }}">
+              </li>
+              {% endif %}
+              {% if section.settings.blk_icon_6 != blank %}
+              <li>
+                <img src="{{ section.settings.blk_icon_6 | image_url }}">
+              </li>
+              {% endif %}
+            </ul>
+            {% if section.settings.content_2 != blank %}
+              <h2 class="heading">{{ section.settings.content_2 }}</h2>
+            {% endif %}
+            {% if section.settings.support_text != blank %}
+              <a href="{{ section.settings.support_link }}" class="btn" style="background-color: {{ section.settings.btn_bg }}; color: {{ section.settings.btn_text_color }};">{{ section.settings.support_text }}</a>
+            {% endif %}
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+{% schema %}
+{
+  "name": "Custom Support",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Installment Block"
+    },
+    {
+      "type" : "image_picker",
+      "id" : "background_1",
+      "label": "Add Block Background Image"
+    },
+    {
+      "type": "color",
+      "id": "text_color_1",
+      "label": "Block text color"
+    },
+    {
+      "type": "text",
+      "id": "content_1",
+      "label": "Content"
+    },
+    {
+      "type": "color",
+      "id": "blk_icon_bg_1",
+      "label": "Klarna Block Background color"
+    },
+    {
+      "type": "color",
+      "id": "blk_icon_border_1",
+      "label": "Klarna Block border color"
+    },
+    {
+      "type" : "image_picker",
+      "id" : "blk_icon_1",
+      "label": "Add Klarna Icon"
+    },
+    {
+      "type": "color",
+      "id": "blk_icon_bg_2",
+      "label": "ClearPay Block Background color"
+    },
+    {
+      "type": "color",
+      "id": "blk_icon_border_2",
+      "label": "ClearPay Block border color"
+    },
+    {
+      "type" : "image_picker",
+      "id" : "blk_icon_2",
+      "label": "Add ClearPay Icon"
+    },
+    {
+      "type": "color",
+      "id": "blk_icon_bg_3",
+      "label": "LayBuy Block Background color"
+    },
+    {
+      "type": "color",
+      "id": "blk_icon_border_3",
+      "label": "LayBuy Block border color"
+    },
+    {
+      "type" : "image_picker",
+      "id" : "blk_icon_3",
+      "label": "Add Paypal Icon"
+    },
+    {
+      "type": "header",
+      "content": "Help Block"
+    },
+    {
+      "type" : "image_picker",
+      "id" : "background_2",
+      "label": "Add Block Background Image"
+    },
+    {
+      "type": "color",
+      "id": "text_color_2",
+      "label": "Block text color"
+    },
+    {
+      "type": "text",
+      "id": "content_2",
+      "label": "Content"
+    },
+    {
+      "type" : "image_picker",
+      "id" : "blk_icon_4",
+      "label": "Add Icon"
+    },
+    {
+      "type" : "image_picker",
+      "id" : "blk_icon_5",
+      "label": "Add Icon"
+    },
+    {
+      "type" : "image_picker",
+      "id" : "blk_icon_6",
+      "label": "Add Icon"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Button Background color"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Button text color"
+    },
+    {
+      "type": "text",
+      "id": "support_text",
+      "label": "Choose Support Text"
+    },
+    {
+      "type": "url",
+      "id": "support_link",
+      "label": "Choose Support Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Support"
+    }
+  ]
+}
+{% endschema %}
+

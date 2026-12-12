@@ -1,0 +1,104 @@
+<section id="needed" style="background-color:{{ section.settings.section_bg_color }};color: {{ section.settings.section_text_color }}">
+  <div class="custom-container">
+    <div class="title-area">
+      {% if section.settings.section_title != blank %}<h2 class="heading gradient-text">{{ section.settings.section_title }}</h2>{% endif %}
+      {% if section.settings.section_des != blank %}<p>{{ section.settings.section_des }}</p>{% endif %}
+    </div>
+    <div id="slick-needed">
+      {% for block in section.blocks %}
+      <div class="items">
+        <div class="need-card" style="background-color:{{ block.settings.feat_blk_bg_color }};color: {{ block.settings.feat_blk_text_color }}; border-color: {{ block.settings.feat_blk_border_color }}">
+          {% if block.settings.feat_count != blank %}
+          <span class="count">{{ block.settings.feat_count }}</span>
+          {% endif %}
+          {% if block.settings.feat_icon != blank %}
+            <img src="{{ block.settings.feat_icon | image_url }}">
+          {% endif %}
+          <div class="text">
+            {% if block.settings.feat_desc != blank %}
+              {{ block.settings.feat_desc }}
+            {% endif %}
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Custom Why Needed",
+  "settings": [
+    {
+      "type": "color",
+      "id": "section_bg_color",
+      "label": "Section Background color"
+    },
+    {
+      "type": "color",
+      "id": "section_text_color",
+      "label": "Section text color"
+    },
+    {
+      "type": "text",
+      "id": "section_subtitle",
+      "label": "Subheading"
+    },
+    {
+      "type": "text",
+      "id": "section_title",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "section_des",
+      "label": "Description"
+    }
+  ],
+  "blocks":[
+    {
+      "type": "need_block",
+      "name": "Why Needed Block",
+      "settings": [
+        {
+          "type": "color",
+          "id": "feat_blk_bg_color",
+          "label": "Why Needed Block Background Color"
+        },
+        {
+          "type": "color",
+          "id": "feat_blk_text_color",
+          "label": "Why Needed Block Text Color"
+        },
+        {
+          "type": "color",
+          "id": "feat_blk_border_color",
+          "label": "Why Needed Block Border Color"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon",
+          "label": "Why Needed Block Icon"
+        },
+        {
+          "type": "text",
+          "id": "feat_count",
+          "label": "Why Needed Block Count"
+        },
+        {
+          "type": "richtext",
+          "id": "feat_desc",
+          "label": "Why Needed Block Content"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Why Needed"
+    }
+  ]
+}
+{% endschema %}
+

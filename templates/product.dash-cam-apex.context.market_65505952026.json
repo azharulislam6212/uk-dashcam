@@ -1,0 +1,41 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.dash-cam-apex.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "methods_XGKNX3": {
+          "disabled": true,
+          "settings": {}
+        },
+        "caption_qPMeWA": {
+          "settings": {
+            "caption_2": "INCLUDES FREE 64GB SD CARD (WORTH €14.99)"
+          }
+        }
+      }
+    },
+    "product_page_static_features_MLjWED": {
+      "settings": {},
+      "blocks": {
+        "content_GAKc4f": {
+          "settings": {
+            "text": "FREE EXPRESS DELIVERY"
+          }
+        }
+      }
+    }
+  }
+}

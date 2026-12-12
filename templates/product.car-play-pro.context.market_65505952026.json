@@ -1,0 +1,56 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.car-play-pro.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "caption_JHkjnn": {
+          "settings": {
+            "caption_1": "BEST SELLER"
+          }
+        },
+        "methods_XGKNX3": {
+          "disabled": false,
+          "settings": {
+            "clearpay_text": "or 4 interest-free payments of €21.24 with"
+          }
+        },
+        "clearpay_on_site_messaging_payments_messaging_4hqRQT": {
+          "disabled": false,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "caption_JHkjnn",
+        "rating",
+        "methods_XGKNX3",
+        "clearpay_on_site_messaging_payments_messaging_4hqRQT",
+        "text_FQKenD",
+        "variant_picker",
+        "description",
+        "payment_terms",
+        "separator",
+        "buy_buttons",
+        "quantity_selector",
+        "features_mxUqy8"
+      ]
+    }
+  }
+}

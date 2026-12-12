@@ -1,0 +1,44 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "page.user-guide.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "innerpage_comparison_RUn4rL": {
+      "settings": {},
+      "blocks": {
+        "product_block_BnmVXV": {
+          "settings": {
+            "old_price": "£139.99",
+            "sale_price": "£69.99",
+            "feat_text_13": "Up to 29%"
+          }
+        },
+        "product_block_iA9ttg": {
+          "settings": {
+            "feat_text_13": "Up to 29%"
+          }
+        },
+        "product_block_C4yQLE": {
+          "settings": {
+            "feat_text_13": "Up to 29%"
+          }
+        },
+        "product_block_AV6ehQ": {
+          "settings": {
+            "feat_text_13": "Up to 29%"
+          }
+        }
+      }
+    }
+  }
+}

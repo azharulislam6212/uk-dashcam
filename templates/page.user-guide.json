@@ -1,0 +1,393 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_width": "80ch"
+      }
+    },
+    "innerpage_banner_iPgnyF": {
+      "type": "innerpage-banner",
+      "settings": {
+        "background": "shopify://shop_images/main_buyer_bg.jpg",
+        "text_color": "#ffffff",
+        "title": "Buying Guide",
+        "description": "<p>Discover the top dash cameras ranked by screen resolution, night vision, GPS, WiFi functionality, and more! This guide makes it easy to compare models, helping you find the perfect dash camera to meet your needs and enhance your road safety.</p>",
+        "image": "shopify://shop_images/main_buyer_vector.png",
+        "image_mob": "shopify://shop_images/main_buyer_vector.png"
+      }
+    },
+    "innerpage_faqs_dAhaA3": {
+      "type": "innerpage-faqs",
+      "blocks": {
+        "need_block_piyCRg": {
+          "type": "need_block",
+          "settings": {
+            "question": "CAMERA QUALITY",
+            "answer": "When choosing a dash camera, the quality of the footage is paramount. Look for models that offer high resolution, such as 1080p or 4K, to ensure clear and detailed recordings. Consider cameras with HDR or WDR technology for better performance in varying light conditions.",
+            "answer_color": "#1a1a1a"
+          }
+        },
+        "need_block_3eYREa": {
+          "type": "need_block",
+          "settings": {
+            "question": "NIGHT VISION",
+            "answer": "A dash camera with good night vision capabilities is essential for recording clear footage in low-light conditions. Look for features like infrared LEDs, low-light sensors, and enhanced image processing to ensure that your camera can capture clear videos at night.",
+            "answer_color": ""
+          }
+        },
+        "need_block_zB3F4h": {
+          "type": "need_block",
+          "settings": {
+            "question": "WI-FI CONNECTIVITY",
+            "answer": "WiFi functionality allows you to connect your dash camera to your smartphone or tablet. This makes viewing, downloading, and sharing recordings convenient without needing to remove the SD card. Our models with WiFi support offer user-friendly apps and interfaces for hassle-free connectivity.",
+            "answer_color": ""
+          }
+        },
+        "need_block_3HBMGR": {
+          "type": "need_block",
+          "settings": {
+            "question": "G-SENSOR",
+            "answer": "A G-sensor in our dash cameras detects sudden movements or impacts, automatically saving the footage surrounding the event to prevent it from being overwritten. This feature is crucial for preserving important recordings during accidents or sudden stops.",
+            "answer_color": ""
+          }
+        },
+        "need_block_TQFQzY": {
+          "type": "need_block",
+          "settings": {
+            "question": "STORAGE CAPACITY",
+            "answer": "Consider the maximum memory card capacity supported by the dash camera. Our models support high-capacity memory cards, up to 128GB, allowing for extensive recording times without the need to frequently delete old footage.",
+            "answer_color": ""
+          }
+        },
+        "need_block_yPi6f8": {
+          "type": "need_block",
+          "settings": {
+            "question": "ADDITIONAL FEATURES",
+            "answer": "Explore additional features that enhance the functionality of our dash cameras, such as audio recording,  mounting options, parking mode, motion detection, and waterproof rear cameras. These features add convenience, improve security, and provide comprehensive protection for your vehicle.",
+            "answer_color": ""
+          }
+        },
+        "need_block_bhwfXi": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "question": "test 1",
+            "answer": "test 3",
+            "answer_color": ""
+          }
+        },
+        "need_block_hi7qQb": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "question": "test 2",
+            "answer": "test",
+            "answer_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "need_block_piyCRg",
+        "need_block_3eYREa",
+        "need_block_zB3F4h",
+        "need_block_3HBMGR",
+        "need_block_TQFQzY",
+        "need_block_yPi6f8",
+        "need_block_bhwfXi",
+        "need_block_hi7qQb"
+      ],
+      "settings": {
+        "section_title": "FEATURES TO LOOK OUT FOR!",
+        "section_des": ""
+      }
+    },
+    "innerpage_comparison_RUn4rL": {
+      "type": "innerpage-comparison",
+      "blocks": {
+        "product_block_AV6ehQ": {
+          "type": "product_block",
+          "settings": {
+            "product_image": "shopify://shop_images/Dashcam_Pro_New.png",
+            "product_title": "Dash Cam Pro (Front + Rear)",
+            "product_desc": "Everyday drivers who want simple front and rear recording",
+            "star_image1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_count": "(4.79) | 372",
+            "old_price": "£119.99",
+            "sale_price": "£59.99",
+            "btn_text": "SHOP NOW",
+            "btn_url": "shopify://products/dash-cam-pro",
+            "feat_icon_1": "shopify://shop_images/Untitled_design_-_2024-06-15T185012.279.png",
+            "feat_text_1": "The road ahead and behind you",
+            "feat_icon_2": "shopify://shop_images/na.png",
+            "feat_text_2": "",
+            "feat_icon_3": "shopify://shop_images/3_5d2fa5b6-d08b-4cd3-8144-55f9b7811211.png",
+            "feat_text_3": "1920x1080p",
+            "feat_icon_4": "shopify://shop_images/4_7213d377-7496-4c23-87b0-ac9f8d810f38.png",
+            "feat_text_4": "Supported",
+            "feat_icon_5": "shopify://shop_images/5_7f18e9d5-d564-4631-aea4-d89da532a852.png",
+            "feat_text_5": "Suction Mount",
+            "feat_icon_6": "shopify://shop_images/na_99bd57ed-bd03-4bf8-ba2c-76ca53d38db8.png",
+            "feat_text_6": "",
+            "feat_icon_7": "shopify://shop_images/Untitled_design_-_2024-06-15T192127.652.png",
+            "feat_text_7": "Supported",
+            "feat_icon_8": "shopify://shop_images/7_63ebdc68-2796-48a3-82c8-1bf96e50ca61.png",
+            "feat_text_8": "Supported with Hardwire Kit",
+            "feat_icon_9": "shopify://shop_images/8_ed312a75-3747-47b4-a159-82f4a339eb04.png",
+            "feat_text_9": "170° | Front & 120° | Rear",
+            "feat_icon_10": "shopify://shop_images/9_b202605d-a183-4845-a6cf-fe7704e4cb99.png",
+            "feat_text_10": "Supported",
+            "feat_icon_11": "shopify://shop_images/10_32e2b1f2-b86a-4293-9d2b-dd0aefa2c6c0.png",
+            "feat_text_11": "128GB",
+            "feat_icon_12": "shopify://shop_images/11.png",
+            "feat_text_12": "USB-C",
+            "feat_icon_13": "shopify://shop_images/Untitled_design_-_2024-06-15T193024.852.png",
+            "feat_text_13": "Up to 29%",
+            "feat_text_14": "",
+            "feat_text_15": ""
+          }
+        },
+        "product_block_C4yQLE": {
+          "type": "product_block",
+          "settings": {
+            "product_image": "shopify://shop_images/Untitled_design_-_2024-05-31T145221.153.png",
+            "product_title": "Dash Cam Stealth",
+            "product_desc": "Drivers who want sharper 2K video and app control",
+            "star_image1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_count": "(4.80) | 292",
+            "old_price": "£179.99",
+            "sale_price": "£89.99",
+            "btn_text": "SHOP NOW",
+            "btn_url": "shopify://products/dash-cam-stealth",
+            "feat_icon_1": "shopify://shop_images/2K_QUALITY.png",
+            "feat_text_1": "The road ahead and behind you",
+            "feat_icon_2": "shopify://shop_images/2_f2236125-56e6-4627-b7a4-ad443ba79153.png",
+            "feat_text_2": "Supported",
+            "feat_icon_3": "shopify://shop_images/2K_QUALITY_2.png",
+            "feat_text_3": "2560x1440p",
+            "feat_icon_4": "shopify://shop_images/4_7213d377-7496-4c23-87b0-ac9f8d810f38.png",
+            "feat_text_4": "Supported",
+            "feat_icon_5": "shopify://shop_images/2K_QUALITY_3.png",
+            "feat_text_5": "Windscreen (Direct)",
+            "feat_icon_6": "shopify://shop_images/na_99bd57ed-bd03-4bf8-ba2c-76ca53d38db8.png",
+            "feat_text_6": "",
+            "feat_icon_7": "shopify://shop_images/Untitled_design_-_2024-06-15T192127.652.png",
+            "feat_text_7": "Supported",
+            "feat_icon_8": "shopify://shop_images/7_63ebdc68-2796-48a3-82c8-1bf96e50ca61.png",
+            "feat_text_8": "Supported with Hardwire Kit",
+            "feat_icon_9": "shopify://shop_images/8_ed312a75-3747-47b4-a159-82f4a339eb04.png",
+            "feat_text_9": "170° | Front & 120° | Rear",
+            "feat_icon_10": "shopify://shop_images/9_b202605d-a183-4845-a6cf-fe7704e4cb99.png",
+            "feat_text_10": "Supported",
+            "feat_icon_11": "shopify://shop_images/10_32e2b1f2-b86a-4293-9d2b-dd0aefa2c6c0.png",
+            "feat_text_11": "128GB",
+            "feat_icon_12": "shopify://shop_images/micro-usb.png",
+            "feat_text_12": "Micro USB",
+            "feat_icon_13": "shopify://shop_images/Untitled_design_-_2024-06-15T193024.852.png",
+            "feat_text_13": "Up to  29%",
+            "feat_text_14": "",
+            "feat_text_15": ""
+          }
+        },
+        "product_block_iA9ttg": {
+          "type": "product_block",
+          "settings": {
+            "product_image": "shopify://shop_images/Dashcam_Omni_1.png",
+            "product_title": "Dash Cam Omni",
+            "product_desc": "Taxi, rideshare and family drivers who want the cabin recorded too",
+            "star_image1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_count": "(4.81) | 288",
+            "old_price": "£149.99",
+            "sale_price": "£74.99",
+            "btn_text": "SHOP NOW",
+            "btn_url": "shopify://products/dash-cam-omni",
+            "feat_icon_1": "shopify://shop_images/2K_QUALITY_7.png",
+            "feat_text_1": "The road ahead and behind you",
+            "feat_icon_2": "shopify://shop_images/2_f2236125-56e6-4627-b7a4-ad443ba79153.png",
+            "feat_text_2": "Supported",
+            "feat_icon_3": "shopify://shop_images/full.png",
+            "feat_text_3": "1920x1080",
+            "feat_icon_4": "shopify://shop_images/4_7213d377-7496-4c23-87b0-ac9f8d810f38.png",
+            "feat_text_4": "Supported",
+            "feat_icon_5": "shopify://shop_images/5_7f18e9d5-d564-4631-aea4-d89da532a852.png",
+            "feat_text_5": "Suction Mount",
+            "feat_icon_6": "shopify://shop_images/na_99bd57ed-bd03-4bf8-ba2c-76ca53d38db8.png",
+            "feat_text_6": "",
+            "feat_icon_7": "shopify://shop_images/Untitled_design_-_2024-06-15T192127.652.png",
+            "feat_text_7": "Supported",
+            "feat_icon_8": "shopify://shop_images/7_63ebdc68-2796-48a3-82c8-1bf96e50ca61.png",
+            "feat_text_8": "Supported with Hardwire Kit",
+            "feat_icon_9": "shopify://shop_images/8_ed312a75-3747-47b4-a159-82f4a339eb04.png",
+            "feat_text_9": "170° | Front/Interior & 120° | Rear",
+            "feat_icon_10": "shopify://shop_images/9_b202605d-a183-4845-a6cf-fe7704e4cb99.png",
+            "feat_text_10": "Supported",
+            "feat_icon_11": "shopify://shop_images/10_32e2b1f2-b86a-4293-9d2b-dd0aefa2c6c0.png",
+            "feat_text_11": "128GB",
+            "feat_icon_12": "shopify://shop_images/usb_3.png",
+            "feat_text_12": "USB-C",
+            "feat_icon_13": "shopify://shop_images/Untitled_design_-_2024-06-15T193024.852.png",
+            "feat_text_13": "Up to 29%",
+            "feat_text_14": "",
+            "feat_text_15": ""
+          }
+        },
+        "product_block_BnmVXV": {
+          "type": "product_block",
+          "settings": {
+            "product_image": "shopify://shop_images/743.1168.png",
+            "product_title": "Smart Car Play Pro",
+            "product_desc": "Drivers who want the most detail, with 4K and GPS",
+            "star_image1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_count": "(4.74) | 273",
+            "old_price": "£139.99",
+            "sale_price": "£69.99",
+            "btn_text": "SHOP NOW",
+            "btn_url": "shopify://products/car-play-pro",
+            "feat_icon_1": "shopify://shop_images/2K_QUALITY_5.png",
+            "feat_text_1": "Reverse Camera",
+            "feat_icon_2": "shopify://shop_images/Untitled_design_-_2024-06-15T185108.121.png",
+            "feat_text_2": "Supported",
+            "feat_icon_3": "shopify://shop_images/full_34b8dd50-a87c-4b84-82af-272159716b2b.png",
+            "feat_text_3": "1920x1080",
+            "feat_icon_4": "shopify://shop_images/4_7213d377-7496-4c23-87b0-ac9f8d810f38.png",
+            "feat_text_4": "Supported",
+            "feat_icon_5": "shopify://shop_images/2K_QUALITY_3_8a12d2cb-93d9-495f-9dc0-d330e7926bd4.png",
+            "feat_text_5": "Adhesive Mount",
+            "feat_icon_6": "shopify://shop_images/gps.png",
+            "feat_text_6": "Real Time",
+            "feat_icon_7": "shopify://shop_images/na_c40cb530-69c8-4d5f-9a17-1e180177aa77.png",
+            "feat_text_7": "",
+            "feat_icon_8": "shopify://shop_images/na_2736b887-4429-4d64-8c9a-c27a9e061f3c.png",
+            "feat_text_8": "",
+            "feat_icon_9": "shopify://shop_images/8_ed312a75-3747-47b4-a159-82f4a339eb04.png",
+            "feat_text_9": "120° | Rear",
+            "feat_icon_10": "shopify://shop_images/na_785ad7eb-33a1-46b3-bf68-497cf7ab26bf.png",
+            "feat_text_10": "Supported",
+            "feat_icon_11": "shopify://shop_images/10_32e2b1f2-b86a-4293-9d2b-dd0aefa2c6c0.png",
+            "feat_text_11": "Up To 256GB",
+            "feat_icon_12": "shopify://shop_images/11.png",
+            "feat_text_12": "12V/24V  USB-C",
+            "feat_icon_13": "shopify://shop_images/Untitled_design_-_2024-06-15T193024.852.png",
+            "feat_text_13": "Up to 29%",
+            "feat_text_14": "",
+            "feat_text_15": ""
+          }
+        },
+        "product_block_ryLNyr": {
+          "type": "product_block",
+          "disabled": true,
+          "settings": {
+            "product_image": "shopify://shop_images/Untitled_design_-_2024-05-31T145337.237.png",
+            "product_title": "Dash Cam Lite",
+            "product_desc": "Suitable for: Cars, Vans, Lorries, RV's, Caravans, Taxi's",
+            "star_image1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_count": "(4.73) | 3530",
+            "old_price": "£79.99",
+            "sale_price": "£39.99",
+            "btn_text": "SHOP NOW",
+            "btn_url": "shopify://products/dashcam-lite-front-camera-only-dashvision",
+            "feat_icon_1": "shopify://shop_images/1_1cb85120-c120-404d-a15f-3bc27309d3c8.png",
+            "feat_text_1": "Front",
+            "feat_icon_2": "shopify://shop_images/na_99bd57ed-bd03-4bf8-ba2c-76ca53d38db8.png",
+            "feat_text_2": "N/A",
+            "feat_icon_3": "shopify://shop_images/full.png",
+            "feat_text_3": "1920x1080p",
+            "feat_icon_4": "shopify://shop_images/4_7213d377-7496-4c23-87b0-ac9f8d810f38.png",
+            "feat_text_4": "Supported",
+            "feat_icon_5": "shopify://shop_images/5_7f18e9d5-d564-4631-aea4-d89da532a852.png",
+            "feat_text_5": "Suction Mount",
+            "feat_icon_6": "shopify://shop_images/na_99bd57ed-bd03-4bf8-ba2c-76ca53d38db8.png",
+            "feat_text_6": "",
+            "feat_icon_7": "shopify://shop_images/Untitled_design_-_2024-06-15T192127.652.png",
+            "feat_text_7": "Supported",
+            "feat_icon_8": "shopify://shop_images/na_99bd57ed-bd03-4bf8-ba2c-76ca53d38db8.png",
+            "feat_text_8": "",
+            "feat_icon_9": "shopify://shop_images/8_ed312a75-3747-47b4-a159-82f4a339eb04.png",
+            "feat_text_9": "170° | Front",
+            "feat_icon_10": "shopify://shop_images/9_b202605d-a183-4845-a6cf-fe7704e4cb99.png",
+            "feat_text_10": "Supported",
+            "feat_icon_11": "shopify://shop_images/10_32e2b1f2-b86a-4293-9d2b-dd0aefa2c6c0.png",
+            "feat_text_11": "64GB",
+            "feat_icon_12": "shopify://shop_images/11.png",
+            "feat_text_12": "Mini USB B 2.0",
+            "feat_icon_13": "shopify://shop_images/Untitled_design_-_2024-06-15T193024.852.png",
+            "feat_text_13": "Up to 14.5%",
+            "feat_text_14": "",
+            "feat_text_15": ""
+          }
+        }
+      },
+      "block_order": [
+        "product_block_AV6ehQ",
+        "product_block_C4yQLE",
+        "product_block_iA9ttg",
+        "product_block_BnmVXV",
+        "product_block_ryLNyr"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_title": "Let us help you choose!",
+        "section_des": "In this section, you'll find a detailed comparison table that highlights the key features of various dash cam models. Use this guide to easily evaluate and select the best Dash Cam that suits your needs and enhances your driving experience. Simply swipe right to compare between models.",
+        "content": "<p>What it records</p>\n<p>App/Wi-Fi</p>\n<p>Screen Resolution</p> <p>Recording after dark</p><p>Mount Style</p>\n<p>GPS Tracking</p><p>Want impact detection? (G-Sensor)</p><p>24/7 Monitoring</p><p>Angle View Range</p><p>Motion Detection</p>\n<p>SD Card Capacity</p><p>Cable Type</p>\n<p>Insurance Saving</p>"
+      }
+    },
+    "contact_8TyxWB": {
+      "type": "contact",
+      "settings": {
+        "full_width": true,
+        "subheading": "Contact our team!",
+        "title": "Have a question?",
+        "content": "<p>Please fill out the form below and we will get back to you within 24 hours. Alternatively you can contact us via email:</p><p><strong>Business Address:</strong>  DashVision, 124 City Road, London, EC1V 2NX, United Kingdom</p><p><strong>Email:</strong> <a href=\"mailto:support@dashvision.co.uk\">support@dashvision.co.uk</a></p>",
+        "text_position": "start",
+        "contact_form_size": "large",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "contact_background": "",
+        "contact_text_color": "",
+        "button_background": "",
+        "button_text_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "innerpage_banner_iPgnyF",
+    "innerpage_faqs_dAhaA3",
+    "innerpage_comparison_RUn4rL",
+    "contact_8TyxWB"
+  ]
+}

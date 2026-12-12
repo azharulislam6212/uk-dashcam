@@ -1,0 +1,55 @@
+<section id="pro-static-feat" style="background:-webkit-linear-gradient({{ section.settings.background_color }}, #3442FF); color: {{ section.settings.text_color }};">
+  <div class="custom-container">
+    <div id="slick-pro-static-feat">
+      {% for block in section.blocks %}
+      <div class="items">
+        {% if block.settings.icon != blank %}
+          <img src="{{ block.settings.icon | image_url }}">
+        {% endif %}
+        <p>{{ block.settings.text }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Product Static Features",
+  "settings": [
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Image"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "content",
+      "name": "Static text block",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Static Features"
+    }
+  ]
+}
+{% endschema %}

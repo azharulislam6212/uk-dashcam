@@ -1,0 +1,409 @@
+{%- assign newsletter_block = section.blocks | where: 'type', 'newsletter' | first -%}
+
+{%- if section.blocks.size > 3 -%}
+<style>
+  @media screen and (min-width: 1000px) {
+    #shopify-section-{{ section.id }} {
+      {%- if newsletter_block != blank -%}
+        --footer-block-list-gap: var(--spacing-10);
+      {%- endif -%}
+
+      --footer-block-list-justify-content: space-between;
+    }
+  }
+</style>
+{%- endif -%}
+
+
+
+<footer id="footer" class="{% if template.name == 'product' %}pdp-footer{% endif %}" style="background-color:{{ section.settings.bg_color }};color: {{ section.settings.text_color }}">
+  <div class="custom-container">
+    <div class="custom-row">
+      {%- comment -%}
+      ------------------------------------------------------------------------------------------------------------------
+      BLOCK AREA
+      ------------------------------------------------------------------------------------------------------------------
+      {%- endcomment -%}
+      {%- for block in section.blocks -%}
+            {%- case block.type -%}
+              {%- when 'links' -%}
+                {%- if block.settings.menu != blank -%}
+                  <div class="custom-col col2 footer__block--menu" {{ block.shopify_attributes }}>
+                    {%- if block.settings.show_menu_title -%}
+                      <h4 class="gradient-text">{{ block.settings.menu.title }}</h4>
+                    {%- endif -%}
+          
+                    <ul class="list" role="list">
+                      {%- for link in block.settings.menu.links -%}
+                        <li>
+                          <a href="{{ link.url }}" class="l">{{ link.title }}</a>
+                        </li>
+                      {%- endfor -%}
+                    </ul>
+                  </div>
+                {%- endif -%}
+          
+                {%- when 'text' -%}
+                  {%- if block.settings.title != blank or block.settings.content != blank or shop.features.follow_on_shop? and section.settings.enable_follow_on_shop -%}
+                  <div class="custom-col col1 footer__block--text" {{ block.shopify_attributes }}>
+                    {%- if block.settings.title != blank -%}
+                      <h4>{{ block.settings.title | escape }}</h4>
+                    {%- endif -%}
+          
+                    {%- if block.settings.content != blank -%}
+                      <div class="prose text-subdued">
+                        {{- block.settings.content -}}
+                      </div>
+                    {%- endif -%}
+          
+                    {%- if shop.features.follow_on_shop? and section.settings.enable_follow_on_shop -%}
+                      <div class="follow-on-shop">
+                        {{- shop | login_button: action: 'follow' -}}
+                      </div>
+                    {%- endif -%}
+                  </div>
+                {%- endif -%}
+
+              {%- when 'contact_info' -%}
+                  {%- if block.settings.logo != blank or block.settings.link_text_1 != blank or block.settings.link_text_2 != blank  -%}
+                  <div class="custom-col col2 contact-info-blk">
+
+                    {%- if block.settings.logo != blank -%}
+                      <img src="{{ block.settings.logo | image_url }}">
+                    {%- endif -%}
+                    {%- if block.settings.link_text_1 != blank -%}
+                      <a href="tel:{{ block.settings.link_text_1}}">{{ block.settings.link_text_1 }}</a>
+                    {%- endif -%}
+          
+                    {%- if block.settings.link_text_2 != blank -%}
+                      <a href="mailto:{{ block.settings.link_text_2}}">{{ block.settings.link_text_2 }}</a>
+                    {%- endif -%}
+                    {%- if block.settings.info_text != blank -%}
+                      <div class="footer-info-text">
+                       {{ block.settings.info_text }}
+                      </div>
+                    {%- endif -%}
+                  </div>
+                {%- endif -%}
+
+                {%- when 'newsletter' -%}
+                  <div class="custom-col col3 footer-newsletter" {{ block.shopify_attributes }}>
+                    <div class="news-letter-blk">
+                      {%- if block.settings.title != blank -%}
+                      <h4>{{- block.settings.title | escape -}}</h4>
+                    {%- endif -%}
+          
+                    {%- if block.settings.content != blank -%}
+                      <p>{{- block.settings.content -}}</p>
+                    {%- endif -%}
+                    {%- form 'customer', id: 'footer-newsletter', class: 'footer__newsletter-form form' -%}
+                      <div class="inside">
+                        {%- if form.posted_successfully? -%}
+                        {%- capture success_message -%}{{ 'general.newsletter.subscribed_successfully' | t }}{%- endcapture -%}
+                        {%- render 'banner', content: success_message, status: 'success' -%}
+                      {%- else -%}
+                        {%- if form.errors -%}
+                          {%- capture error_message -%}{{ form.errors.translated_fields['email'] }} {{ form.errors.messages['email'] }}{%- endcapture -%}
+                          {%- render 'banner', content: error_message, status: 'error' -%}
+                        {%- endif -%}
+          
+                        <input type="hidden" name="contact[tags]" value="newsletter">
+                        <input id="email" type="email" name="contact[email]" placeholder="Email Address" required>
+                         <button type="submit" class="btn"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0" y="0" width="28" height="28" viewBox="0 0 28 28"><path d="M2.4,15.5h19.5l-7.2,7.2c-0.6,0.6-0.6,1.5,0,2.1c0.6,0.6,1.5,0.6,2.1,0l9.8-9.8c0.1-0.1,0.3-0.3,0.3-0.5 c0,0,0,0,0,0c0.1-0.2,0.1-0.4,0.1-0.5v0v0c0-0.2,0-0.4-0.1-0.5c0,0,0,0,0,0c-0.1-0.2-0.2-0.4-0.3-0.5l-9.8-9.8 c-0.3-0.3-0.7-0.4-1.1-0.4S15,2.8,14.7,3.1c-0.6,0.6-0.6,1.5,0,2.1l7.2,7.2H2.4c-0.8,0-1.5,0.7-1.5,1.5S1.6,15.5,2.4,15.5z"/></svg></button>
+                      {%- endif -%}
+                      </div>
+                    {%- endform -%}
+                    </div>
+                </div>
+            {%- endcase -%}
+      {%- endfor -%}
+    </div>
+  </div>
+
+
+{%- comment -%}
+      ------------------------------------------------------------------------------------------------------------------
+      SECONDARY AREA
+      ------------------------------------------------------------------------------------------------------------------
+      {%- endcomment -%}
+
+     <div class="btmBlk" style="background-color:{{ section.settings.btm_bg_color }};color: {{ section.settings.btm_text_color }}">
+       <div class="custom-container">
+         <div class="footer-btn-content">
+           {%- if section.settings.copy_right_text != blank -%}
+             <p class="footer__copyright">{{ section.settings.copy_right_text }}</p>
+           {% else %}
+             <p class="footer__copyright">© {{ 'now' | date: '%Y' }}, <a href="/">{{ shop.name }}.</a> All rights reserved. </p>
+           {%- endif -%}
+           {%- if section.settings.show_payment_icons -%}
+           <div class="footer__payment">
+            <ul class="list list-payment" role="list">
+              {%- for type in shop.enabled_payment_types -%}
+              <li class="list-payment__item">
+                {{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}
+              </li>
+              {%- endfor -%}
+              <li class="list-payment__item">
+                <img src="https://cdn.shopify.com/s/files/1/0715/7717/4323/files/2560px-Klarna_Payment_Badge_svg.png?v=1687641798">
+              </li>
+              <li class="list-payment__item">
+                <img src="https://cdn.shopify.com/s/files/1/0715/7717/4323/files/62b21b01038aad4d3ed7ca11.png?v=1687642042">
+              </li>
+            </ul>
+          </div>
+           {%- endif -%}
+           
+           {%- if section.settings.show_social_media -%}
+            <ul class="socialLnk">
+              {%- if section.settings.icon_1 or section.settings.link_1 -%}
+                <li><a href="{{ section.settings.link_1 }}"><img src="{{ section.settings.icon_1 | image_url }}" alt=""></a></li>
+              {%- endif -%}
+              {%- if section.settings.icon_2 or section.settings.link_2 -%}
+                <li><a href="{{ section.settings.link_2 }}"><img src="{{ section.settings.icon_2 | image_url }}" alt=""></a></li>
+              {%- endif -%}
+              {%- if section.settings.icon_3 or section.settings.link_3 -%}
+                <li><a href="{{ section.settings.link_3 }}"><img src="{{ section.settings.icon_3 | image_url }}" alt=""></a></li>
+              {%- endif -%}
+              {%- if section.settings.icon_4 or section.settings.link_4 -%}
+                <li><a href="{{ section.settings.link_4 }}"><img src="{{ section.settings.icon_4 | image_url }}" alt=""></a></li>
+              {%- endif -%}
+            </ul>
+            {%- endif -%}
+         </div>
+       </div>
+     </div>  
+</footer> <script>document.addEventListener("startasyncloading",function(){document.querySelectorAll("script[type='text/javascripts']").forEach(e=>{var t=document.createElement("script");for(a=0;a<e.attributes.length;a++){var r=e.attributes[a];t.setAttribute(r.name,r.value)}t.type="text/javascript",t.innerHTML=e.innerHTML,e.parentNode.insertBefore(t,e),e.parentNode.removeChild(e)})});</script>
+ 
+
+
+
+{% schema %}
+{
+  "name": "Footer",
+  "class": "shopify-section--footer",
+  "tag": "footer",
+  "max_blocks": 5,
+  "settings": [
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Footer Background color"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Footer text color"
+    },
+    {
+      "type": "color",
+      "id": "btm_bg_color",
+      "label": "Footer Bootom Background color"
+    },
+    {
+      "type": "color",
+      "id": "btm_text_color",
+      "label": "Footer Bottom text color"
+    },
+    {
+      "type": "header",
+      "content": "Social Media Details",
+      "info": "Add Social media Icons and Links Menually"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_social_media",
+      "label": "Show social media",
+      "info": "To configure social media, go to your social media settings.",
+      "default": true
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_1",
+      "label": "Facebook Icon"
+    },
+    {
+      "type": "url",
+      "id": "link_1",
+      "label": "Facebook link"
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_2",
+      "label": "twitter Icon"
+    },
+    {
+      "type": "url",
+      "id": "link_2",
+      "label": "Twitter link"
+    },
+
+    {
+      "type": "image_picker",
+      "id": "icon_3",
+      "label": "Instagram Icon"
+    },
+    {
+      "type": "url",
+      "id": "link_3",
+      "label": "Instagram link"
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_4",
+      "label": "Thread Icon"
+    },
+    {
+      "type": "url",
+      "id": "link_4",
+      "label": "Thread link"
+    },
+    {
+      "type": "text",
+      "id": "copy_right_text",
+      "label": "Copy Right Text"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_payment_icons",
+      "label": "Show payment icons",
+      "default": true
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "name": "Text",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "About our store"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Content",
+          "default": "<p>Use this text area to tell your customers about your brand and vision. You can change it in the theme editor.</p>"
+        },
+        {
+          "type": "checkbox",
+          "id": "enable_follow_on_shop",
+          "label": "Show Follow on Shop",
+          "info": "To allow customers to follow your store on the Shop app from your storefront, Shop Pay must be enabled. [Learn more](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)",
+          "default": true
+        }
+      ]
+    },
+    {
+      "type": "contact_info",
+      "name": "Contact Info",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "logo",
+          "label": "Add Logo"
+        },
+        {
+          "type": "text",
+          "id": "link_text_1",
+          "label": "Phone Numebr",
+          "default": "0800 123 4567"
+        },
+        {
+          "type": "text",
+          "id": "link_text_2",
+          "label": "Email Address",
+          "default": "info@dashvision.co.uk"
+        },
+        {
+          "type": "richtext",
+          "id": "info_text",
+          "label": "Info"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "name": "Links",
+      "settings": [
+        {
+          "type": "link_list",
+          "id": "menu",
+          "label": "Menu",
+          "info": "This menu won't show dropdown items.",
+          "default": "footer"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_menu_title",
+          "label": "Show menu title",
+          "default": true
+        }
+      ]
+    },
+    {
+      "type": "newsletter",
+      "name": "Newsletter",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "Customers who subscribe will have their email address added to the \"accepts marketing\" [customer list](/admin/customers?query=&accepts_marketing=1)."
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image",
+          "info": "600 x 600px .png recommended"
+        },
+        {
+          "type": "range",
+          "id": "image_width",
+          "min": 50,
+          "max": 300,
+          "step": 10,
+          "unit": "px",
+          "label": "Image width",
+          "default": 150
+        },
+        {
+          "type": "select",
+          "id": "heading_size",
+          "label": "Title size",
+          "options": [
+            {
+              "value": "h3",
+              "label": "H3"
+            },
+            {
+              "value": "h4",
+              "label": "H4"
+            },
+            {
+              "value": "h5",
+              "label": "H5"
+            },
+            {
+              "value": "h6",
+              "label": "H6"
+            }
+          ],
+          "default": "h3"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Sign up to our newsletter"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Content"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,787 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "index_section_banner_hkaRCA": {
+      "type": "index-section-banner",
+      "settings": {
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/19540a829c514641a11e3fe67d653dbd.mp4",
+        "text_color": "",
+        "title": "Protect Your Journey",
+        "description": "<p>Explore front and rear dash cams.</p>",
+        "btn_bg_color": "#2894ff",
+        "btn_text_color": "#ffffff",
+        "btn_text": "SHOP NOW",
+        "btn_link": "shopify://collections/shop-all"
+      }
+    },
+    "index_section_static_features_TAiJRC": {
+      "type": "index-section-static-features",
+      "blocks": {
+        "content_iVkbUV": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/truck.png",
+            "text": "Free next working day delivery",
+            "desc": "Order before 4pm and have your Dash Cam delivered the very next working day!"
+          }
+        },
+        "content_wQJwyB": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/sd-card.png",
+            "text": "64GB sd card installed",
+            "desc": "All Dash Cam models have a pre-installed 64GB SD Card - so you never need to buy one again"
+          }
+        },
+        "content_mKkc9H": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/trophy.png",
+            "text": "Lower your annual insurance cost",
+            "desc": "Lower your insurance by up to 29% with our certified Dash Cams"
+          }
+        },
+        "content_gfUb9z": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/insurance.png",
+            "text": "1 Year Warranty on all products",
+            "desc": "All products purchased from DashVision include a 1 year manufacturer warranty"
+          }
+        }
+      },
+      "block_order": [
+        "content_iVkbUV",
+        "content_wQJwyB",
+        "content_mKkc9H",
+        "content_gfUb9z"
+      ],
+      "settings": {
+        "background_color": "#000000",
+        "text_color": "#ffffff"
+      }
+    },
+    "index_section_product_collection_XnK7qE": {
+      "type": "index-section-product-collection",
+      "blocks": {
+        "product_block_crXJLE": {
+          "type": "product_block",
+          "settings": {
+            "prduct_slide": "car-play-pro",
+            "card_bg_color": "#ffffff",
+            "card_text_color": "#000000",
+            "card_border_color": "#000000",
+            "product_tag": "latest model",
+            "product_tag_color": "#ffffff",
+            "product_tag_bgcolor": "#ff0000",
+            "star_image1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image5": "shopify://shop_images/Untitled_design_-_2024-06-15T222910.875.png",
+            "reviews_count": "(4.84) | 5713",
+            "enable_product_feat": true,
+            "feat_text_1": "Full HD",
+            "feat_icon_1": "shopify://shop_images/1_a323acd1-6a63-4b4c-a355-61199ba0e5db.png",
+            "feat_text_2": "Motion Detection",
+            "feat_icon_2": "shopify://shop_images/2_4c385090-0da6-474d-9e59-316f017635d3.png",
+            "feat_text_3": "Plug In & Ride",
+            "feat_icon_3": "shopify://shop_images/3_280ce4ba-ef3c-453a-b33c-f8882aadd6a0.png",
+            "feat_text_4": "50+ Applications",
+            "feat_icon_4": "shopify://shop_images/4_3f7ae617-cac2-464b-a4d3-ce9fe8eb1a11.png",
+            "feat_text_5": "Touch Screen",
+            "feat_icon_5": "shopify://shop_images/6_8c88e83e-5473-44ef-952e-d7988de9dc9e.png",
+            "feat_text_6": "Reverse Parking",
+            "feat_icon_6": "shopify://shop_images/5_37b3f72e-f242-41fa-a76c-b7f78d98ee1e.png"
+          }
+        },
+        "product_block_7A9kRU": {
+          "type": "product_block",
+          "settings": {
+            "prduct_slide": "dash-cam-pro",
+            "card_bg_color": "",
+            "card_text_color": "",
+            "card_border_color": "#000000",
+            "product_tag": "SELLING FAST",
+            "product_tag_color": "#f0f0f0",
+            "product_tag_bgcolor": "#4ec9c9",
+            "star_image1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image4": "shopify://shop_images/1_d65e89b1-bcaf-4b07-9b12-dc22cb53cd73.png",
+            "star_image5": "shopify://shop_images/Untitled_design_-_2024-06-15T222910.875.png",
+            "reviews_count": "4.81 | 8713",
+            "enable_product_feat": true,
+            "feat_text_1": "Full HD",
+            "feat_icon_1": "shopify://shop_images/1_a323acd1-6a63-4b4c-a355-61199ba0e5db.png",
+            "feat_text_2": "Motion Detection",
+            "feat_icon_2": "shopify://shop_images/1._Icons-03_70c69453-b566-47cf-af4f-98f4dc73daf2.png",
+            "feat_text_3": "64GB SD Card",
+            "feat_icon_3": "shopify://shop_images/9_e638f54c-be27-4433-a19a-83996967848f.png",
+            "feat_text_4": "Night Vision",
+            "feat_icon_4": "shopify://shop_images/Untitled_design_-_2024-06-17T170450.207.png",
+            "feat_text_5": "G-Sensor",
+            "feat_icon_5": "shopify://shop_images/bump.png",
+            "feat_text_6": "Front & Rear",
+            "feat_icon_6": "shopify://shop_images/Untitled_design_-_2024-06-17T170244.525.png"
+          }
+        },
+        "product_block_J9BLgj": {
+          "type": "product_block",
+          "settings": {
+            "prduct_slide": "dash-cam-omni",
+            "card_bg_color": "",
+            "card_text_color": "",
+            "card_border_color": "#000000",
+            "product_tag": "THREE CAMERAS!",
+            "product_tag_color": "#ffffff",
+            "product_tag_bgcolor": "#4dafff",
+            "star_image1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_count": "4.88 | 3912",
+            "enable_product_feat": true,
+            "feat_text_1": "1080p Quality",
+            "feat_icon_1": "shopify://shop_images/1_a323acd1-6a63-4b4c-a355-61199ba0e5db.png",
+            "feat_text_2": "Three Cameras",
+            "feat_icon_2": "shopify://shop_images/Untitled_design_-_2024-06-17T171931.120.png",
+            "feat_text_3": "WiFi/App",
+            "feat_icon_3": "shopify://shop_images/11_54792158-b7ee-446f-9eb1-a4bae171fe0c.png",
+            "feat_text_4": "64GB SD Card",
+            "feat_icon_4": "shopify://shop_images/9_52b89450-42dd-40c4-88e1-cb2791c9d54c.png",
+            "feat_text_5": "Night Vision",
+            "feat_icon_5": "shopify://shop_images/Untitled_design_-_2024-06-17T170450.207.png",
+            "feat_text_6": "G Sensor",
+            "feat_icon_6": "shopify://shop_images/bump.png"
+          }
+        },
+        "product_block_NKywqE": {
+          "type": "product_block",
+          "settings": {
+            "prduct_slide": "dash-cam-stealth",
+            "card_bg_color": "",
+            "card_text_color": "",
+            "card_border_color": "#000000",
+            "product_tag": "TRENDING",
+            "product_tag_color": "#ffffff",
+            "product_tag_bgcolor": "#45deff",
+            "star_image1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_count": "4.91 | 1638",
+            "enable_product_feat": true,
+            "feat_text_1": "2K Quality",
+            "feat_icon_1": "shopify://shop_images/Untitled_design_-_2024-06-17T173254.017.png",
+            "feat_text_2": "Front & Rear",
+            "feat_icon_2": "shopify://shop_images/Untitled_design_-_2024-06-17T173501.933.png",
+            "feat_text_3": "WiFi/App",
+            "feat_icon_3": "shopify://shop_images/11_54792158-b7ee-446f-9eb1-a4bae171fe0c.png",
+            "feat_text_4": "Night Vision",
+            "feat_icon_4": "shopify://shop_images/Untitled_design_-_2024-06-17T170450.207.png",
+            "feat_text_5": "24/7 Monitoring",
+            "feat_icon_5": "shopify://shop_images/12.png",
+            "feat_text_6": "64GB SD Card",
+            "feat_icon_6": "shopify://shop_images/Untitled_design_-_2024-06-17T173736.786.png"
+          }
+        },
+        "product_block_8MHdXn": {
+          "type": "product_block",
+          "settings": {
+            "prduct_slide": "dash-cam-apex",
+            "card_bg_color": "",
+            "card_text_color": "",
+            "card_border_color": "#000000",
+            "product_tag": "AWARD WINNING",
+            "product_tag_color": "#ffffff",
+            "product_tag_bgcolor": "#ff7200",
+            "star_image1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_count": "(4.89) | 1033",
+            "enable_product_feat": true,
+            "feat_text_1": "4K Resolution",
+            "feat_icon_1": "shopify://shop_images/7_79fd873d-2348-44ea-b1d9-e4f4780ae792.png",
+            "feat_text_2": "Front & Rear",
+            "feat_icon_2": "shopify://shop_images/8_58ed0ad7-ed21-4240-a06d-81fcee802972.png",
+            "feat_text_3": "64GB SD Card",
+            "feat_icon_3": "shopify://shop_images/9_e638f54c-be27-4433-a19a-83996967848f.png",
+            "feat_text_4": "GPS System",
+            "feat_icon_4": "shopify://shop_images/10_bdc7aa8f-338f-478e-a3be-0fed4041be2a.png",
+            "feat_text_5": "WiFi/App",
+            "feat_icon_5": "shopify://shop_images/11_54792158-b7ee-446f-9eb1-a4bae171fe0c.png",
+            "feat_text_6": "24/7 Surveillance",
+            "feat_icon_6": "shopify://shop_images/12.png"
+          }
+        },
+        "product_block_PHeCJe": {
+          "type": "product_block",
+          "settings": {
+            "prduct_slide": "dash-cam-action-1",
+            "card_bg_color": "",
+            "card_text_color": "",
+            "card_border_color": "#000000",
+            "product_tag": "FOR HELMETS + BIKES!",
+            "product_tag_color": "",
+            "product_tag_bgcolor": "",
+            "star_image1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "star_image5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_count": "4.84 | 2315",
+            "enable_product_feat": true,
+            "feat_text_1": "Full HD",
+            "feat_icon_1": "shopify://shop_images/1_a323acd1-6a63-4b4c-a355-61199ba0e5db.png",
+            "feat_text_2": "Built-In Mic",
+            "feat_icon_2": "shopify://shop_images/Untitled_design_-_2024-06-17T174934.040.png",
+            "feat_text_3": "4 Hour Battery",
+            "feat_icon_3": "shopify://shop_images/Untitled_design_-_2024-06-17T175006.849.png",
+            "feat_text_4": "Weatherproof",
+            "feat_icon_4": "shopify://shop_images/Untitled_design_-_2024-06-17T175057.229.png",
+            "feat_text_5": "6 Attachments",
+            "feat_icon_5": "shopify://shop_images/Untitled_design_-_2024-06-17T175140.929.png",
+            "feat_text_6": "64GB SD Card",
+            "feat_icon_6": "shopify://shop_images/9_52b89450-42dd-40c4-88e1-cb2791c9d54c.png"
+          }
+        }
+      },
+      "block_order": [
+        "product_block_crXJLE",
+        "product_block_7A9kRU",
+        "product_block_J9BLgj",
+        "product_block_NKywqE",
+        "product_block_8MHdXn",
+        "product_block_PHeCJe"
+      ],
+      "settings": {
+        "section_bg_color": "#ffffff",
+        "section_text_color": "#000000",
+        "section_title": "FIND YOUR DASH CAM",
+        "section_des": "Compare front and rear models for everyday driving.",
+        "btn_text": "Shop All",
+        "btn_url": "shopify://collections/shop-all"
+      }
+    },
+    "index_section_promotion_hT643p": {
+      "type": "index-section-promotion",
+      "blocks": {
+        "promotion_block_t9e3gJ": {
+          "type": "promotion_block",
+          "settings": {
+            "background_img": "shopify://shop_images/promotion-blk-1.png",
+            "text_color": "",
+            "content_alignment": "align-bottom",
+            "tag_text": "THE ULTIMATE UPGRADE",
+            "tag_color": "#ffffff",
+            "tag_bg_color": "#ff2525",
+            "tag_border_color": "#ffffff",
+            "title": "Car Play Pro",
+            "desc": "Compatible with all vehicles",
+            "btn_text": "ORDER NOW",
+            "btn_url": "shopify://collections/car-plays"
+          }
+        },
+        "promotion_block_NPkQtC": {
+          "type": "promotion_block",
+          "settings": {
+            "background_img": "shopify://shop_images/promotion-blk-2.png",
+            "text_color": "#ffffff",
+            "content_alignment": "align-top",
+            "tag_text": "DRIVE WITH CONFIDENCE",
+            "tag_color": "#ffffff",
+            "tag_bg_color": "#03c7e6",
+            "tag_border_color": "#ffffff",
+            "title": "<i>Dash Cameras</i>",
+            "desc": "<i>Compatible with all vehicles</i>",
+            "btn_text": "SHOP ALL",
+            "btn_url": "shopify://collections/shop-all"
+          }
+        }
+      },
+      "block_order": [
+        "promotion_block_t9e3gJ",
+        "promotion_block_NPkQtC"
+      ],
+      "settings": {
+        "section_text_color": ""
+      }
+    },
+    "index_section_statistics_UKVpGn": {
+      "type": "index-section-statistics",
+      "blocks": {
+        "statistic_block_6qy4eB": {
+          "type": "statistic_block",
+          "settings": {
+            "subtitle": "SAVE up to",
+            "count": "29",
+            "desc": "on your annual car insurance costs with our compatible Dash Cam"
+          }
+        },
+        "statistic_block_y8GR3Q": {
+          "type": "statistic_block",
+          "settings": {
+            "subtitle": "above",
+            "count": "94.6",
+            "desc": "agreed they would recommend us to a friend!"
+          }
+        },
+        "statistic_block_V3tfeU": {
+          "type": "statistic_block",
+          "settings": {
+            "subtitle": "OVER",
+            "count": "90",
+            "desc": "feel more confident on the road with a Dash Cam"
+          }
+        }
+      },
+      "block_order": [
+        "statistic_block_6qy4eB",
+        "statistic_block_y8GR3Q",
+        "statistic_block_V3tfeU"
+      ],
+      "settings": {
+        "bg_color": "#ffffff",
+        "text_color": "#000000"
+      }
+    },
+    "index_section_review_VhAyA9": {
+      "type": "index-section-review",
+      "blocks": {
+        "review_rrMik6": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>The only dash cam company who provide an easy alliterative, I got both options, hardwiring and wired connection. The experience over-all has been a delight to say the least. Arrived within 18 hours of ordering.</p>",
+            "blk_time": "30 mins ago...",
+            "username": "Alphie. D",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_5": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "5/5"
+          }
+        },
+        "review_zUYPPF": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>Really impressed with my dash-cam pro, and also the technical support (most people wouldn't need it! Just me! I'm not the best with technology!) It is easy to fit ( even for me!) And works well. Having back camera as well as front is a real bonus!</p>",
+            "blk_time": "3 hours ago...",
+            "username": "Marianne. Q",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_5": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "5/5"
+          }
+        },
+        "review_EVGU8j": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>Nice quality equipment which works well and equally important was the service level of the support team to solve any issues.</p>",
+            "blk_time": "4 hours ago...",
+            "username": "Graham. W",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_5": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "5/5"
+          }
+        },
+        "review_qGptFB": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>Great, on time dlivery, customer service respond, was missing SD card they sent me another one for free</p>",
+            "blk_time": "9 hours ago...",
+            "username": "Awais. F",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "4/5"
+          }
+        },
+        "review_hQfzUa": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>Great bit of hardwiring kit at a sensible price. Very easy to set up and install. Cheers!!!</p>",
+            "blk_time": "14 hours ago...",
+            "username": "Lee. S",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_5": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "5"
+          }
+        },
+        "review_cPQxMD": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>Easy to install, with loads of cable, run my cables through the headliner on my peugeot 3008, and very impressed with picture quality,and for the price whats not to like.would recommend to friends 😀 - </p>",
+            "blk_time": "1 day(s) ago...",
+            "username": "Mark. K",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_5": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "5"
+          }
+        },
+        "review_nYqExk": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>nt arrived yet, been 2 days contacted customer service they are investigating but no more stars till I get my product.</p>",
+            "blk_time": "1 day(s) ago...",
+            "username": "Terry. D",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "1"
+          }
+        },
+        "review_AAbVFg": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>Perfect. Exactly what I needed.</p>",
+            "blk_time": "2 day(s) ago...",
+            "username": "Gerald. S",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_5": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "5"
+          }
+        },
+        "review_mGwhdW": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>I purchased a dash cam before Christmas and was so impressed with it I purchased 3 more Apex's for my children in their cars . 🚗. They are great dash cams so reliable and easy to install. I advise you to get a bargain such as this dash cam camera ASAP !!</p>",
+            "blk_time": "2 day(s) ago..",
+            "username": "Juliet. P",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_5": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "5"
+          }
+        },
+        "review_j7iHeV": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>Delivered dash cam on the date they said. Great clear picture and so easy to install . With a fantastic half price offer.</p>",
+            "blk_time": "3 day(s) ago...",
+            "username": "Alan. S",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_5": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "5/5"
+          }
+        },
+        "review_JDdcXW": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>My Dash Cam stopped working. I contacted Dash Vision by email to rectify the problem There does not appear to be a phone number for the company which would have made the contact easier. The email was answered relatively quickly and after sending a video to Dash Vision to confirm the problem, they sent out an entire new item without any quibble.<br/></p>",
+            "blk_time": "3 day(s) ago...",
+            "username": "Jonathan. Q",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "3/5"
+          }
+        },
+        "review_jjRRaW": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>Brilliant service very impressed order came in 24 hours and what time the dash 📷 was delivered</p>",
+            "blk_time": "3 day(s) ago",
+            "username": "Frankie. A",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_5": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "5/5"
+          }
+        },
+        "review_y9WjWb": {
+          "type": "review",
+          "settings": {
+            "review_content": "<p>Simple and easy ordering process and an even easier set up process. My dash cam is working fine and I feel much more at ease knowing I have recorded footage of any unfortunate events on the road.</p>",
+            "blk_time": "4 day(s) ago...",
+            "username": "Rahul. H",
+            "blk_star_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_star_5": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "blk_rating": "5/5"
+          }
+        }
+      },
+      "block_order": [
+        "review_rrMik6",
+        "review_zUYPPF",
+        "review_EVGU8j",
+        "review_qGptFB",
+        "review_hQfzUa",
+        "review_cPQxMD",
+        "review_nYqExk",
+        "review_AAbVFg",
+        "review_mGwhdW",
+        "review_j7iHeV",
+        "review_JDdcXW",
+        "review_jjRRaW",
+        "review_y9WjWb"
+      ],
+      "settings": {
+        "background_image": "shopify://shop_images/review-bg-image.png",
+        "heading": "Our Reviews",
+        "total_star_1": "shopify://shop_images/icon-star-white.png",
+        "total_star_2": "shopify://shop_images/icon-star-white.png",
+        "total_star_3": "shopify://shop_images/icon-star-white.png",
+        "total_star_4": "shopify://shop_images/icon-star-white.png",
+        "total_star_5": "shopify://shop_images/icon-star-white-half.png",
+        "total_count": "11817",
+        "avg_review": "4.73"
+      }
+    },
+    "index_section_product_feature_kRgBck": {
+      "type": "index-section-product-feature",
+      "blocks": {
+        "need_block_ntFaEb": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "G-Sensor",
+            "feat_desc": "Detects sudden impacts, automatically saving crucial footage to protect your evidence during an accident.",
+            "feat_img": "shopify://shop_images/G_Sensor.png"
+          }
+        },
+        "need_block_F8iy8t": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Loop Recording",
+            "feat_desc": "Automatically overwrites the oldest footage when the memory card is full, ensuring continuous and uninterrupted recording without manual intervention.",
+            "feat_img": "shopify://shop_images/Loop_Recording_1.png"
+          }
+        },
+        "need_block_Rjjqxd": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Motion Detection",
+            "feat_desc": "Our Dash Cams automatically start recording when they detect movement, providing security even when your vehicle is parked.",
+            "feat_img": "shopify://shop_images/Motion_Detection.png"
+          }
+        },
+        "need_block_GnmLbB": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Audio Recording",
+            "feat_desc": "Capturing sounds inside and around your vehicle to provide comprehensive evidence and additional context for every recorded event.",
+            "feat_img": "shopify://shop_images/Untitled_850_x_650_px_800_x_800_px.png"
+          }
+        },
+        "need_block_PyEdCa": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Wide Angle Lens",
+            "feat_desc": "Capture more of the road with our Dash Cams 170° wide-angle lenses, reducing blind spots and enhancing your driving safety.",
+            "feat_img": "shopify://shop_images/Wide_Angle.png"
+          }
+        },
+        "need_block_ViacaU": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "64GB SD Card",
+            "feat_desc": "Get started right away with our Dash Cams, which come with a 64GB SD card already installed, providing ample storage for your recordings.",
+            "feat_img": "shopify://shop_images/Micro_SD_CARD.png"
+          }
+        },
+        "need_block_iapmEe": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "BATTERY PROTECTION",
+            "feat_desc": "Our Dash Cams offer hardwiring options with built-in car battery protection, ensuring continuous power without draining your vehicle's battery.",
+            "feat_img": "shopify://shop_images/Car_Battery_Protection.png"
+          }
+        },
+        "need_block_UFzU4c": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Night Vision",
+            "feat_desc": "Our Dash Cams provide clear, detailed recordings even in low light (at night) conditions, ensuring your safety and security at all times.",
+            "feat_img": "shopify://shop_images/RANDOM.png"
+          }
+        },
+        "need_block_ggYkmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "REAR CAMERA",
+            "feat_desc": "Records the road behind you, capturing important footage to provide a comprehensive view of incidents, protect your evidence in case of an accident, and assist you with parking.",
+            "feat_img": "shopify://shop_images/Untitled_850_x_650_px_800_x_800_px_2.png"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_ntFaEb",
+        "need_block_F8iy8t",
+        "need_block_Rjjqxd",
+        "need_block_GnmLbB",
+        "need_block_PyEdCa",
+        "need_block_ViacaU",
+        "need_block_iapmEe",
+        "need_block_UFzU4c",
+        "need_block_ggYkmm"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_subtitle": "Features",
+        "section_title": "WE'VE GOT YOU COVERED!",
+        "section_des": "All Dash Cams sold on our website include the following features to ensure maximum confidence and safety while driving."
+      }
+    },
+    "index_section_savings_PHFX6H": {
+      "type": "index-section-savings",
+      "settings": {
+        "background": "shopify://shop_images/saving-bg.png",
+        "text_color": "",
+        "content": "SAVE UP TO 29% IN ANNUAL INSURANCE WITH OUR  COMPATIBLE UK DASH CAMS",
+        "btn_bg_color": "#ffffff",
+        "btn_text_color": "#000000",
+        "btn_text": "SAVE NOW",
+        "btn_link": "shopify://collections/shop-all"
+      }
+    },
+    "index_section_installmants_fCaVE4": {
+      "type": "index-section-installmants",
+      "settings": {
+        "background_1": "shopify://shop_images/installment-blk-1.png",
+        "text_color_1": "#ffffff",
+        "content_1": "BUY TODAY, <br> RECEIVE TOMORROW, <br>PAY LATER!",
+        "blk_icon_bg_1": "#f7a2c7",
+        "blk_icon_border_1": "#ffffff",
+        "blk_icon_1": "shopify://shop_images/Klarna-Logo.png",
+        "blk_icon_bg_2": "#acf4dd",
+        "blk_icon_border_2": "#ffffff",
+        "blk_icon_2": "shopify://shop_images/CP_logo_2.png",
+        "blk_icon_bg_3": "#ffffff",
+        "blk_icon_border_3": "#ffffff",
+        "background_2": "shopify://shop_images/Untitled_design_-_2024-06-17T183708.807.png",
+        "text_color_2": "#ffffff",
+        "content_2": "NEED HELP SELECTING A DASH CAM?",
+        "btn_bg": "#ffffff",
+        "btn_text_color": "#000000",
+        "support_text": "read our buying guide",
+        "support_link": "shopify://pages/user-guide"
+      }
+    },
+    "index_section_why_need_49QRLX": {
+      "type": "index-section-why-need",
+      "blocks": {
+        "need_block_B9LHg7": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "#c8ebfa",
+            "feat_blk_text_color": "",
+            "feat_blk_border_color": "",
+            "feat_icon": "shopify://shop_images/icon-car.png",
+            "feat_count": "1",
+            "feat_desc": "<p>Drive with assurance knowing you have evidence of any incident.</p><p>Constantly recording for any issues you may encounter on the road.</p>"
+          }
+        },
+        "need_block_Etkgwm": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "#c3d9f3",
+            "feat_blk_text_color": "",
+            "feat_blk_border_color": "",
+            "feat_icon": "shopify://shop_images/icon-list.png",
+            "feat_count": "2",
+            "feat_desc": "<p>Reduce the cost of your annual insurance costs.</p><p>Save up to 29% off by simply installing a Dashcam and informing your insurance provider.</p>"
+          }
+        },
+        "need_block_zijCRr": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "#dfd9e6",
+            "feat_blk_text_color": "",
+            "feat_blk_border_color": "",
+            "feat_icon": "shopify://shop_images/icon-papers.png",
+            "feat_count": "3",
+            "feat_desc": "<p>No evidence or witness usually results in a 50/50 claim</p><p>Protect your no claims bonus by preventing any 50/50 claims due to lack of evidence.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_B9LHg7",
+        "need_block_Etkgwm",
+        "need_block_zijCRr"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_subtitle": "",
+        "section_title": "Wondering why you need a dash cam?",
+        "section_des": "There are many reasons why you should install a Dash Cam in all vehicles, watch our video to understand the purpose behind having a Dashcam."
+      }
+    },
+    "index_custom_section_video_eVXWKD": {
+      "type": "index-custom-section-video",
+      "settings": {
+        "video_poster": "shopify://shop_images/video-poster.png",
+        "play_btn": "shopify://shop_images/icon-play.png",
+        "video_url": "https://www.youtube.com/watch?v=02jiiuTDAKg"
+      }
+    }
+  },
+  "order": [
+    "index_section_banner_hkaRCA",
+    "index_section_static_features_TAiJRC",
+    "index_section_product_collection_XnK7qE",
+    "index_section_promotion_hT643p",
+    "index_section_statistics_UKVpGn",
+    "index_section_review_VhAyA9",
+    "index_section_product_feature_kRgBck",
+    "index_section_savings_PHFX6H",
+    "index_section_installmants_fCaVE4",
+    "index_section_why_need_49QRLX",
+    "index_custom_section_video_eVXWKD"
+  ]
+}

@@ -1,0 +1,80 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "custom.overlay",
+  "name": "Overlay group",
+  "sections": {
+    "newsletter-popup": {
+      "type": "newsletter-popup",
+      "disabled": true,
+      "settings": {
+        "apparition_delay": 5,
+        "show_only_on_index": true,
+        "show_only_for_visitors": true,
+        "show_only_once": true,
+        "title": "Signup for our newsletter",
+        "button_text": "Subscribe",
+        "subtext": "Describe what your customers will receive when subscribing to your newsletter."
+      }
+    },
+    "privacy-banner": {
+      "type": "privacy-banner",
+      "disabled": true,
+      "settings": {
+        "privacy_bar_title": "Cookie policy",
+        "privacy_bar_content": "<p>We use cookies and similar technologies to provide the best experience on our website. Refer to our Privacy Policy for more information.</p>"
+      }
+    },
+    "cart-drawer": {
+      "type": "cart-drawer",
+      "settings": {
+        "show_cart_note": true,
+        "show_shipping_text": false,
+        "show_view_cart_button": false,
+        "show_checkout_button": true,
+        "show_payment_icon": true,
+        "payment_icons_img": "shopify://shop_images/pay.png",
+        "show_checkout_icon_block": true,
+        "text_color": "#79cbff",
+        "delivery_img": "shopify://shop_images/fast-delivery.webp",
+        "delivery_text": "Delivers Tomorrow",
+        "return_img": "shopify://shop_images/shield_2b850af8-7b5b-4ec2-8e4a-8da5d6af7108.webp",
+        "return_text": "1 Year Warranty",
+        "recommendations_title": "Frequently bought with:",
+        "products": [
+          "hard-wiring-kit",
+          "360-rotation-car-phone-holder",
+          "rfid-car-key-signal-blocker-box",
+          "rfid-car-key-signal-blocker-pouch",
+          "compact-adjustable-phone-holder",
+          "digital-tyre-inflator"
+        ],
+        "clearpay_img": "shopify://shop_images/CP_logo_2.png",
+        "product_card_background": "#ffffff",
+        "product_card_text_color": ""
+      }
+    },
+    "search-drawer": {
+      "type": "search-drawer",
+      "settings": {
+        "full_width": true,
+        "show_article_category": false,
+        "search_menu": "",
+        "search_menu_show_title": true
+      }
+    }
+  },
+  "order": [
+    "newsletter-popup",
+    "privacy-banner",
+    "cart-drawer",
+    "search-drawer"
+  ]
+}

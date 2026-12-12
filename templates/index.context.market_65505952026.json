@@ -1,0 +1,50 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "index_section_banner_hkaRCA": {
+      "settings": {
+        "title": "Ireland'S #1 Dash cam Provider"
+      },
+      "blocks": {}
+    },
+    "index_section_static_features_TAiJRC": {
+      "settings": {},
+      "blocks": {
+        "content_iVkbUV": {
+          "settings": {
+            "text": "Free Express delivery",
+            "desc": "Order before 4pm and have your Dash Cam delivered within 3 working days"
+          }
+        }
+      }
+    },
+    "index_section_why_need_49QRLX": {
+      "settings": {},
+      "blocks": {
+        "need_block_Etkgwm": {
+          "settings": {
+            "feat_desc": "<p>Reduce the cost of your annual insurance costs.</p><p>Save up to 29% by simply installing a Dash Cam and informing your insurance provider.</p>"
+          }
+        }
+      }
+    },
+    "index_section_savings_PHFX6H": {
+      "settings": {
+        "content": "SAVE UP TO  29% IN ANNUAL INSURANCE WITH OUR  COMPATIBLE DASH CAMS"
+      },
+      "blocks": {}
+    }
+  }
+}

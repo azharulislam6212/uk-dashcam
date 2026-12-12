@@ -1,0 +1,586 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1",
+            "custom_title": "Dash Cam Action (For Cycles & Helmets)"
+          }
+        },
+        "custom_reviews_iUM7e7": {
+          "type": "custom-reviews",
+          "settings": {
+            "img_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_text": "Rated 4.75 out of 281 reviews"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "methods_XGKNX3": {
+          "type": "methods",
+          "settings": {
+            "clearpay_img": "shopify://shop_images/Group_842.png",
+            "clearpay_text": "or 4 interest-free payments of £12.50 with",
+            "klarna_img": "shopify://shop_images/Group_843.png",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "caption_qPMeWA": {
+          "type": "caption",
+          "settings": {
+            "caption_1": "",
+            "caption_img_2": "shopify://shop_images/Icon_akar-tag.png",
+            "caption_2": "DOUBLE UP & SAVE A FURTHER £10.00 | 2 FOR £89.99<br> - JUST ADD TO CART!"
+          }
+        },
+        "text_FQKenD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Built for cyclists and motorbike riders, our Dash Cam Action is compact and easy to install. Featuring 1080P HD resolution and a 120° lens, it captures every detail of your ride. With a 4-hour battery life, wireless functionality, waterproofing, built-in microphone, and night vision, it’s your dependable all-weather, all-day riding companion.<br/><br/>✓ 1080P HD recording with a wide 120° lens<br/>✓ 4-hour battery life for extended use<br/>✓ Wireless and waterproof for any riding condition<br/>✓ Built-in microphone and night vision</p>"
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#81d7ff",
+            "atc_button_text_color": "#fffcfc",
+            "payment_button_background": "#73d3ff",
+            "payment_button_text_color": "#ffffff"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "disabled": true,
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "block",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "features_mxUqy8": {
+          "type": "features",
+          "settings": {
+            "feat_title": "top features",
+            "feat_img_1": "shopify://shop_images/1_a323acd1-6a63-4b4c-a355-61199ba0e5db.png",
+            "feat_text_1": "Full HD",
+            "feat_img_2": "shopify://shop_images/Untitled_design_-_2024-06-17T174934.040.png",
+            "feat_text_2": "Built-In Mic",
+            "feat_img_3": "shopify://shop_images/2K_QUALITY_6_033e870e-340a-485a-a559-e18bab040c8d.png",
+            "feat_text_3": "4 Hour Battery",
+            "feat_img_4": "shopify://shop_images/Untitled_design_-_2024-06-17T175140.929_35b5df7f-a0d8-48b8-b358-c668ca9bb838.png",
+            "feat_text_4": "6 Attachments",
+            "feat_img_5": "shopify://shop_images/9_52b89450-42dd-40c4-88e1-cb2791c9d54c.png",
+            "feat_text_5": "64GB SD Card",
+            "feat_img_6": "shopify://shop_images/Untitled_design_-_2024-06-17T175057.229.png",
+            "feat_text_6": "Weatherproof",
+            "feat_img_7": "shopify://shop_images/feather_1.png",
+            "feat_text_7": "Lightweight",
+            "feat_img_8": "shopify://shop_images/4_7213d377-7496-4c23-87b0-ac9f8d810f38.png",
+            "feat_text_8": "Night Vision",
+            "feat_img_9": "shopify://shop_images/Untitled_design_-_2024-06-17T173736.786.png",
+            "feat_text_9": "120° Angle",
+            "feat_img_10": "shopify://shop_images/vibration.png",
+            "feat_text_10": "Stable Video",
+            "feat_img_11": "shopify://shop_images/shutter-camera.png",
+            "feat_text_11": "Aluminium Shell",
+            "feat_img_12": "shopify://shop_images/2K_QUALITY_6_033e870e-340a-485a-a559-e18bab040c8d.png",
+            "feat_text_12": "",
+            "feat_img_13": "shopify://shop_images/photo-camera.png",
+            "feat_text_13": "Camera Mode",
+            "feat_text_14": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "rating",
+        "methods_XGKNX3",
+        "caption_qPMeWA",
+        "text_FQKenD",
+        "description",
+        "payment_terms",
+        "separator",
+        "buy_buttons",
+        "variant_picker",
+        "quantity_selector",
+        "features_mxUqy8"
+      ],
+      "settings": {
+        "custom_title": "Dash Cam Action",
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "dots",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": false,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": "",
+        "quantity_color": "#ffffff",
+        "add_to_cart_color": ""
+      }
+    },
+    "product_page_static_features_MLjWED": {
+      "type": "product-page-static-features",
+      "blocks": {
+        "content_GAKc4f": {
+          "type": "content",
+          "settings": {
+            "text": "Free next working day delivery"
+          }
+        },
+        "content_gNVxRt": {
+          "type": "content",
+          "settings": {
+            "text": "64GB SD CARD INSTALLED"
+          }
+        },
+        "content_eBbU3p": {
+          "type": "content",
+          "settings": {
+            "text": "1 YEAR WARRANTY"
+          }
+        }
+      },
+      "block_order": [
+        "content_GAKc4f",
+        "content_gNVxRt",
+        "content_eBbU3p"
+      ],
+      "settings": {
+        "background_color": "#13b0f3",
+        "text_color": "#ffffff"
+      }
+    },
+    "product_page_features_RifWqt": {
+      "type": "product-page-features",
+      "blocks": {
+        "need_block_eJ7Rmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/iad1la3i.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#ffffff",
+            "feat_border_color": "",
+            "feat_text": "G-Sensor"
+          }
+        },
+        "need_block_hmbJre": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/ds3vz9up.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Night<br>Vision"
+          }
+        },
+        "need_block_p4e3T3": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/55308.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Loop<br>Recording"
+          }
+        },
+        "need_block_c4bLDD": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-05-30T001016.174.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "G-Sensor"
+          }
+        },
+        "need_block_7tkGmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/cam_01_20868c1c-5364-4859-a121-ee4cfc76102c.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#fafdfd",
+            "feat_border_color": "#151515",
+            "feat_text": "170° Wide Angle"
+          }
+        },
+        "need_block_TUP9At": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-05-30T001016.174.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "24/7 Parking Monitoring"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_eJ7Rmm",
+        "need_block_hmbJre",
+        "need_block_p4e3T3",
+        "need_block_c4bLDD",
+        "need_block_7tkGmm",
+        "need_block_TUP9At"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "#ffffff",
+        "section_text_color": "#000000",
+        "section_title": "technical features",
+        "section_des": "Explore the cutting-edge technology and advanced features of the Dash Cam Pro for ultimate driving security"
+      }
+    },
+    "product_page_in_box_zbDwPr": {
+      "type": "product-page-in-box",
+      "blocks": {
+        "need_block_jHiz3H": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Dashcam_Action_3.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "DASH CAM ACTION"
+          }
+        },
+        "need_block_Vrq79Y": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/37_cb9bbda2-69de-44ab-acf6-a34af90e4e8c.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "64GB SD CARD"
+          }
+        },
+        "need_block_KVbtMQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Dashcam_Action_4.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "HELMET ATTACHMENT"
+          }
+        },
+        "need_block_qVy4CG": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/31_51ff22db-580a-450c-9b30-57525bba9121.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "HANDLEBAR ATTACHMENT"
+          }
+        },
+        "need_block_twTxhk": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-06-17T233643.898.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "STABILISER BRACKET"
+          }
+        },
+        "need_block_yqxq3Q": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Dashcam_Action_7.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "LANYARD"
+          }
+        },
+        "need_block_AUNN6b": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Dashcam_Action_8.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "USB TO MICRO-USB"
+          }
+        },
+        "need_block_tNE8gN": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Dashcam_Action_10.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "MANUAL"
+          }
+        },
+        "need_block_mGKwcy": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Dashcam_Action_2.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "GIFT BOX"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_jHiz3H",
+        "need_block_Vrq79Y",
+        "need_block_KVbtMQ",
+        "need_block_qVy4CG",
+        "need_block_twTxhk",
+        "need_block_yqxq3Q",
+        "need_block_AUNN6b",
+        "need_block_tNE8gN",
+        "need_block_mGKwcy"
+      ],
+      "settings": {
+        "section_bg_color": "#f2f2f2",
+        "section_text_color": "",
+        "section_title": "What's in the box?",
+        "section_des": ""
+      }
+    },
+    "product_page_specifications_f7bXLL": {
+      "type": "product-page-specifications",
+      "blocks": {
+        "need_block_VmwGFM": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "01",
+            "spec_title": "1920x1080",
+            "spec_text": "Video Resolution"
+          }
+        },
+        "need_block_fjDpBQ": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "02",
+            "spec_title": "120°",
+            "spec_text": "Wide Angle"
+          }
+        },
+        "need_block_LzqYYV": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "03",
+            "spec_title": "350 Grams",
+            "spec_text": "Weight"
+          }
+        },
+        "need_block_R6Hwiz": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "04",
+            "spec_title": "4 Hours",
+            "spec_text": "Battery"
+          }
+        },
+        "need_block_CUFT3C": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "05",
+            "spec_title": "78",
+            "spec_text": "Languages"
+          }
+        },
+        "need_block_PD3B76": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "06",
+            "spec_title": "500 Pixels",
+            "spec_text": "Photo Mode"
+          }
+        },
+        "need_block_7eUrRf": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "08",
+            "spec_title": "30FPS/60FPS",
+            "spec_text": "Frames Per Second"
+          }
+        },
+        "need_block_AGMbKm": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "07",
+            "spec_title": "Up to 128GB",
+            "spec_text": "Storage Support"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_VmwGFM",
+        "need_block_fjDpBQ",
+        "need_block_LzqYYV",
+        "need_block_R6Hwiz",
+        "need_block_CUFT3C",
+        "need_block_PD3B76",
+        "need_block_7eUrRf",
+        "need_block_AGMbKm"
+      ],
+      "settings": {
+        "section_bg_color": "#fafdfd",
+        "section_text_color": "",
+        "section_title": "Specifications",
+        "section_des": ""
+      }
+    },
+    "product_page_support_KaPiTY": {
+      "type": "product-page-support",
+      "blocks": {
+        "need_block_e48LYj": {
+          "type": "need_block",
+          "settings": {
+            "question": "Is the dashcam action suitable for all motorbikes & cyclist?",
+            "answer": "Our Dash Cam Action has various installation methods, therefore, being fit for purpose for all motorbike riders and cyclist. It can be attached to the handlebar as well as a helmet."
+          }
+        },
+        "need_block_xpBfbm": {
+          "type": "need_block",
+          "settings": {
+            "question": "I need a longer battery life, what do I do?",
+            "answer": "Our Dash Cam Action provides a minimum of 4 hours on the highest video setting. If you require longer usage, we recommend purchasing our two-bundle deal. Switching between the cameras is quick and simple, ensuring continuous coverage."
+          }
+        },
+        "need_block_kdTEti": {
+          "type": "need_block",
+          "settings": {
+            "question": "Does the Dash Cam Action support continuous loop recording?",
+            "answer": "Yes, the Dash Cam Action supports continuous loop recording. This feature ensures that when the storage capacity is reached, the oldest footage is automatically overwritten with new recordings, providing uninterrupted coverage without the need to manually delete old files. If you would prefer not to overwrite you can adjust this in the settings."
+          }
+        },
+        "need_block_n8iXW9": {
+          "type": "need_block",
+          "settings": {
+            "question": "How does the Dash Cam Action handle extreme weather conditions?",
+            "answer": "The Dash Cam Action is built to be waterproof and weather-resistant, making it suitable for use in various weather conditions, including rain and snow."
+          }
+        }
+      },
+      "block_order": [
+        "need_block_e48LYj",
+        "need_block_xpBfbm",
+        "need_block_kdTEti",
+        "need_block_n8iXW9"
+      ],
+      "settings": {
+        "section_bg_color": "#f1f1f1",
+        "section_text_color": "#6b6b6b",
+        "section_title": "Frequently Asked Questions",
+        "caption": "See what questions other customers have had!",
+        "contact_bg_color": "#d7dadf",
+        "contact_text_color": "#000000",
+        "contact_title": "Looking for an answer?",
+        "contact_desc": "Get in touch via the form below and a member of staff will get back to you within 1 working day!",
+        "contact_img": "shopify://shop_images/Group_942.png"
+      }
+    },
+    "1717013687aa44515d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_DrpdKg": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_DrpdKg"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_page_static_features_MLjWED",
+    "product_page_features_RifWqt",
+    "product_page_in_box_zbDwPr",
+    "product_page_specifications_f7bXLL",
+    "product_page_support_KaPiTY",
+    "1717013687aa44515d"
+  ]
+}

@@ -1,0 +1,70 @@
+
+<!-- Dash Cam Statistics -->
+<section id="statistic" style="background-color: {{ section.settings.bg_color }}; color: {{ section.settings.text_color }};">
+  <div class="custom-container">
+    <div class="custom-row">
+      {% for block in section.blocks %}
+      <div class="custom-col-3">
+        <div class="statistic-card">
+          {% if block.settings.subtitle != blank %}
+            <h6 class="subheading">{{ block.settings.subtitle }}</h6>
+          {% endif %}
+          {% if block.settings.count != blank %}
+            <h2 class="heading gradient-text"><span class="number counter" data-target="{{ block.settings.count }}">{{ block.settings.count }}</span>%</h2>
+          {% endif %}
+          {% if block.settings.desc != blank %}
+            <p>{{ block.settings.desc }}</p>
+          {% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Custom Statistic",
+  "settings": [
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color"
+    }
+  ],
+  "blocks":[
+    {
+      "type": "statistic_block",
+      "name": "Statistic Block",
+      "settings": [
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Subtitle Text"
+        },
+        {
+          "type": "text",
+          "id": "count",
+          "label": "Counting"
+        },
+        {
+          "type": "text",
+          "id": "desc",
+          "label": "Description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Statistic"
+    }
+  ]
+}
+{% endschema %}
+

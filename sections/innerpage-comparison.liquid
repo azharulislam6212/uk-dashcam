@@ -1,0 +1,447 @@
+<section id="compare" style="background-color:{{ section.settings.section_bg_color }};color: {{ section.settings.section_text_color }}">
+  <div class="custom-container">
+    <div class="top-title">
+      {% if section.settings.section_title != blank %}<h2 class="heading gradient-text">{{ section.settings.section_title }}</h2>{% endif %}
+      {% if section.settings.section_des != blank %}<p>{{ section.settings.section_des }}</p>{% endif %}
+    </div>
+    <div class="wrapper">
+      <div class="content">
+        <div class="empty-div"></div>
+         <div class="text">
+            {% if section.settings.content != blank %}
+              {{ section.settings.content }}
+            {% endif %} 
+         </div>
+      </div>
+      <div class="outer">
+        {% for block in section.blocks %}
+        <div class="compare-card">
+          <div class="compare-card-head">
+            <div class="icon">
+              {% if block.settings.product_image != blank %} <img src="{{ block.settings.product_image | image_url }}" alt="stars">  {% endif %}  
+            </div>
+            {% if block.settings.product_title != blank %}
+              <h6>{{ block.settings.product_title}}</h6>
+            {% endif %}  
+            <div class="prodcut-review">
+              <div class="stars">
+                {% if block.settings.star_image1 != blank %} <img src="{{ block.settings.star_image1 | image_url }}" alt="stars">  {% endif %}
+                {% if block.settings.star_image2 != blank %} <img src="{{ block.settings.star_image2 | image_url }}" alt="stars">  {% endif %}
+                {% if block.settings.star_image3 != blank %} <img src="{{ block.settings.star_image3 | image_url }}" alt="stars">  {% endif %}
+                {% if block.settings.star_image4 != blank %} <img src="{{ block.settings.star_image4 | image_url }}" alt="stars">  {% endif %}
+                {% if block.settings.star_image5 != blank %} <img src="{{ block.settings.star_image5 | image_url }}" alt="stars">  {% endif %}
+              </div>
+              <span class="review-text">{{ block.settings.reviews_count }}</span>
+            </div>
+            {% if block.settings.product_desc != blank %}
+              <p>{{ block.settings.product_desc}}</p>
+            {% endif %} 
+          </div>
+          <div class="compare-card-body">
+            <ul class="feat-list">
+              {% if block.settings.feat_icon_1 != blank or block.settings.feat_text_1 != blank %}
+                <li>
+                  {% if block.settings.feat_icon_1 != blank %}
+                    <img src="{{ block.settings.feat_icon_1 | image_url }}">
+                  {% endif %}
+                  <span>{{ block.settings.feat_text_1}}</span>
+                </li>
+                {% endif %}
+                {% if block.settings.feat_icon_2 != blank or block.settings.feat_text_2 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_2 != blank %}
+                      <img src="{{ block.settings.feat_icon_2 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_2}}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_3 != blank or block.settings.feat_text_3 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_3 != blank %}
+                      <img src="{{ block.settings.feat_icon_3 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_3}}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_4 != blank or block.settings.feat_text_4 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_4 != blank %}
+                      <img src="{{ block.settings.feat_icon_4 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_4}}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_5 != blank or block.settings.feat_text_5 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_5 != blank %}
+                      <img src="{{ block.settings.feat_icon_5 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_5}}</span>
+                </li>
+                {% endif %}
+                {% if block.settings.feat_icon_6 != blank or block.settings.feat_text_6 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_6 != blank %}
+                      <img src="{{ block.settings.feat_icon_6 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_6}}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_7 != blank or block.settings.feat_text_7 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_7 != blank %}
+                      <img src="{{ block.settings.feat_icon_7 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_7}}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_8 != blank or block.settings.feat_text_8 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_8 != blank %}
+                      <img src="{{ block.settings.feat_icon_8 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_8 }}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_9 != blank or block.settings.feat_text_9 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_9 != blank %}
+                      <img src="{{ block.settings.feat_icon_9 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_9 }}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_10 != blank or block.settings.feat_text_10 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_10 != blank %}
+                      <img src="{{ block.settings.feat_icon_10 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_10}}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_11 != blank or block.settings.feat_text_11 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_11 != blank %}
+                      <img src="{{ block.settings.feat_icon_11 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_11}}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_12 != blank or block.settings.feat_text_12 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_12 != blank %}
+                      <img src="{{ block.settings.feat_icon_12 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_12}}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_13 != blank or block.settings.feat_text_13 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_13 != blank %}
+                      <img src="{{ block.settings.feat_icon_13 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_13}}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_14 != blank or block.settings.feat_text_14 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_14 != blank %}
+                      <img src="{{ block.settings.feat_icon_14 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_14}}</span>
+                  </li>
+                {% endif %}
+                {% if block.settings.feat_icon_15 != blank or block.settings.feat_text_15 != blank %}
+                  <li>
+                    {% if block.settings.feat_icon_15 != blank %}
+                      <img src="{{ block.settings.feat_icon_15 | image_url }}">
+                    {% endif %}
+                    <span>{{ block.settings.feat_text_15}}</span>
+                  </li>
+                {% endif %}
+            </ul>
+          </div>
+          <div class="compare-card-footer">
+            {% if block.settings.sale_price != blank %}
+            <div class="pro-price">{% if block.settings.old_price != blank %}<sub>{{ block.settings.old_price }}</sub><br>{% endif %}{{ block.settings.sale_price }}</div>
+            {% endif %}
+            {% if block.settings.btn_text != blank %}<a href="{{ block.settings.btn_url }}" class="btn">{{block.settings.btn_text}}</a>{% endif %}
+          </div>
+            
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  </section>
+
+
+
+
+{% schema %}
+{
+  "name": "Product Comparison",
+  "settings": [
+    {
+      "type": "color",
+      "id": "section_bg_color",
+      "label": "Section Background color"
+    },
+    {
+      "type": "color",
+      "id": "section_text_color",
+      "label": "Section text color"
+    },
+    {
+      "type": "text",
+      "id": "section_title",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "section_des",
+      "label": "Description"
+    },
+    {
+      "type": "html",
+      "id": "content",
+      "label": "Add Content"
+    }
+  ],
+  "blocks":[
+    {
+      "type": "product_block",
+      "name": "Compare Block",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "product_image",
+          "label": "Add Image"
+        },
+        {
+          "type": "text",
+          "id": "product_title",
+          "label": "Add Heading"
+        },
+        {
+          "type": "text",
+          "id": "product_desc",
+          "label": "Add Description"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "star_image1",
+          "label": "Star"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "star_image2",
+          "label": "Star"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "star_image3",
+          "label": "Star"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "star_image4",
+          "label": "Star"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "star_image5",
+          "label": "Star"
+        },
+        {
+          "type" : "text",
+          "id" : "reviews_count",
+          "label" : "Reviews count"
+        },
+        {
+          "type": "text",
+          "id": "old_price",
+          "label": "Add Old Price"
+        },
+        {
+          "type": "text",
+          "id": "sale_price",
+          "label": "Add Sale Price"
+        },
+        {
+          "type": "text",
+          "id": "btn_text",
+          "label": "Button"
+        },
+        {
+          "type": "url",
+          "id": "btn_url",
+          "label": "Button url"
+        },
+        {
+          "type": "header",
+          "content": "Product Features"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_1",
+          "label": "Add Camer Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_1",
+          "label" : "Add Camer Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_2",
+          "label": "Add SD Card Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_2",
+          "label" : "Add SD Card Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_3",
+          "label": "Add Battery Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_3",
+          "label" : "Add Battery Feature Text"
+        },
+        
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_4",
+          "label": "Add Resolution Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_4",
+          "label" : "Add Resolution Feature Text"
+        },
+        
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_5",
+          "label": "Add Night Vision Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_5",
+          "label" : "Add Night Vision Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_6",
+          "label": "Add Quality Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_6",
+          "label" : "Add Quality Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_7",
+          "label": "Add Touch Screen Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_7",
+          "label" : "Add Touch Screen Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_8",
+          "label": "Add Touch Screen Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_8",
+          "label" : "Add Touch Screen Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_9",
+          "label": "Add Touch Screen Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_9",
+          "label" : "Add Touch Screen Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_10",
+          "label": "Add Touch Screen Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_10",
+          "label" : "Add Touch Screen Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_11",
+          "label": "Add Touch Screen Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_11",
+          "label" : "Add Touch Screen Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_12",
+          "label": "Add Touch Screen Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_12",
+          "label" : "Add Touch Screen Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_13",
+          "label": "Add Touch Screen Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_13",
+          "label" : "Add Touch Screen Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_14",
+          "label": "Add Touch Screen Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_14",
+          "label" : "Add Touch Screen Feature Text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_15",
+          "label": "Add Touch Screen Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_15",
+          "label" : "Add Touch Screen Feature Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Comparison"
+    }
+  ]
+}
+{% endschema %}
+

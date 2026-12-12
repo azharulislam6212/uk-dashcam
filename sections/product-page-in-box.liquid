@@ -1,0 +1,87 @@
+<!-- Dashcam Features -->
+<section id="what-in-box" style="background-color:{{ section.settings.section_bg_color }};color: {{ section.settings.section_text_color }}">
+  <div class="custom-container">
+    <div class="title-area">
+      {% if section.settings.section_title != blank %}<h2 class="heading gradient-text">{{ section.settings.section_title }}</h2>{% endif %}
+      {% if section.settings.section_des != blank %}<p>{{ section.settings.section_des }}</p>{% endif %}
+    </div>
+    <div id="slick-what-in-box">
+    {% for block in section.blocks %}
+    <div class="items">
+      <div class="content">
+        <div class="inner-txt">
+          {% if block.settings.feat_img != blank %}
+            <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.feat_img | image_url }}">
+          {% endif %}
+          {% if block.settings.feat_text != blank %}
+          <div class="feat-text" style="background-color:{{ block.settings.feat_bg_color }};color: {{ block.settings.feat_text_color}};">{{ block.settings.feat_text}}</div>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Whats In The Box",
+  "settings": [
+    {
+      "type": "color",
+      "id": "section_bg_color",
+      "label": "Section Background color"
+    },
+    {
+      "type": "color",
+      "id": "section_text_color",
+      "label": "Section text color"
+    },
+    {
+      "type": "text",
+      "id": "section_title",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "section_des",
+      "label": "Description"
+    }
+  ],
+  "blocks":[
+    {
+      "type": "need_block",
+      "name": "Box Block",
+      "settings": [
+        {
+          "type" : "image_picker",
+          "id" : "feat_img",
+          "label": " Image"
+        },
+        {
+          "type": "color",
+          "id": "feat_bg_color",
+          "label": "Block Background color"
+        },
+        {
+          "type": "color",
+          "id": "feat_text_color",
+          "label": "Block Text color"
+        },
+        {
+          "type": "text",
+          "id": "feat_text",
+          "label": "Block Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Whats In The Box"
+    }
+  ]
+}
+{% endschema %}
+

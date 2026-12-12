@@ -1,0 +1,130 @@
+<!-- Dashcam Features -->
+<section id="dash-features" style="background-color:{{ section.settings.section_bg_color }};color: {{ section.settings.section_text_color }}">
+  <div class="custom-container">
+    <div class="title-area">
+      {% if section.settings.section_subtitle != blank %}<h6 class="subheading">{{ section.settings.section_subtitle }}</h6>{% endif %}
+      {% if section.settings.section_title != blank %}<h2 class="heading gradient-text">{{ section.settings.section_title }}</h2>{% endif %}
+      {% if section.settings.section_des != blank %}<p>{{ section.settings.section_des }}</p>{% endif %}
+    </div>
+  </div>
+  <div id="feat-content-slick" class="custom-container">
+    {% for block in section.blocks %}
+    <div class="items">
+      <div class="custom-row">
+        <div class="custom-col-6">
+          <div class="content" style="background-color:{{ block.settings.feat_blk_bg_color }};color: {{ block.settings.feat_blk_text_color }}">
+            <div class="inner-txt">
+              {% if block.settings.feat_icon != blank %}
+                <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.feat_icon | image_url }}">
+              {% endif %}
+              {% if block.settings.feat_title != blank %}
+              <h2 class="heading">{{ block.settings.feat_title}}</h2>
+              {% endif %}
+              {% if block.settings.feat_desc != blank %}
+              <p>{{ block.settings.feat_desc }}</p>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+        <div class="custom-col-6">
+          <div class="img_blk">
+            {% if block.settings.feat_img != blank %}
+                <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.feat_img | image_url }}">
+              {% endif %}
+          </div>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="custom-container">
+    <div id="feat-title-slick">
+      {% for block in section.blocks %}
+      <div class="items">
+        <div class="feat-name">
+          {% if block.settings.feat_title != blank %}
+          <p>{{ block.settings.feat_title}}</p>
+          {% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Custom Product Features",
+  "settings": [
+    {
+      "type": "color",
+      "id": "section_bg_color",
+      "label": "Section Background color"
+    },
+    {
+      "type": "color",
+      "id": "section_text_color",
+      "label": "Section text color"
+    },
+    {
+      "type": "text",
+      "id": "section_subtitle",
+      "label": "Subheading"
+    },
+    {
+      "type": "text",
+      "id": "section_title",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "section_des",
+      "label": "Description"
+    }
+  ],
+  "blocks":[
+    {
+      "type": "need_block",
+      "name": "Feature Feature",
+      "settings": [
+        {
+          "type": "color",
+          "id": "feat_blk_bg_color",
+          "label": "Feature Block Background Color"
+        },
+        {
+          "type": "color",
+          "id": "feat_blk_text_color",
+          "label": "Feature Block Text Color"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon",
+          "label": "Feature Block Icon"
+        },
+        {
+          "type": "text",
+          "id": "feat_title",
+          "label": "Feature Block Heading"
+        },
+        {
+          "type": "text",
+          "id": "feat_desc",
+          "label": "Feature Block Description"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_img",
+          "label": "Feature Block Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Product Features"
+    }
+  ]
+}
+{% endschema %}
+

@@ -1,0 +1,77 @@
+<section id="vision__banner">
+  <div class="custom-container">
+      <div class="wrapper" style="background-image: url('{{ section.settings.background | image_url }}');">
+          <div class="text" style="color: {{ section.settings.text_color }};">
+          {% if section.settings.title != blank %}
+            <h2 class="heading">{{ section.settings.title }}</h2>
+          {% endif %}
+          {% if section.settings.description != blank %}
+            {{ section.settings.description }}
+          {% endif %}
+          </div>
+          {% if section.settings.image != blank %}
+          <div class="image for-desktop">
+              <img src="{{ section.settings.image | image_url }}" alt="">
+          </div>
+          {% endif %}
+          {% if section.settings.image_mob != blank %}
+          <div class="image for-mob">
+              <img src="{{ section.settings.image_mob | image_url }}" alt="">
+          </div>
+          {% endif %}
+      </div>
+  </div>
+</section>
+
+  
+{% schema %}
+{
+  "name": "Custom Innerpage Banner",
+  "settings": [
+    {
+      "type" : "image_picker",
+      "id" : "background",
+      "label": "Background Image"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Banner Text Color"
+    },
+	{
+      "type": "text",
+      "id": "title",
+      "label": "Enter Title Here"
+    },
+    {
+      "id": "description",
+      "type": "richtext",
+      "label": "Enter Description"
+    },
+    {
+      "type" : "image_picker",
+      "id" : "image",
+      "label": "Add Image"
+    },
+    {
+      "type" : "image_picker",
+      "id" : "image_mob",
+      "label": "Add Image for Mobile"
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "Custom Innerpage Banner",
+      "category": "Custom Sections"
+    }
+  ]
+}
+{% endschema %}
+
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

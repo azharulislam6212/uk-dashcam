@@ -1,0 +1,722 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1",
+            "custom_title": "Dash Cam Pro (Front + Rear)"
+          }
+        },
+        "custom_reviews_iUM7e7": {
+          "type": "custom-reviews",
+          "settings": {
+            "img_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_text": "Rated 4.79 out of 372 reviews"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "methods_XGKNX3": {
+          "type": "methods",
+          "settings": {
+            "clearpay_img": "shopify://shop_images/Group_842.png",
+            "clearpay_text": "or 4 interest-free payments of £14.99 with",
+            "klarna_img": "shopify://shop_images/Group_843.png",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "caption_qPMeWA": {
+          "type": "caption",
+          "settings": {
+            "caption_img_1": "shopify://shop_images/discount.png",
+            "caption_1": "FURTHER DISCOUNT:  BUY 2 FOR £260!",
+            "caption_img_2": "shopify://shop_images/memory-card_1.png",
+            "caption_2": "INCLUDES FREE 64GB SD CARD (WORTH £14.99)"
+          }
+        },
+        "text_FQKenD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Make every drive safer with the New and Improved Dash Cam Pro by Dash Vision. Engineered with a sharper 1080p lens, 170° ultra-wide view, enhanced night vision and dual front and rear coverage, it captures every detail the moment your engine starts. With smart recording modes and crash-locking G-Sensor protection, your evidence stays safe and clear whenever needed.<br/><br/>&nbsp;✓ Parking mode with Hard Wiring Kit (sold separately)<br/>&nbsp;✓ Helps lower insurance costs<br/>&nbsp;✓ Dual lens coverage for total visibility<br/>&nbsp;✓ Easy, fast, plug-and-ride setup</p>"
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#2f393f",
+            "atc_button_text_color": "#fffcfc",
+            "payment_button_background": "#73d3ff",
+            "payment_button_text_color": "#ffffff"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "block",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "features_mxUqy8": {
+          "type": "features",
+          "settings": {
+            "feat_title": "top features",
+            "feat_img_1": "shopify://shop_images/1._Icons-01.png",
+            "feat_text_1": "Full HD 1080P",
+            "feat_img_2": "shopify://shop_images/1._Icons-02.png",
+            "feat_text_2": "64GB SD Card",
+            "feat_img_3": "shopify://shop_images/1._Icons-03.png",
+            "feat_text_3": "Motion Detection",
+            "feat_img_4": "shopify://shop_images/1._Icons-04.png",
+            "feat_text_4": "3.0\" LTPS Display",
+            "feat_img_5": "shopify://shop_images/1._Icons-05.png",
+            "feat_text_5": "Night Vision",
+            "feat_img_6": "shopify://shop_images/1._Icons-06.png",
+            "feat_text_6": "G-Sensor",
+            "feat_img_7": "shopify://shop_images/1._Icons-07.png",
+            "feat_text_7": "Loop Recording",
+            "feat_img_8": "shopify://shop_images/1._Icons-08.png",
+            "feat_text_8": "Audio Recording",
+            "feat_img_9": "shopify://shop_images/1._Icons-09.png",
+            "feat_text_9": "Rear Camera",
+            "feat_img_10": "shopify://shop_images/1._Icons-10.png",
+            "feat_text_10": "170° Ultra-Wide",
+            "feat_img_11": "shopify://shop_images/1._Icons-11.png",
+            "feat_text_11": "Plug In & Ride",
+            "feat_img_12": "shopify://shop_images/1._Icons-12.png",
+            "feat_text_12": "12+ Languages",
+            "feat_text_13": "",
+            "feat_text_14": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "rating",
+        "methods_XGKNX3",
+        "caption_qPMeWA",
+        "text_FQKenD",
+        "description",
+        "payment_terms",
+        "separator",
+        "buy_buttons",
+        "variant_picker",
+        "quantity_selector",
+        "features_mxUqy8"
+      ],
+      "settings": {
+        "custom_title": "Dash Cam Pro",
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "dots",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": false,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": "",
+        "quantity_color": "#ffffff",
+        "add_to_cart_color": "#e4f4fd"
+      }
+    },
+    "product_page_static_features_MLjWED": {
+      "type": "product-page-static-features",
+      "blocks": {
+        "content_GAKc4f": {
+          "type": "content",
+          "settings": {
+            "text": "FAST & FREE  DELIVERY"
+          }
+        },
+        "content_gNVxRt": {
+          "type": "content",
+          "settings": {
+            "text": "64GB SD CARD INSTALLED"
+          }
+        },
+        "content_eBbU3p": {
+          "type": "content",
+          "settings": {
+            "text": "1 YEAR WARRANTY"
+          }
+        },
+        "content_NhdEA6": {
+          "type": "content",
+          "settings": {
+            "text": "SAVE ON INSURANCE COSTS!"
+          }
+        }
+      },
+      "block_order": [
+        "content_GAKc4f",
+        "content_gNVxRt",
+        "content_eBbU3p",
+        "content_NhdEA6"
+      ],
+      "settings": {
+        "background_color": "#3b7ff7",
+        "text_color": "#ffffff"
+      }
+    },
+    "product_page_features_RifWqt": {
+      "type": "product-page-features",
+      "blocks": {
+        "need_block_eJ7Rmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/iad1la3i.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#ffffff",
+            "feat_border_color": "",
+            "feat_text": "G-Sensor"
+          }
+        },
+        "need_block_hmbJre": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/ds3vz9up.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Night<br>Vision"
+          }
+        },
+        "need_block_p4e3T3": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/55308.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Loop<br>Recording"
+          }
+        },
+        "need_block_c4bLDD": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-05-30T001016.174.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "G-Sensor"
+          }
+        },
+        "need_block_7tkGmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/cam_01_20868c1c-5364-4859-a121-ee4cfc76102c.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#fafdfd",
+            "feat_border_color": "#151515",
+            "feat_text": "170° Wide Angle"
+          }
+        },
+        "need_block_TUP9At": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-05-30T001016.174.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "24/7 Parking Monitoring"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_eJ7Rmm",
+        "need_block_hmbJre",
+        "need_block_p4e3T3",
+        "need_block_c4bLDD",
+        "need_block_7tkGmm",
+        "need_block_TUP9At"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "#ffffff",
+        "section_text_color": "#000000",
+        "section_title": "technical features",
+        "section_des": "Explore the cutting-edge technology and advanced features of the Dash Cam Pro for ultimate driving security"
+      }
+    },
+    "index_section_product_feature_R8WYpQ": {
+      "type": "index-section-product-feature",
+      "blocks": {
+        "need_block_XmN7iT": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "CRASH PROTECTION",
+            "feat_desc": "Detects sudden movement and secures the key clip so your important footage stays safe when it counts.",
+            "feat_img": "shopify://shop_images/Crash_Protection_1.png"
+          }
+        },
+        "need_block_dJJm9T": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "MOTION WATCH",
+            "feat_desc": "Starts capturing the moment it senses activity around your car. Ideal for parking areas and night time security.",
+            "feat_img": "shopify://shop_images/Motion_Watch_1.png"
+          }
+        },
+        "need_block_7PRVVE": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "CLEAR FOOTAGE AT NIGHT",
+            "feat_desc": "Improved night performance delivers brighter, sharper footage on dark roads for safer reviewing later.",
+            "feat_img": "shopify://shop_images/Clear_Footage_At_Night_1.png"
+          }
+        },
+        "need_block_HJnBMh": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "AUTO LOOP RECORD",
+            "feat_desc": "Continues filming without gaps and replaces older clips automatically once storage fills up.",
+            "feat_img": "shopify://shop_images/Auto_Loop_Record_1.png"
+          }
+        },
+        "need_block_VHiNeG": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "AUDIO CAPTURE",
+            "feat_desc": "Picks up voices and ambient sound in the cabin. Helps provide clearer context for incidents and claims.",
+            "feat_img": "shopify://shop_images/Audio_Capture_1.png"
+          }
+        },
+        "need_block_9CAKjQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "REAR VIEW COVERAGE",
+            "feat_desc": "Records behind your vehicle for extra coverage. Helps with parking and keeps blind spots fully monitored.",
+            "feat_img": "shopify://shop_images/Rear_View_Coverage_1.png"
+          }
+        },
+        "need_block_izqfkE": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "INCLUDED 64GB SD CARD",
+            "feat_desc": "Arrives ready to use with a fast card installed. Supports smooth recording with dependable space.",
+            "feat_img": "shopify://shop_images/SD_Card_1.png"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_XmN7iT",
+        "need_block_dJJm9T",
+        "need_block_7PRVVE",
+        "need_block_HJnBMh",
+        "need_block_VHiNeG",
+        "need_block_9CAKjQ",
+        "need_block_izqfkE"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_subtitle": "",
+        "section_title": "KEY BENEFITS",
+        "section_des": ""
+      }
+    },
+    "product_page_in_box_zbDwPr": {
+      "type": "product-page-in-box",
+      "blocks": {
+        "need_block_mGKwcy": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/1_b11b401e-62f2-4631-940d-643f354ff38f.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "DASH CAM PRO (NEW & IMPROVED)"
+          }
+        },
+        "need_block_jHiz3H": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/2_ef2dad8e-fa73-47f8-abee-cdae950a74d6.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "64GB MICRO SD CARD"
+          }
+        },
+        "need_block_7MAJd7": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/3_1.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "CIGARETTE LIGHTER CHARGER"
+          }
+        },
+        "need_block_Vrq79Y": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/3_2d14e082-5d1d-4609-bfb9-71a35309b184.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "SUCTION MOUNT"
+          }
+        },
+        "need_block_twTxhk": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/6_7fc50c49-467d-4464-973d-1a9f3e6be8b7.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "USER MANUAL"
+          }
+        },
+        "need_block_JAzhFh": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Rear_Camera.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "REAR VIEW CAMERA"
+          }
+        },
+        "need_block_Tzeqe6": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Rear_Camera_Wire.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "5.5M REAR CAMERA WIRE"
+          }
+        },
+        "need_block_KVbtMQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/2_1_4a8b454c-299c-4b4f-a8e1-17669de4b275.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "USB-C CABLE"
+          }
+        },
+        "need_block_qVy4CG": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "feat_img": "shopify://shop_images/9_a7c33cc9-841b-4458-9fa8-9e48ac3fbff9.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "DASH CAM PACKAGING"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_mGKwcy",
+        "need_block_jHiz3H",
+        "need_block_7MAJd7",
+        "need_block_Vrq79Y",
+        "need_block_twTxhk",
+        "need_block_JAzhFh",
+        "need_block_Tzeqe6",
+        "need_block_KVbtMQ",
+        "need_block_qVy4CG"
+      ],
+      "settings": {
+        "section_bg_color": "#f2f2f2",
+        "section_text_color": "",
+        "section_title": "What's in the box?",
+        "section_des": ""
+      }
+    },
+    "product_page_specifications_f7bXLL": {
+      "type": "product-page-specifications",
+      "blocks": {
+        "need_block_VmwGFM": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "01",
+            "spec_title": "1080p",
+            "spec_text": "Full HD"
+          }
+        },
+        "need_block_fjDpBQ": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "02",
+            "spec_title": "170°",
+            "spec_text": "Ultra-Wide"
+          }
+        },
+        "need_block_LzqYYV": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "03",
+            "spec_title": "3.0\"",
+            "spec_text": "LTPS Display"
+          }
+        },
+        "need_block_R6Hwiz": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "04",
+            "spec_title": "Loop",
+            "spec_text": "Recording"
+          }
+        },
+        "need_block_CUFT3C": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "05",
+            "spec_title": "12",
+            "spec_text": "Languages"
+          }
+        },
+        "need_block_PD3B76": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "06",
+            "spec_title": "500 Pixels",
+            "spec_text": "Photo Mode"
+          }
+        },
+        "need_block_7eUrRf": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "08",
+            "spec_title": "30FPS/60FPS",
+            "spec_text": "Frame Rate"
+          }
+        },
+        "need_block_AGMbKm": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "07",
+            "spec_title": "64GB",
+            "spec_text": "Storage"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_VmwGFM",
+        "need_block_fjDpBQ",
+        "need_block_LzqYYV",
+        "need_block_R6Hwiz",
+        "need_block_CUFT3C",
+        "need_block_PD3B76",
+        "need_block_7eUrRf",
+        "need_block_AGMbKm"
+      ],
+      "settings": {
+        "section_bg_color": "#fafdfd",
+        "section_text_color": "",
+        "section_title": "Specifications",
+        "section_des": ""
+      }
+    },
+    "index_section_savings_qr3biY": {
+      "type": "index-section-savings",
+      "settings": {
+        "background": "shopify://shop_images/saving-bg_bbd5b58f-bc30-41f7-82d1-5b17b40a632b.png",
+        "text_color": "",
+        "content": "UP TO 29% Savings on annual car insurance with the New and Improved Dash Cam Pro",
+        "btn_bg_color": "",
+        "btn_text_color": "",
+        "btn_text": "",
+        "btn_link": ""
+      }
+    },
+    "product_page_support_KaPiTY": {
+      "type": "product-page-support",
+      "blocks": {
+        "need_block_e48LYj": {
+          "type": "need_block",
+          "settings": {
+            "question": "What SD card does it support?",
+            "answer": "Genuine Class 10 micro SD card from 8GB up to 128GB. "
+          }
+        },
+        "need_block_xpBfbm": {
+          "type": "need_block",
+          "settings": {
+            "question": "Does it record automatically?",
+            "answer": "Yes, it starts recording automatically when powered on. "
+          }
+        },
+        "need_block_kdTEti": {
+          "type": "need_block",
+          "settings": {
+            "question": "Can it record while parked?",
+            "answer": "Yes, when connected using the Hardwiring Kit."
+          }
+        },
+        "need_block_n8iXW9": {
+          "type": "need_block",
+          "settings": {
+            "question": "Why does it stop recording?",
+            "answer": "Check that Loop Recording is enabled and the SD card is genuine and formatted."
+          }
+        },
+        "need_block_BAcRbb": {
+          "type": "need_block",
+          "settings": {
+            "question": "Why is my rear camera not working?",
+            "answer": "Check that the rear camera cable is fully connected and not damaged."
+          }
+        },
+        "need_block_yW9wAY": {
+          "type": "need_block",
+          "settings": {
+            "question": "Why is my footage blurry?",
+            "answer": "Remove the protective film and clean the lens with a microfibre cloth."
+          }
+        },
+        "need_block_DMqGGg": {
+          "type": "need_block",
+          "settings": {
+            "question": "Why is my screen frozen?",
+            "answer": "Press the RESET button using a pin, then restart the device."
+          }
+        }
+      },
+      "block_order": [
+        "need_block_e48LYj",
+        "need_block_xpBfbm",
+        "need_block_kdTEti",
+        "need_block_n8iXW9",
+        "need_block_BAcRbb",
+        "need_block_yW9wAY",
+        "need_block_DMqGGg"
+      ],
+      "settings": {
+        "section_bg_color": "#f1f1f1",
+        "section_text_color": "#6b6b6b",
+        "section_title": "Frequently Asked Questions",
+        "caption": "See what questions other customers have had!",
+        "contact_bg_color": "#d7dadf",
+        "contact_text_color": "#000000",
+        "contact_title": "Looking for an answer?",
+        "contact_desc": "Get in touch via the form below and a member of staff will get back to you within 1 working day!",
+        "contact_img": "shopify://shop_images/Group_942.png"
+      }
+    },
+    "1717013687aa44515d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_DrpdKg": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_DrpdKg"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_page_static_features_MLjWED",
+    "product_page_features_RifWqt",
+    "index_section_product_feature_R8WYpQ",
+    "product_page_in_box_zbDwPr",
+    "product_page_specifications_f7bXLL",
+    "index_section_savings_qr3biY",
+    "product_page_support_KaPiTY",
+    "1717013687aa44515d"
+  ]
+}

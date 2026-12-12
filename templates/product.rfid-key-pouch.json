@@ -1,0 +1,458 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1",
+            "custom_title": ""
+          }
+        },
+        "judge_me_reviews_preview_badge_96yPeX": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "custom_reviews_iUM7e7": {
+          "type": "custom-reviews",
+          "settings": {
+            "img_1": "shopify://shop_images/icon-star.png",
+            "img_2": "shopify://shop_images/icon-star.png",
+            "img_3": "shopify://shop_images/icon-star.png",
+            "img_4": "shopify://shop_images/icon-star.png",
+            "img_5": "shopify://shop_images/icon-star-half.png",
+            "reviews_text": "Rated 4.66 out of 36 reviews"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "caption_hq9Yht": {
+          "type": "caption",
+          "settings": {
+            "caption_img_1": "shopify://shop_images/sale_4.png",
+            "caption_1": "SPECIAL OFFER: BUY 2 FOR £20 | JUST ADD 2 TO CART!",
+            "caption_2": ""
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "methods_XGKNX3": {
+          "type": "methods",
+          "settings": {
+            "clearpay_img": "shopify://shop_images/Group_842.png",
+            "clearpay_text": "or 4 interest-free payments of £3.25 with",
+            "klarna_img": "shopify://shop_images/Group_843.png",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "caption_qPMeWA": {
+          "type": "caption",
+          "disabled": true,
+          "settings": {
+            "caption_1": "OUR BIGGEST SALE YET: BUY 2 FOR £100!",
+            "caption_2": ""
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#81d7ff",
+            "atc_button_text_color": "#fffcfc",
+            "payment_button_background": "#73d3ff",
+            "payment_button_text_color": "#ffffff"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "block",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "features_mxUqy8": {
+          "type": "features",
+          "settings": {
+            "feat_title": "TOP Features",
+            "feat_img_1": "shopify://shop_images/Fits_All_Keys.svg",
+            "feat_text_1": "Fits All Keys",
+            "feat_img_2": "shopify://shop_images/Signal_Blocker_1.svg",
+            "feat_text_2": "Signal Blocker",
+            "feat_img_3": "shopify://shop_images/7_Layers.svg",
+            "feat_text_3": "7 Layers",
+            "feat_img_4": "shopify://shop_images/Keyring_Holder.svg",
+            "feat_text_4": "Keyring Holder",
+            "feat_img_5": "shopify://shop_images/Portable.svg",
+            "feat_text_5": "Portable",
+            "feat_img_6": "shopify://shop_images/Waterproof_1.svg",
+            "feat_text_6": "Waterproof",
+            "feat_img_7": "shopify://shop_images/Tear-Resistant.svg",
+            "feat_text_7": "Tear-Resistant",
+            "feat_img_8": "shopify://shop_images/Minimalist_Design_1.svg",
+            "feat_text_8": "Minimalist Design",
+            "feat_img_9": "shopify://shop_images/100_Success_Rate_1.svg",
+            "feat_text_9": "100% Success Rate",
+            "feat_img_10": "shopify://shop_images/Heat_Resistant.svg",
+            "feat_text_10": "Heat Resistant",
+            "feat_img_11": "shopify://shop_images/Easy_To_Clean_1.svg",
+            "feat_text_11": "Easy To Clean",
+            "feat_img_12": "shopify://shop_images/Lightweeighht_2.svg",
+            "feat_text_12": "Lightweight",
+            "feat_text_13": "",
+            "feat_text_14": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_96yPeX",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "caption_hq9Yht",
+        "rating",
+        "methods_XGKNX3",
+        "caption_qPMeWA",
+        "payment_terms",
+        "separator",
+        "description",
+        "buy_buttons",
+        "variant_picker",
+        "quantity_selector",
+        "features_mxUqy8"
+      ],
+      "settings": {
+        "custom_title": "",
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 50,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": "",
+        "quantity_color": "",
+        "add_to_cart_color": ""
+      }
+    },
+    "product_page_static_features_MLjWED": {
+      "type": "product-page-static-features",
+      "blocks": {
+        "content_GAKc4f": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/truck2.png",
+            "text": "Free next working<br>day delivery"
+          }
+        },
+        "content_gNVxRt": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/Path_577.png",
+            "text": "u3 sd card<br>pre-installed"
+          }
+        },
+        "content_eBbU3p": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/reduce-cost.png",
+            "text": "Lower your annual<br>insurance cost"
+          }
+        }
+      },
+      "block_order": [
+        "content_GAKc4f",
+        "content_gNVxRt",
+        "content_eBbU3p"
+      ],
+      "disabled": true,
+      "settings": {
+        "background_color": "#f3f5f7",
+        "text_color": ""
+      }
+    },
+    "product_page_features_RifWqt": {
+      "type": "product-page-features",
+      "blocks": {
+        "need_block_eJ7Rmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/iad1la3i.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "accident<br>sensor"
+          }
+        },
+        "need_block_hmbJre": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/ds3vz9up.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Night<br>Vision"
+          }
+        },
+        "need_block_p4e3T3": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/55308.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Loop<br>Recording"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_eJ7Rmm",
+        "need_block_hmbJre",
+        "need_block_p4e3T3"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_title": "Product Features",
+        "section_des": "Vestibulum finibus tellus eu metus molestie, eget fermentum nisi euismod. Fusce sit amet euismod dolor. Duis faucibus mauris sit amet velit pulvinar fringilla."
+      }
+    },
+    "product_page_specifications_f7bXLL": {
+      "type": "product-page-specifications",
+      "blocks": {
+        "need_block_VmwGFM": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "01",
+            "spec_title": "1920x1080",
+            "spec_text": "Video Resolution"
+          }
+        },
+        "need_block_fjDpBQ": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "02",
+            "spec_title": "240x240",
+            "spec_text": "Screen Resolution"
+          }
+        },
+        "need_block_LzqYYV": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "03",
+            "spec_title": "51.5x51.5x93.2mm",
+            "spec_text": "Product Size"
+          }
+        },
+        "need_block_R6Hwiz": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "04",
+            "spec_title": "300mAh",
+            "spec_text": "Battery"
+          }
+        },
+        "need_block_CUFT3C": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "05",
+            "spec_title": "300mAh",
+            "spec_text": "Image Sensor"
+          }
+        },
+        "need_block_PD3B76": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "06",
+            "spec_title": "140°",
+            "spec_text": "Lens FOV"
+          }
+        },
+        "need_block_AGMbKm": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "07",
+            "spec_title": "2G4P+IR/F1.5",
+            "spec_text": "Lens/Aperture"
+          }
+        },
+        "need_block_7eUrRf": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "08",
+            "spec_title": "30FPS/60FPS",
+            "spec_text": "FPS"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_VmwGFM",
+        "need_block_fjDpBQ",
+        "need_block_LzqYYV",
+        "need_block_R6Hwiz",
+        "need_block_CUFT3C",
+        "need_block_PD3B76",
+        "need_block_AGMbKm",
+        "need_block_7eUrRf"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_title": "Specifications",
+        "section_des": ""
+      }
+    },
+    "product_page_support_KaPiTY": {
+      "type": "product-page-support",
+      "blocks": {
+        "need_block_e48LYj": {
+          "type": "need_block",
+          "settings": {
+            "question": "How does the RFID pouch work?",
+            "answer": "The pouch uses multi-layer (7 layers) including shielding to block signals from key fobs, preventing theft and unauthorised access."
+          }
+        },
+        "need_block_xpBfbm": {
+          "type": "need_block",
+          "settings": {
+            "question": "When shall I use the RFID Pouch?",
+            "answer": "You can take the pouch with you wherever you go, as it easily fits in your pocket. Alternatively, keep it at home using the key ring hook for convenient hanging and access."
+          }
+        },
+        "need_block_kdTEti": {
+          "type": "need_block",
+          "settings": {
+            "question": "Can I also use it for credit cards?",
+            "answer": "Absolutely! The pouch also safeguards credit cards from RFID skimming and can easily accommodate both your keys and cards."
+          }
+        },
+        "need_block_n8iXW9": {
+          "type": "need_block",
+          "settings": {
+            "question": "Will this pouch tear if I use it with my key design?",
+            "answer": "No, this pouch is constructed with durable materials designed to withstand wear and tear, ensuring it remains intact even with various key designs."
+          }
+        }
+      },
+      "block_order": [
+        "need_block_e48LYj",
+        "need_block_xpBfbm",
+        "need_block_kdTEti",
+        "need_block_n8iXW9"
+      ],
+      "settings": {
+        "section_bg_color": "#f3f5f7",
+        "section_text_color": "",
+        "section_title": "FAQ's",
+        "caption": "Please read our FAQs to find out more.",
+        "contact_bg_color": "#e9ebee",
+        "contact_text_color": "",
+        "contact_title": "Didn’t find your answer?",
+        "contact_desc": "Don't hestitate to contact us",
+        "contact_img": "shopify://shop_images/Group_942.png"
+      }
+    },
+    "17189867240c2f4b0d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_WdgEkf": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_WdgEkf"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_page_static_features_MLjWED",
+    "product_page_features_RifWqt",
+    "product_page_specifications_f7bXLL",
+    "product_page_support_KaPiTY",
+    "17189867240c2f4b0d"
+  ]
+}

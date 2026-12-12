@@ -1,0 +1,126 @@
+<section id="promotion">
+  <div class="custom-container">
+    <div class="custom-row">
+      {% for block in section.blocks %}
+      <div class="custom-col-6">
+        <div class="promotion-blk {{ block.settings.content_alignment }}" style="background-image: url('{{ block.settings.background_img | image_url }}');">
+          <div class="content" style="color: {{ block.settings.text_color }}">
+            {% if block.settings.tag_text != blank %}
+            <div class="tag" style="background-color: {{ block.settings.tag_bg_color }}; color: {{ block.settings.tag_text_color }}; border-color: {{ block.settings.tag_border_color }}">{{ block.settings.tag_text }}</div>
+            {% endif %}
+            {% if block.settings.title != blank %}
+            <h3 class="heading">{{ block.settings.title }}</h3>
+            {% endif %}
+            {% if block.settings.desc != blank %}
+            <p>{{ block.settings.desc }}</p>
+            {% endif %}
+            {% if block.settings.btn_text != blank %}
+            <a href="{{ block.settings.btn_url}}" class="btn btn-white">{{ block.settings.btn_text }}</a>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+       {% endfor %}
+    </div>
+  </div>
+</section>
+
+
+
+
+{% schema %}
+{
+  "name": "Custom Promotion",
+  "settings": [
+    {
+      "type": "color",
+      "id": "section_text_color",
+      "label": "Section text color"
+    }
+  ],
+  "blocks":[
+    {
+      "type": "promotion_block",
+      "name": "Promotion Block",
+      "settings": [
+        {
+          "type" : "image_picker",
+          "id" : "background_img",
+          "label": "Background Image"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Block Text Color"
+        },
+        {
+          "type": "select",
+          "id": "content_alignment",
+          "label": "Content alignment",
+          "options": [
+            {
+              "value": "align-top",
+              "label": "Top"
+            },
+            {
+              "value": "align-center",
+              "label": "Middle"
+            },
+            {
+              "value": "align-bottom",
+              "label": "Bottom"
+            }
+          ],
+          "default": "align-bottom"
+        },
+        {
+          "type": "text",
+          "id": "tag_text",
+          "label": "Tag Text"
+        },
+        {
+          "type": "color",
+          "id": "tag_color",
+          "label": "Tag Text Color"
+        },
+        {
+          "type": "color",
+          "id": "tag_bg_color",
+          "label": "Tag Text Background Color"
+        },
+        {
+          "type": "color",
+          "id": "tag_border_color",
+          "label": "Tag Text Border Color"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading"
+        },
+        {
+          "type": "text",
+          "id": "desc",
+          "label": "Description"
+        },
+        {
+          "type": "text",
+          "id": "btn_text",
+          "label": "Button Text"
+        },
+        {
+          "type": "url",
+          "id": "btn_url",
+          "label": "Button URL"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Promotion"
+    }
+  ]
+}
+{% endschema %}
+

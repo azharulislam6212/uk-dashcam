@@ -1,0 +1,583 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1",
+            "custom_title": ""
+          }
+        },
+        "judge_me_reviews_preview_badge_96yPeX": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "custom_reviews_iUM7e7": {
+          "type": "custom-reviews",
+          "settings": {
+            "img_1": "shopify://shop_images/icon-star.png",
+            "img_2": "shopify://shop_images/icon-star.png",
+            "img_3": "shopify://shop_images/icon-star.png",
+            "img_4": "shopify://shop_images/icon-star.png",
+            "img_5": "shopify://shop_images/icon-star-half.png",
+            "reviews_text": "Rated 4.72 out of 58 reviews"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "methods_XGKNX3": {
+          "type": "methods",
+          "settings": {
+            "clearpay_img": "shopify://shop_images/Group_842.png",
+            "clearpay_text": "or 4 interest-free payments of £7.50 with",
+            "klarna_img": "shopify://shop_images/Group_843.png",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "caption_qPMeWA": {
+          "type": "caption",
+          "disabled": true,
+          "settings": {
+            "caption_1": "OUR BIGGEST SALE YET: BUY 2 FOR £100!",
+            "caption_2": ""
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#81d7ff",
+            "atc_button_text_color": "#fffcfc",
+            "payment_button_background": "#73d3ff",
+            "payment_button_text_color": "#ffffff"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "block",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "features_mxUqy8": {
+          "type": "features",
+          "settings": {
+            "feat_title": "top features",
+            "feat_img_1": "shopify://shop_images/4_45247b49-ca12-435f-be63-6c2ea439eb50.png",
+            "feat_text_1": "Instant Inflation",
+            "feat_img_2": "shopify://shop_images/1_8ae81a4e-d531-45f8-adb0-a7dfd1d463e1.png",
+            "feat_text_2": "Digital Display",
+            "feat_img_3": "shopify://shop_images/2_d11cd0f4-3e7c-4212-bcaf-8eca5c903a56.png",
+            "feat_text_3": "Auto Shut Off",
+            "feat_img_4": "shopify://shop_images/3_f12df608-4f80-4588-a7f7-5c89ce20ca71.png",
+            "feat_text_4": "LED Light",
+            "feat_img_5": "shopify://shop_images/4_49b50e29-10c0-41da-ba39-62134941cfad.png",
+            "feat_text_5": "Versatile Pressure Range",
+            "feat_img_6": "shopify://shop_images/5_aab29738-6c9d-4148-ad9e-9897d7da6331.png",
+            "feat_text_6": "Compact & Portable",
+            "feat_img_7": "shopify://shop_images/trunk-open.png",
+            "feat_text_7": "Easy Storage",
+            "feat_img_8": "shopify://shop_images/7_e3b0bc9c-04f8-4f97-9c7b-ed7fb4e5d832.png",
+            "feat_text_8": "Hyper Cooling System",
+            "feat_img_9": "shopify://shop_images/8_ef94adb7-1c02-4b39-9f14-03d297fc49c3.png",
+            "feat_text_9": "3 Metre Cord",
+            "feat_img_10": "shopify://shop_images/digi_tyre_5.png",
+            "feat_text_10": "Multi-Purpose Inflator",
+            "feat_img_11": "shopify://shop_images/Untitled_design_1_2fbfeac7-40a7-4ef6-9e23-a0d62704dc2f.png",
+            "feat_text_11": "Quiet Operation",
+            "feat_img_12": "shopify://shop_images/Untitled_design_2_6bd71a99-b7ec-440a-b150-b54fc0989c20.png",
+            "feat_text_12": "120W Motor Power",
+            "feat_text_13": "",
+            "feat_text_14": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_96yPeX",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "rating",
+        "methods_XGKNX3",
+        "caption_qPMeWA",
+        "payment_terms",
+        "separator",
+        "buy_buttons",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "features_mxUqy8"
+      ],
+      "settings": {
+        "custom_title": "",
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 50,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": "",
+        "quantity_color": "",
+        "add_to_cart_color": ""
+      }
+    },
+    "product_page_static_features_MLjWED": {
+      "type": "product-page-static-features",
+      "blocks": {
+        "content_GAKc4f": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/truck2.png",
+            "text": "Free next working<br>day delivery"
+          }
+        },
+        "content_gNVxRt": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/Path_577.png",
+            "text": "u3 sd cardpre-installed"
+          }
+        },
+        "content_eBbU3p": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/reduce-cost.png",
+            "text": "Lower your Service Costs"
+          }
+        }
+      },
+      "block_order": [
+        "content_GAKc4f",
+        "content_gNVxRt",
+        "content_eBbU3p"
+      ],
+      "disabled": true,
+      "settings": {
+        "background_color": "#f3f5f7",
+        "text_color": ""
+      }
+    },
+    "product_page_features_RifWqt": {
+      "type": "product-page-features",
+      "blocks": {
+        "need_block_eJ7Rmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/tyre_pump_1.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "LED LIGHT"
+          }
+        },
+        "need_block_hmbJre": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/TYRE_PUMP_ICONS_V1_10.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "quick inflation"
+          }
+        },
+        "need_block_p4e3T3": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/15c_36572e90-7a8a-4b00-8dd3-2486c46cdad3.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "easy storage"
+          }
+        },
+        "need_block_xzr8PV": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/TYRE_PUMP_ICONS_V1_9.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Digital Display"
+          }
+        },
+        "need_block_QpjhXz": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/14_baaa7abd-a474-447d-8b0b-1116c898e152.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Compact & Portable"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_eJ7Rmm",
+        "need_block_hmbJre",
+        "need_block_p4e3T3",
+        "need_block_xzr8PV",
+        "need_block_QpjhXz"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_title": "Product Features",
+        "section_des": ""
+      }
+    },
+    "product_page_in_box_zbDwPr": {
+      "type": "product-page-in-box",
+      "blocks": {
+        "need_block_riwwz4": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/8_d7e313b2-ecdb-4ae5-9829-ed0150f97a5d.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "Tyre Inflator Box"
+          }
+        },
+        "need_block_mGKwcy": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/7_6ecc56cc-6e53-408d-8769-32dc8f8df856.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "Tyre Inflator"
+          }
+        },
+        "need_block_jHiz3H": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/22_c70dc823-e413-4bf8-a46c-9bd5591c9d04.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "Attachment Nozzles"
+          }
+        },
+        "need_block_Vrq79Y": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/21.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "3m Power Cord"
+          }
+        },
+        "need_block_KVbtMQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/20_87a7b343-3070-4bfb-b658-562900e6c6d1.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "50cm Inflatable Tube"
+          }
+        },
+        "need_block_qVy4CG": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/digi_tyre_2.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "User Manual"
+          }
+        },
+        "need_block_qBaYPp": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "feat_img": "shopify://shop_images/23_8f16102e-a40f-4b48-9678-eb82e6c80a64.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "need_block_riwwz4",
+        "need_block_mGKwcy",
+        "need_block_jHiz3H",
+        "need_block_Vrq79Y",
+        "need_block_KVbtMQ",
+        "need_block_qVy4CG",
+        "need_block_qBaYPp"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_title": "What's in the box",
+        "section_des": ""
+      }
+    },
+    "product_page_specifications_f7bXLL": {
+      "type": "product-page-specifications",
+      "blocks": {
+        "need_block_VmwGFM": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "01",
+            "spec_title": "35L/min",
+            "spec_text": "AirFlow Rate"
+          }
+        },
+        "need_block_fjDpBQ": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "02",
+            "spec_title": "3 Metres",
+            "spec_text": "Power Cord Length"
+          }
+        },
+        "need_block_LzqYYV": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "03",
+            "spec_title": "150 PSI",
+            "spec_text": "Maximum Pressure"
+          }
+        },
+        "need_block_R6Hwiz": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "04",
+            "spec_title": "12V DC",
+            "spec_text": "Power Source"
+          }
+        },
+        "need_block_CUFT3C": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "05",
+            "spec_title": "120W",
+            "spec_text": "Motor Power"
+          }
+        },
+        "need_block_PD3B76": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "06",
+            "spec_title": "850g",
+            "spec_text": "Weight"
+          }
+        },
+        "need_block_AGMbKm": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "07",
+            "spec_title": "50cm",
+            "spec_text": "Inflatable Tube Length"
+          }
+        },
+        "need_block_7eUrRf": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "08",
+            "spec_title": "14.5 X 6 X 20.5cm",
+            "spec_text": "Dimensions"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_VmwGFM",
+        "need_block_fjDpBQ",
+        "need_block_LzqYYV",
+        "need_block_R6Hwiz",
+        "need_block_CUFT3C",
+        "need_block_PD3B76",
+        "need_block_AGMbKm",
+        "need_block_7eUrRf"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_title": "Specifications",
+        "section_des": ""
+      }
+    },
+    "index_section_savings_pqyxXU": {
+      "type": "index-section-savings",
+      "settings": {
+        "background": "shopify://shop_images/Untitled_design_-_2024-09-09T134825.512_1_1.png",
+        "text_color": "",
+        "content": "Stay road-ready with perfect tyre pressure, wherever your journey leads.",
+        "btn_bg_color": "",
+        "btn_text_color": "",
+        "btn_text": "",
+        "btn_link": ""
+      }
+    },
+    "product_page_support_KaPiTY": {
+      "type": "product-page-support",
+      "blocks": {
+        "need_block_e48LYj": {
+          "type": "need_block",
+          "settings": {
+            "question": "What power source is needed for this tyre inflator?",
+            "answer": "The inflator operates using a 12V DC power source, typically from your vehicle’s cigarette lighter port."
+          }
+        },
+        "need_block_xpBfbm": {
+          "type": "need_block",
+          "settings": {
+            "question": "How long does it take to inflate a tyre?",
+            "answer": "It takes approximately 5–8 minutes to inflate a standard car tyre, depending on the tyre size and the pressure level."
+          }
+        },
+        "need_block_mpKkxX": {
+          "type": "need_block",
+          "settings": {
+            "question": "How does this tyre inflator help me save money?",
+            "answer": "It helps you save on fuel by maintaining optimal tyre pressure and extends the life of your tyres, reducing the need for replacements. Plus, it eliminates the cost of service station air top-ups."
+          }
+        },
+        "need_block_kdTEti": {
+          "type": "need_block",
+          "settings": {
+            "question": "Does the tyre inflator automatically stop when the desired pressure is reached?",
+            "answer": "Yes, this tyre inflator is equipped with an automatic shutoff feature. It stops inflating as soon as the set pressure is achieved, ensuring precise inflation and preventing over-inflation for added safety."
+          }
+        },
+        "need_block_n8iXW9": {
+          "type": "need_block",
+          "settings": {
+            "question": "Can I use this inflator for larger vehicles like trucks or SUVs?",
+            "answer": "No, this tyre inflator is not recommended for large or ultra-large vehicles such as trucks and large SUVs. It’s best suited for standard cars."
+          }
+        },
+        "need_block_BbLDfm": {
+          "type": "need_block",
+          "settings": {
+            "question": "Can the inflator be used on other inflatable items besides tyres?",
+            "answer": "Yes, you can use it to inflate items like bicycle tyres, sports equipment, and inflatable toys, as long as the appropriate adapter is used."
+          }
+        }
+      },
+      "block_order": [
+        "need_block_e48LYj",
+        "need_block_xpBfbm",
+        "need_block_mpKkxX",
+        "need_block_kdTEti",
+        "need_block_n8iXW9",
+        "need_block_BbLDfm"
+      ],
+      "settings": {
+        "section_bg_color": "#f3f5f7",
+        "section_text_color": "",
+        "section_title": "FAQ's",
+        "caption": "Please read our FAQs to find out more.",
+        "contact_bg_color": "#e9ebee",
+        "contact_text_color": "",
+        "contact_title": "Didn’t find your answer?",
+        "contact_desc": "Don't hesitate to contact us",
+        "contact_img": "shopify://shop_images/Group_942.png"
+      }
+    },
+    "17189867240c2f4b0d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_WdgEkf": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_WdgEkf"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_page_static_features_MLjWED",
+    "product_page_features_RifWqt",
+    "product_page_in_box_zbDwPr",
+    "product_page_specifications_f7bXLL",
+    "index_section_savings_pqyxXU",
+    "product_page_support_KaPiTY",
+    "17189867240c2f4b0d"
+  ]
+}

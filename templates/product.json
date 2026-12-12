@@ -1,0 +1,506 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1",
+            "custom_title": ""
+          }
+        },
+        "judge_me_reviews_preview_badge_96yPeX": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "custom_reviews_iUM7e7": {
+          "type": "custom-reviews",
+          "settings": {
+            "img_1": "shopify://shop_images/icon-star.png",
+            "img_2": "shopify://shop_images/icon-star.png",
+            "img_3": "shopify://shop_images/icon-star.png",
+            "img_4": "shopify://shop_images/icon-star.png",
+            "img_5": "shopify://shop_images/icon-star-half.png",
+            "reviews_text": "Rated 4.89 out of 1872 reviews"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "methods_XGKNX3": {
+          "type": "methods",
+          "settings": {
+            "clearpay_img": "shopify://shop_images/Group_842.png",
+            "clearpay_text": "or 4 interest-free payments of £12.49 with",
+            "klarna_img": "shopify://shop_images/Group_843.png",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "caption_qPMeWA": {
+          "type": "caption",
+          "settings": {
+            "caption_1": "OUR BIGGEST SALE YET: BUY 2 FOR £100!",
+            "caption_2": ""
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#81d7ff",
+            "atc_button_text_color": "#fffcfc",
+            "payment_button_background": "#73d3ff",
+            "payment_button_text_color": "#ffffff"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "block",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "features_mxUqy8": {
+          "type": "features",
+          "settings": {
+            "feat_title": "Product Features",
+            "feat_img_1": "shopify://shop_images/tv-4k.png",
+            "feat_text_1": "4K Quality",
+            "feat_img_2": "shopify://shop_images/mobile-app2.png",
+            "feat_text_2": "App Compatible",
+            "feat_img_3": "shopify://shop_images/micro-sd.png",
+            "feat_text_3": "64GB SD Card",
+            "feat_img_4": "shopify://shop_images/Path_593.png",
+            "feat_text_4": "Night Vision",
+            "feat_img_5": "shopify://shop_images/safe.png",
+            "feat_text_5": "Insured",
+            "feat_img_6": "shopify://shop_images/Group_643.png",
+            "feat_text_6": "GPS",
+            "feat_img_7": "shopify://shop_images/Group_915.png",
+            "feat_text_7": "Emergency<br>SOS Response",
+            "feat_img_8": "shopify://shop_images/Group_916.png",
+            "feat_text_8": "Auto Sync",
+            "feat_img_9": "shopify://shop_images/Group_916.png",
+            "feat_text_9": "Very Secure",
+            "feat_text_10": "",
+            "feat_text_11": "",
+            "feat_text_12": "",
+            "feat_text_13": "",
+            "feat_text_14": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_96yPeX",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "rating",
+        "methods_XGKNX3",
+        "caption_qPMeWA",
+        "payment_terms",
+        "separator",
+        "buy_buttons",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "features_mxUqy8"
+      ],
+      "settings": {
+        "custom_title": "",
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 50,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": "",
+        "quantity_color": "",
+        "add_to_cart_color": ""
+      }
+    },
+    "product_page_static_features_MLjWED": {
+      "type": "product-page-static-features",
+      "blocks": {
+        "content_GAKc4f": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/truck2.png",
+            "text": "Free next working<br>day delivery"
+          }
+        },
+        "content_gNVxRt": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/Path_577.png",
+            "text": "u3 sd card<br>pre-installed"
+          }
+        },
+        "content_eBbU3p": {
+          "type": "content",
+          "settings": {
+            "icon": "shopify://shop_images/reduce-cost.png",
+            "text": "Lower your annual<br>insurance cost"
+          }
+        }
+      },
+      "block_order": [
+        "content_GAKc4f",
+        "content_gNVxRt",
+        "content_eBbU3p"
+      ],
+      "settings": {
+        "background_color": "#f3f5f7",
+        "text_color": ""
+      }
+    },
+    "product_page_features_RifWqt": {
+      "type": "product-page-features",
+      "blocks": {
+        "need_block_eJ7Rmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/iad1la3i.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "accident<br>sensor"
+          }
+        },
+        "need_block_hmbJre": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/ds3vz9up.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Night<br>Vision"
+          }
+        },
+        "need_block_p4e3T3": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/55308.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Loop<br>Recording"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_eJ7Rmm",
+        "need_block_hmbJre",
+        "need_block_p4e3T3"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_title": "Product Features",
+        "section_des": "Vestibulum finibus tellus eu metus molestie, eget fermentum nisi euismod. Fusce sit amet euismod dolor. Duis faucibus mauris sit amet velit pulvinar fringilla."
+      }
+    },
+    "product_page_in_box_zbDwPr": {
+      "type": "product-page-in-box",
+      "blocks": {
+        "need_block_mGKwcy": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/9.9_272fc5b9-2f81-4a72-9e3d-fc4914a9c479.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "Rear Dash Camera"
+          }
+        },
+        "need_block_jHiz3H": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/10-cam.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "Front Dash Camera"
+          }
+        },
+        "need_block_Vrq79Y": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/1.1_f965b2c1-9f2e-4a76-869c-6a17b85035e0.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "U3 64gb SD Card"
+          }
+        },
+        "need_block_KVbtMQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/10-wire.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "USB-A to Mini USB 2.0"
+          }
+        },
+        "need_block_qVy4CG": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/10_ffaa18a0-d39d-43e3-ae51-f0071a9b031d.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "User Manual"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_mGKwcy",
+        "need_block_jHiz3H",
+        "need_block_Vrq79Y",
+        "need_block_KVbtMQ",
+        "need_block_qVy4CG"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_title": "What's in the box",
+        "section_des": ""
+      }
+    },
+    "product_page_specifications_f7bXLL": {
+      "type": "product-page-specifications",
+      "blocks": {
+        "need_block_VmwGFM": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "01",
+            "spec_title": "1920x1080",
+            "spec_text": "Video Resolution"
+          }
+        },
+        "need_block_fjDpBQ": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "02",
+            "spec_title": "240x240",
+            "spec_text": "Screen Resolution"
+          }
+        },
+        "need_block_LzqYYV": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "03",
+            "spec_title": "51.5x51.5x93.2mm",
+            "spec_text": "Product Size"
+          }
+        },
+        "need_block_R6Hwiz": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "04",
+            "spec_title": "300mAh",
+            "spec_text": "Battery"
+          }
+        },
+        "need_block_CUFT3C": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "05",
+            "spec_title": "300mAh",
+            "spec_text": "Image Sensor"
+          }
+        },
+        "need_block_PD3B76": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "06",
+            "spec_title": "140°",
+            "spec_text": "Lens FOV"
+          }
+        },
+        "need_block_AGMbKm": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "07",
+            "spec_title": "2G4P+IR/F1.5",
+            "spec_text": "Lens/Aperture"
+          }
+        },
+        "need_block_7eUrRf": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "08",
+            "spec_title": "30FPS/60FPS",
+            "spec_text": "FPS"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_VmwGFM",
+        "need_block_fjDpBQ",
+        "need_block_LzqYYV",
+        "need_block_R6Hwiz",
+        "need_block_CUFT3C",
+        "need_block_PD3B76",
+        "need_block_AGMbKm",
+        "need_block_7eUrRf"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_title": "Specifications",
+        "section_des": ""
+      }
+    },
+    "product_page_support_KaPiTY": {
+      "type": "product-page-support",
+      "blocks": {
+        "need_block_e48LYj": {
+          "type": "need_block",
+          "settings": {
+            "question": "Lorem ipsum dolor sit amet, consectetur adipiscingelit ac velit nec massa rutrum?",
+            "answer": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+          }
+        },
+        "need_block_xpBfbm": {
+          "type": "need_block",
+          "settings": {
+            "question": "Lorem ipsum dolor sit amet, consectetur adipiscingelit ac velit nec massa rutrum?",
+            "answer": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+          }
+        },
+        "need_block_kdTEti": {
+          "type": "need_block",
+          "settings": {
+            "question": "Lorem ipsum dolor sit amet, consectetur adipiscingelit ac velit nec massa rutrum?",
+            "answer": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+          }
+        },
+        "need_block_n8iXW9": {
+          "type": "need_block",
+          "settings": {
+            "question": "Lorem ipsum dolor sit amet, consectetur adipiscingelit ac velit nec massa rutrum?",
+            "answer": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+          }
+        }
+      },
+      "block_order": [
+        "need_block_e48LYj",
+        "need_block_xpBfbm",
+        "need_block_kdTEti",
+        "need_block_n8iXW9"
+      ],
+      "settings": {
+        "section_bg_color": "#f3f5f7",
+        "section_text_color": "",
+        "section_title": "FAQ's",
+        "caption": "Please read our <span>FAQs</span> to find out more.",
+        "contact_bg_color": "#e9ebee",
+        "contact_text_color": "",
+        "contact_title": "Didn’t find your answer?",
+        "contact_desc": "Don't hestitate to contact us",
+        "contact_img": "shopify://shop_images/Group_942.png"
+      }
+    },
+    "17189867240c2f4b0d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_WdgEkf": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_WdgEkf"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_page_static_features_MLjWED",
+    "product_page_features_RifWqt",
+    "product_page_in_box_zbDwPr",
+    "product_page_specifications_f7bXLL",
+    "product_page_support_KaPiTY",
+    "17189867240c2f4b0d"
+  ]
+}

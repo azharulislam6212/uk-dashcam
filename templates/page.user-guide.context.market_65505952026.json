@@ -1,0 +1,53 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "page.user-guide.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "contact_8TyxWB": {
+      "settings": {
+        "content": "<p>Please fill out the form below and we will get back to you within 24 hours. Alternatively you can contact us via email:</p><p><strong>Business Address:</strong> DashVision, 77 Lower Camden Street, Dublin D02 XE80, Ireland</p><p><strong>Email:</strong> support@dashvision.ie</p>"
+      },
+      "blocks": {}
+    },
+    "innerpage_comparison_RUn4rL": {
+      "settings": {},
+      "blocks": {
+        "product_block_AV6ehQ": {
+          "settings": {
+            "reviews_count": "(4.79) | 372",
+            "old_price": "€159.99",
+            "sale_price": "€79.99"
+          }
+        },
+        "product_block_C4yQLE": {
+          "settings": {
+            "old_price": "€219.99",
+            "sale_price": "€109.99"
+          }
+        },
+        "product_block_iA9ttg": {
+          "settings": {
+            "sale_price": "€89.99",
+            "old_price": "€179.99"
+          }
+        },
+        "product_block_BnmVXV": {
+          "settings": {
+            "old_price": "€249.99",
+            "sale_price": "€124.99"
+          }
+        }
+      }
+    }
+  }
+}

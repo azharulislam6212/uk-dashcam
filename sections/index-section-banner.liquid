@@ -1,0 +1,83 @@
+<section id="banner">
+  <div class="custom-container">
+    <div class="flexBlk">
+      <div class="content" style="color: {{ section.settings.text_color }};">
+        {% if section.settings.title != blank %}
+          <h1 class="heading">{{ section.settings.title }}</h1>
+        {% endif %}
+        {% if section.settings.description != blank %}
+          {{ section.settings.description }}
+        {% endif %}
+        {% if section.settings.btn_text != blank %}
+          <a href="{{ section.settings.btn_link }}" style="background-color:{{ section.settings.btn_bg_color }}; color: {{ section.settings.btn_text_color }};" class="btn">{{ section.settings.btn_text }}</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+  <video video-src="{{ section.settings.video_url }}" poster="https://cdn.shopify.com/s/files/1/0710/0134/2234/files/Screenshot_2024-06-25_015216.png?v=1719269576" preload="true" autoplay="" loop="" muted="" playsinline="">
+    <source type="video/mp4" src="">
+  </video>
+</section>
+
+{% schema %}
+{
+  "name": "Custom Banner",
+  "settings": [
+    {
+      "type": "url",
+      "id": "video_url",
+      "label": "Video URL",
+      "info": "Add mp4 file url like: https://example.com/file.mp4"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Banner Text Color"
+    },
+	{
+      "type": "text",
+      "id": "title",
+      "label": "Enter Title Here"
+    },
+    {
+      "id": "description",
+      "type": "richtext",
+      "label": "Enter Description"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg_color",
+      "label": "Banner Button Background Color"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Banner Button Text Color"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Add Button Text"
+    },
+    {
+      "type": "url",
+      "id": "btn_link",
+      "label": "Add Button link"
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "Custom Banner",
+      "category": "Custom Sections"
+    }
+  ]
+}
+{% endschema %}
+
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

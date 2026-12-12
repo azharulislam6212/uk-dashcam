@@ -1,0 +1,198 @@
+
+<!-- Review  -->
+<section id="reviews" class="custom-container" style="background-image: url('{{ section.settings.background_image | image_url }}');">
+  <div class="custom-container">
+    <div class="custom-row">
+      <div class="custom-col-6">
+        <div class="content" style="color: #fff;">
+          {% if  section.settings.heading  != blank %}
+            <h2 class="heading">{{ section.settings.heading }}</h2>
+          {% endif %}
+          <div class="review-blk">
+            <div class="stars">
+                {% if section.settings.total_star_1 != blank %}
+                  <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ section.settings.total_star_1 | image_url }}" alt="stars">
+                {% endif %}
+                {% if section.settings.total_star_2 != blank %}
+                  <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ section.settings.total_star_2 | image_url }}" alt="stars">
+                {% endif %}
+                {% if section.settings.total_star_3 != blank %}
+                  <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ section.settings.total_star_3 | image_url }}" alt="stars">
+                {% endif %}
+                {% if section.settings.total_star_4 != blank %}
+                  <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ section.settings.total_star_4 | image_url }}" alt="stars">
+                {% endif %}
+                {% if section.settings.total_star_5 != blank %}
+                  <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ section.settings.total_star_5 | image_url }}" alt="stars">
+                {% endif %}
+            </div>
+            <div class="review-text">
+              <p>{% if section.settings.total_count != blank %}We got <span>{{ section.settings.total_count }}</span> reviews{% endif %} {% if section.settings.avg_review != blank %}and <br><span>{{ section.settings.avg_review }}</span> ratings out of 5.0{% endif %}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="custom-col-6">
+        <div id="slick-review">
+          {% for block in section.blocks %}
+          <div class="items">
+            <div class="review-blk">
+              <div class="blk-head">
+                {% if block.settings.review_content != blank %}
+                <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://cdn.shopify.com/s/files/1/0710/0134/2234/files/icon-quote-left.png?v=1715805539">
+                {% endif %}
+                {% if block.settings.blk_time != blank %}
+                  <span class="review-time">{{ block.settings.blk_time }}</span>
+                {% endif %}
+              </div>
+              <div class="blk-body">
+                {% if block.settings.review_content != blank %}
+                  <p>{{ block.settings.review_content }}</p>
+                {% endif %}
+              </div>
+              <div class="blk-footer">
+                {% if block.settings.username != blank %}<h4 class="username">{{ block.settings.username }}</h4> {% endif %}
+                <div class="rating">
+                  <div class="stars">
+                    {% if block.settings.blk_star_1 != blank %}
+                      <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.blk_star_1 | image_url }}" alt="stars">
+                    {% endif %}
+                    {% if block.settings.blk_star_2 != blank %}
+                      <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.blk_star_2 | image_url }}" alt="stars">
+                    {% endif %}
+                    {% if block.settings.blk_star_3 != blank %}
+                      <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.blk_star_3 | image_url }}" alt="stars">
+                    {% endif %}
+                    {% if block.settings.blk_star_4 != blank %}
+                      <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.blk_star_4 | image_url }}" alt="stars">
+                    {% endif %}
+                    {% if block.settings.blk_star_5 != blank %}
+                      <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.blk_star_1 | image_url }}" alt="stars">
+                    {% endif %}
+                  </div>
+                  {% if block.settings.blk_rating != blank %}
+                    <span class="rating-text">{{ block.settings.blk_rating }}</span>
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+
+{
+  "name": "Custom Reviews",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "image_picker",
+      "id": "total_star_1",
+      "label": "Star Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "total_star_2",
+      "label": "Star Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "total_star_3",
+      "label": "Star Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "total_star_4",
+      "label": "Star Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "total_star_5",
+      "label": "Star Image"
+    },
+    {
+      "type": "text",
+      "id": "total_count",
+      "label": "Total Review Count"
+    },
+    {
+      "type": "text",
+      "id": "avg_review",
+      "label": "Total Average Review"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "review_content",
+          "label": "Review Content"
+        },
+        {
+          "type": "text",
+          "id": "blk_time",
+          "label": "Review Time"
+        },
+        {
+          "type": "text",
+          "id": "username",
+          "label": "Username"
+        },
+        {
+          "type": "image_picker",
+          "id": "blk_star_1",
+          "label": "Star 1 Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "blk_star_2",
+          "label": "Star 2 Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "blk_star_3",
+          "label": "Star 3 Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "blk_star_4",
+          "label": "Star 4 Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "blk_star_5",
+          "label": "Star 5 Image"
+        },
+        {
+          "type": "text",
+          "id": "blk_rating",
+          "label": "Rating"
+        }
+      ]
+    }
+  ],
+  "presets" :[
+    {
+        "name" : "Custom Reviews"
+    }
+  ]
+}
+
+{% endschema %}

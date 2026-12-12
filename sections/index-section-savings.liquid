@@ -1,0 +1,64 @@
+<section id="savings">
+  <div class="custom-container">
+    <div class="content-blk" style="background-image: url('{{ section.settings.background | image_url }}');">
+      <div class="text-blk" style="color: {{ section.settings.text_color }};">
+        {% if section.settings.content != blank %}
+          <p>{{ section.settings.content }}</p>
+        {% endif %}
+        {% if section.settings.btn_text != blank %}
+          <a href="{{ section.settings.btn_link }}" style="background-color:{{ section.settings.btn_bg_color }}; color: {{ section.settings.btn_text_color }};" class="btn">{{ section.settings.btn_text }}</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Custom Savings",
+  "settings": [
+    {
+      "type" : "image_picker",
+      "id" : "background",
+      "label": "Background Image"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Banner Text Color"
+    },
+    {
+      "id": "content",
+      "type": "text",
+      "label": "Enter Content"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg_color",
+      "label": "Button Background Color"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Button Text Color"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Add Button Text"
+    },
+    {
+      "type": "url",
+      "id": "btn_link",
+      "label": "Add Button link"
+    }
+  ],
+  
+  "presets": [
+    {
+      "name": "Custom Savings"
+    }
+  ]
+}
+{% endschema %}
+

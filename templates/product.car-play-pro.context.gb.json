@@ -1,0 +1,65 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.car-play-pro.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "methods_XGKNX3": {
+          "settings": {
+            "clearpay_text": "or 4 interest-free payments of £17.50 with"
+          }
+        },
+        "caption_JHkjnn": {
+          "disabled": false,
+          "settings": {
+            "caption_1": "BEST SELLER"
+          }
+        },
+        "payment_terms": {
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "methods_XGKNX3",
+        "caption_JHkjnn",
+        "rating",
+        "text_FQKenD",
+        "variant_picker",
+        "description",
+        "payment_terms",
+        "separator",
+        "buy_buttons",
+        "quantity_selector",
+        "features_mxUqy8"
+      ]
+    }
+  },
+  "order": [
+    "main",
+    "product_page_static_features_MLjWED",
+    "product_page_features_RifWqt",
+    "index_section_product_feature_R8WYpQ",
+    "product_page_in_box_zbDwPr",
+    "product_page_specifications_f7bXLL",
+    "product_page_support_KaPiTY",
+    "1717013687aa44515d"
+  ]
+}

@@ -1,0 +1,291 @@
+<!-- More Product Section -->
+<section id="products" style="background-color:{{ section.settings.section_bg_color }};color: {{ section.settings.section_text_color }}">
+  <div class="custom-container">
+    <div class="title">
+      <div class="text">
+        {% if section.settings.section_title != blank %}<h2 class="heading gradient-text">{{ section.settings.section_title }}</h2>{% endif %}
+          {% if section.settings.section_des != blank %}<p>{{ section.settings.section_des }}</p>{% endif %}
+      </div>
+      <div class="cta">
+        {% if section.settings.btn_text != blank %}<a href="{{ section.settings.btn_url }}" class="btn btn-transparent">{{section.settings.btn_text}}</a>{% endif %}
+      </div>
+    </div>
+    <div id="slick-products">
+      {% for block in section.blocks %}
+        {% assign product_handle = block.settings.prduct_slide %}
+        {% assign product = all_products[product_handle] %}
+        {% assign product_variant = product.variants | json %}
+        {% assign product_variant_color = product.variants.options %}
+      <div class="items">
+        <div class="product-block" style="background-color:{{ block.settings.card_bg_color }};color: {{ block.settings.card_text_color }}; border-color: {{ block.settings.card_border_color }}">
+          <a href="{{ product.url }}" class="image-blk">
+            <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ product.featured_image.src  | product_img_url: 'master' }}" alt="">
+            {% if block.settings.product_tag != blank %}<div class="tag" style="color: {{ block.settings.product_tag_color }}; background-color: {{ block.settings.product_tag_bgcolor }};">{{ block.settings.product_tag }}</div>{% endif %}
+          </a>
+          <div class="content-blk">
+            <div class="product-info">
+              <div class="pro-title-area">
+                <a href="{{ product.url }}" class="title-text">{{ block.settings.prduct_slide.title }}</a>
+                <div class="prodcut-review">
+                  <div class="stars">
+                    {% if block.settings.star_image1 != blank %} <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.star_image1 | image_url }}" alt="stars">  {% endif %}
+                    {% if block.settings.star_image2 != blank %} <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.star_image2 | image_url }}" alt="stars">  {% endif %}
+                    {% if block.settings.star_image3 != blank %} <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.star_image3 | image_url }}" alt="stars">  {% endif %}
+                    {% if block.settings.star_image4 != blank %} <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.star_image4 | image_url }}" alt="stars">  {% endif %}
+                    {% if block.settings.star_image5 != blank %} <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.star_image5 | image_url }}" alt="stars">  {% endif %}
+                  </div>
+                  <span class="text">{{ block.settings.reviews_count }}</span>
+                </div>
+              </div>
+              <div class="pro-price-holder">
+                <div class="pro-price"><sub>{{ block.settings.prduct_slide.compare_at_price | money }}</sub><br>{{ block.settings.prduct_slide.price | money }}</div>
+              </div>
+            </div>
+            <div class="product-action">
+              {% if product.available %}
+               <a type="submit" href="{{ product.url }}" class="add-to-cart-btn btn">SHOP NOW</a>
+              {% else %}
+              <button class="add-to-cart-btn btn" disabled>Sold Out</button>
+              {% endif %}
+            </div>
+            {% if block.settings.enable_product_feat %}
+            <a href="{{ product.url }}">
+              <ul class="prod-feat-list">
+                {% if block.settings.feat_icon_1 != blank and block.settings.feat_text_1 != blank %}
+                <li>
+                  <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.feat_icon_1 | image_url }}">
+                  <span>{{ block.settings.feat_text_1}}</span>
+                </li>
+                {% endif %}
+                {% if block.settings.feat_icon_2 != blank and block.settings.feat_text_2 != blank %}
+                <li>
+                  <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.feat_icon_2 | image_url }}">
+                  <span>{{ block.settings.feat_text_2}}</span>
+                </li>
+                {% endif %}
+                {% if block.settings.feat_icon_3 != blank and block.settings.feat_text_3 != blank %}
+                <li>
+                  <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.feat_icon_3 | image_url }}">
+                  <span>{{ block.settings.feat_text_3}}</span>
+                </li>
+                {% endif %}
+                {% if block.settings.feat_icon_4 != blank and block.settings.feat_text_4 != blank %}
+                <li>
+                  <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.feat_icon_4 | image_url }}">
+                  <span>{{ block.settings.feat_text_4}}</span>
+                </li>
+                {% endif %}
+                {% if block.settings.feat_icon_5 != blank and block.settings.feat_text_5 != blank %}
+                <li>
+                  <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.feat_icon_5 | image_url }}">
+                  <span>{{ block.settings.feat_text_5}}</span>
+                </li>
+                {% endif %}
+                {% if block.settings.feat_icon_6 != blank and block.settings.feat_text_6 != blank %}
+                <li>
+                  <img class=" lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{ block.settings.feat_icon_6 | image_url }}">
+                  <span>{{ block.settings.feat_text_6}}</span>
+                </li>
+                {% endif %}
+              </ul>
+            </a>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+
+{% schema %}
+{
+  "name": "Custom Product Collection",
+  "settings": [
+    {
+      "type": "color",
+      "id": "section_bg_color",
+      "label": "Section Background color"
+    },
+    {
+      "type": "color",
+      "id": "section_text_color",
+      "label": "Section text color"
+    },
+    {
+      "type": "text",
+      "id": "section_title",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "section_des",
+      "label": "Description"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Button"
+    },
+    {
+      "type": "url",
+      "id": "btn_url",
+      "label": "Button url"
+    }
+  ],
+  "blocks":[
+    {
+      "type": "product_block",
+      "name": "Select product",
+      "settings": [
+        {
+          "type": "product",
+          "id": "prduct_slide",
+          "label": "Select Product"
+        },
+        {
+          "type": "color",
+          "id": "card_bg_color",
+          "label": "Product Block Background Color"
+        },
+        {
+          "type": "color",
+          "id": "card_text_color",
+          "label": "Product Block Text Color"
+        },
+        {
+          "type": "color",
+          "id": "card_border_color",
+          "label": "Product Block Border Color"
+        },
+        {
+          "type": "text",
+          "id": "product_tag",
+          "label": "Product tag"
+        },
+        {
+          "type": "color",
+          "id": "product_tag_color",
+          "label": "Product tag text color"
+        },
+        {
+          "type": "color",
+          "id": "product_tag_bgcolor",
+          "label": "Product tag background color"
+        },
+        {
+          "type": "header",
+          "content": "Product Reviews"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "star_image1",
+          "label": "Star"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "star_image2",
+          "label": "Star"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "star_image3",
+          "label": "Star"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "star_image4",
+          "label": "Star"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "star_image5",
+          "label": "Star"
+        },
+        {
+          "type" : "text",
+          "id" : "reviews_count",
+          "label" : "Reviews count"
+        },
+        {
+          "type": "header",
+          "content": "Product Features"
+        },
+        {
+          "type": "checkbox",
+          "id": "enable_product_feat",
+          "label": "Enable Prodcut Features",
+          "default": true
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_1",
+          "label" : "Feature text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_1",
+          "label": "Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_2",
+          "label" : "Feature text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_2",
+          "label": "Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_3",
+          "label" : "Feature text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_3",
+          "label": "Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_4",
+          "label" : "Feature text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_4",
+          "label": "Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_5",
+          "label" : "Feature text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_5",
+          "label": "Feature Icon"
+        },
+        {
+          "type" : "text",
+          "id" : "feat_text_6",
+          "label" : "Feature text"
+        },
+        {
+          "type" : "image_picker",
+          "id" : "feat_icon_6",
+          "label": "Feature Icon"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Product Collection"
+    }
+  ]
+}
+{% endschema %}
+

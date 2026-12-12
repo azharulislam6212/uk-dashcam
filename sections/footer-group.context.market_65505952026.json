@@ -1,0 +1,50 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "footer-group.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "footer": {
+      "settings": {},
+      "blocks": {
+        "contact_info_NPXRiV": {
+          "settings": {
+            "link_text_1": "",
+            "link_text_2": "",
+            "info_text": "<p><strong>Business Address:</strong> DashVision, 77 Lower Camden Street, Dublin D02 XE80, Ireland</p><p>Email Address: <br/>support@dashvision.ie</p>"
+          }
+        },
+        "links_ArATK7": {
+          "settings": {
+            "menu": "shop-now-1"
+          }
+        },
+        "links_W7eYYq": {
+          "settings": {
+            "menu": "quick-links-ie"
+          }
+        },
+        "links": {
+          "settings": {
+            "menu": "policies-ie"
+          }
+        },
+        "newsletter": {
+          "settings": {
+            "title": "Subscribe to DashVision - it's free!",
+            "content": "<p>Be in tune with our latest offers, deals, new releases & giveaways!</p>"
+          }
+        }
+      }
+    }
+  }
+}

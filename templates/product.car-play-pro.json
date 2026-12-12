@@ -1,0 +1,774 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1",
+            "custom_title": "Smart Car Play Pro"
+          }
+        },
+        "custom_reviews_iUM7e7": {
+          "type": "custom-reviews",
+          "settings": {
+            "img_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_text": "Rated 4.74 out of 273 reviews"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "caption_JHkjnn": {
+          "type": "caption",
+          "settings": {
+            "caption_img_1": "shopify://shop_images/icon-star-white.png",
+            "caption_1": "best seller",
+            "caption_2": ""
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "clearpay_on_site_messaging_payments_messaging_4hqRQT": {
+          "type": "shopify://apps/clearpay-on-site-messaging/blocks/payments-messaging/5d763983-d3e6-4888-9966-4e1170b26ae9",
+          "disabled": true,
+          "settings": {
+            "text_align": "inherit",
+            "margin_top": 16,
+            "margin_bottom": 16,
+            "color": "",
+            "size": "md",
+            "intro_text": "or",
+            "show_interest_free": true,
+            "payment_amount_is_bold": true,
+            "show_with": true,
+            "logo_type": "badge",
+            "logo_theme": "black-on-mint",
+            "modal_link_style": "circled-info-icon",
+            "modal_theme": "mint",
+            "breakpoint": 749,
+            "text_align_mobile": "inherit",
+            "margin_top_mobile": 16,
+            "margin_bottom_mobile": 16,
+            "show_lower_limit": true,
+            "show_upper_limit": true,
+            "show_if_outside_limits": true,
+            "product": "{{product}}"
+          }
+        },
+        "methods_XGKNX3": {
+          "type": "methods",
+          "settings": {
+            "clearpay_img": "shopify://shop_images/Group_842.png",
+            "clearpay_text": "or 4 interest-free payments of £19.99 with",
+            "klarna_img": "shopify://shop_images/Group_843.png",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "text_FQKenD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Experience the ultimate co-pilot with out cutting-edge 7-inch screen Car Play Pro. Effortlessly connect your smartphone using either Android Auto or Apple Car Play, unlocking a world of functionality at your fingertips.<br/><br/>✓ Navigate with maps & stay connected with alerts.<br/>✓ Mirror link to display anything on your dashboard.<br/>✓ Rear camera for visibility and parking assistance.<br/>✓ Superior sound quality via your car's audio system.<br/></p>"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "block",
+            "size_chart_page": ""
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#81d7ff",
+            "atc_button_text_color": "#fffcfc",
+            "payment_button_background": "#73d3ff",
+            "payment_button_text_color": "#ffffff"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "features_mxUqy8": {
+          "type": "features",
+          "settings": {
+            "feat_title": "top features",
+            "feat_img_1": "shopify://shop_images/1_a323acd1-6a63-4b4c-a355-61199ba0e5db.png",
+            "feat_text_1": "Full HD",
+            "feat_img_2": "shopify://shop_images/2_4c385090-0da6-474d-9e59-316f017635d3.png",
+            "feat_text_2": "Touchscreen",
+            "feat_img_3": "shopify://shop_images/3_280ce4ba-ef3c-453a-b33c-f8882aadd6a0.png",
+            "feat_text_3": "Plug In & Ride",
+            "feat_img_4": "shopify://shop_images/4_3f7ae617-cac2-464b-a4d3-ce9fe8eb1a11.png",
+            "feat_text_4": "50+ Applications",
+            "feat_img_5": "shopify://shop_images/6_8c88e83e-5473-44ef-952e-d7988de9dc9e.png",
+            "feat_text_5": "7\" Display",
+            "feat_img_6": "shopify://shop_images/5_37b3f72e-f242-41fa-a76c-b7f78d98ee1e.png",
+            "feat_text_6": "Reverse Camera",
+            "feat_img_7": "shopify://shop_images/11_54792158-b7ee-446f-9eb1-a4bae171fe0c.png",
+            "feat_text_7": "Screen Mirror",
+            "feat_img_8": "shopify://shop_images/bluetooth.png",
+            "feat_text_8": "Bluetooth",
+            "feat_img_9": "shopify://shop_images/wifi.png",
+            "feat_text_9": "Wireless",
+            "feat_img_10": "shopify://shop_images/date.png",
+            "feat_text_10": "2024 Software",
+            "feat_img_11": "shopify://shop_images/car_2.png",
+            "feat_text_11": "All Vehicles",
+            "feat_img_12": "shopify://shop_images/2K_QUALITY_10.png",
+            "feat_text_12": "",
+            "feat_img_13": "shopify://shop_images/2K_QUALITY_11.png",
+            "feat_text_13": "iOS/Android",
+            "feat_text_14": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "caption_JHkjnn",
+        "rating",
+        "clearpay_on_site_messaging_payments_messaging_4hqRQT",
+        "methods_XGKNX3",
+        "text_FQKenD",
+        "variant_picker",
+        "description",
+        "payment_terms",
+        "separator",
+        "buy_buttons",
+        "quantity_selector",
+        "features_mxUqy8"
+      ],
+      "settings": {
+        "custom_title": "",
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "dots",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": false,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": "",
+        "quantity_color": "",
+        "add_to_cart_color": ""
+      }
+    },
+    "product_page_static_features_MLjWED": {
+      "type": "product-page-static-features",
+      "blocks": {
+        "content_GAKc4f": {
+          "type": "content",
+          "settings": {
+            "text": "FREE NEXT DAY DELIVERY"
+          }
+        },
+        "content_eBbU3p": {
+          "type": "content",
+          "settings": {
+            "text": "1 YEAR WARRANTY"
+          }
+        },
+        "content_rPiibg": {
+          "type": "content",
+          "settings": {
+            "text": "COMPATIBLE WITH ALL VEHICLES"
+          }
+        }
+      },
+      "block_order": [
+        "content_GAKc4f",
+        "content_eBbU3p",
+        "content_rPiibg"
+      ],
+      "settings": {
+        "background_color": "#000000",
+        "text_color": "#ffffff"
+      }
+    },
+    "product_page_features_RifWqt": {
+      "type": "product-page-features",
+      "blocks": {
+        "need_block_eJ7Rmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-06-17T200408.524.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#ffffff",
+            "feat_border_color": "#000000",
+            "feat_text": "Waze"
+          }
+        },
+        "need_block_hmbJre": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-06-17T201055.998.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#ffffff",
+            "feat_border_color": "#000000",
+            "feat_text": "spotify"
+          }
+        },
+        "need_block_p4e3T3": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-06-17T201349.954.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#fffdfd",
+            "feat_border_color": "#000000",
+            "feat_text": "MESSAGES"
+          }
+        },
+        "need_block_c4bLDD": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-06-17T201838.157.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#fffdfd",
+            "feat_border_color": "#000000",
+            "feat_text": "Netflix"
+          }
+        },
+        "need_block_7tkGmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-06-17T202236.145.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#fafdfd",
+            "feat_border_color": "#151515",
+            "feat_text": "PHONE CALLS"
+          }
+        },
+        "need_block_pzzjab": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-06-17T202522.144.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#ffffff",
+            "feat_border_color": "#000000",
+            "feat_text": "CALENDAR"
+          }
+        },
+        "need_block_TUP9At": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-06-17T203639.540.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#ffffff",
+            "feat_border_color": "#000000",
+            "feat_text": "WEATHER"
+          }
+        },
+        "need_block_nP9LkF": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/6_cea1446f-c1f5-4daa-bc80-eba90b251b12.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Apple Maps"
+          }
+        },
+        "need_block_8Qf9nX": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/9_bf0605e7-d0b1-4106-a307-e024eb7045ca.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "REAR CAMERA"
+          }
+        },
+        "need_block_NmVYFY": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/11_88a76ab8-f1ed-4a8f-bf29-e23ec77635db.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "SCREEN MIRROR"
+          }
+        },
+        "need_block_xkjQBM": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "CALENDAR"
+          }
+        },
+        "need_block_PK9iP4": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": ""
+          }
+        },
+        "need_block_L84nRi": {
+          "type": "need_block",
+          "disabled": true,
+          "settings": {
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "need_block_eJ7Rmm",
+        "need_block_hmbJre",
+        "need_block_p4e3T3",
+        "need_block_c4bLDD",
+        "need_block_7tkGmm",
+        "need_block_pzzjab",
+        "need_block_TUP9At",
+        "need_block_nP9LkF",
+        "need_block_8Qf9nX",
+        "need_block_NmVYFY",
+        "need_block_xkjQBM",
+        "need_block_PK9iP4",
+        "need_block_L84nRi"
+      ],
+      "settings": {
+        "section_bg_color": "#ffffff",
+        "section_text_color": "#000000",
+        "section_title": "POPULAR APPS!",
+        "section_des": "Discover the advanced applications integrated into our Car Play Pro"
+      }
+    },
+    "index_section_product_feature_R8WYpQ": {
+      "type": "index-section-product-feature",
+      "blocks": {
+        "need_block_XmN7iT": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/icon-car-accident_7d2fe475-5ced-481a-b339-e2ebb44cbd5a.png",
+            "feat_title": "G-SENSOR",
+            "feat_desc": "Detects sudden impacts, automatically saving and locking crucial footage to protect your evidence during an accident",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        },
+        "need_block_dJJm9T": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/icon-car-accident_7d2fe475-5ced-481a-b339-e2ebb44cbd5a.png",
+            "feat_title": "MOTION DETECTION",
+            "feat_desc": "Automatically starts recording when it senses movement around your vehicle, providing added security even when parked.",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        },
+        "need_block_7PRVVE": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/icon-car-accident_7d2fe475-5ced-481a-b339-e2ebb44cbd5a.png",
+            "feat_title": "Night Vision",
+            "feat_desc": "Ensuring clear and detailed recordings even in low-light conditions, so you stay safe and secure at all times.",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        },
+        "need_block_HJnBMh": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/3_5cbb4c0d-1830-49ed-b865-50a2c4a73949.png",
+            "feat_title": "Loop Recording",
+            "feat_desc": "Automatically overwrites the oldest footage when the memory card is full, ensuring continuous and uninterrupted recording without any manual intervention.",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        },
+        "need_block_VHiNeG": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/3_5cbb4c0d-1830-49ed-b865-50a2c4a73949.png",
+            "feat_title": "Audio Recording",
+            "feat_desc": "Capturing all sounds inside and around your vehicle to provide comprehensive evidence and context for every incident.",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        },
+        "need_block_9CAKjQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/3_5cbb4c0d-1830-49ed-b865-50a2c4a73949.png",
+            "feat_title": "Rear camera",
+            "feat_desc": "Offering complete front and back coverage. It not only captures all angles for enhanced safety but also assists in parking by providing a clear view of what's behind your vehicle.",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_XmN7iT",
+        "need_block_dJJm9T",
+        "need_block_7PRVVE",
+        "need_block_HJnBMh",
+        "need_block_VHiNeG",
+        "need_block_9CAKjQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_subtitle": "",
+        "section_title": "MORE FEATURES",
+        "section_des": ""
+      }
+    },
+    "product_page_in_box_zbDwPr": {
+      "type": "product-page-in-box",
+      "blocks": {
+        "need_block_mGKwcy": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/11_969805c6-02c6-44d6-8c0f-71ca74330837.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "CAR PLAY PRO"
+          }
+        },
+        "need_block_Vrq79Y": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/12_e3216836-c82f-45b8-b74a-a266fe79c57d.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "CAR PLAY PRO BOX"
+          }
+        },
+        "need_block_KVbtMQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/14.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "CIGERETTE CHARGER"
+          }
+        },
+        "need_block_qVy4CG": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Car_Play_Pro_8.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "USER MANUAL"
+          }
+        },
+        "need_block_jHiz3H": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/13.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "REAR CAMERA"
+          }
+        },
+        "need_block_NtdMf7": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Car_Play_Pro_7.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "AUX CORD"
+          }
+        },
+        "need_block_rjeNHJ": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Car_Play_Pro_6_773fb267-d245-49d9-9ac3-2b18ed84f6f8.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "5.5M Reverse Camera Wire"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_mGKwcy",
+        "need_block_Vrq79Y",
+        "need_block_KVbtMQ",
+        "need_block_qVy4CG",
+        "need_block_jHiz3H",
+        "need_block_NtdMf7",
+        "need_block_rjeNHJ"
+      ],
+      "settings": {
+        "section_bg_color": "#f2f2f2",
+        "section_text_color": "",
+        "section_title": "What's in the box?",
+        "section_des": ""
+      }
+    },
+    "product_page_specifications_f7bXLL": {
+      "type": "product-page-specifications",
+      "blocks": {
+        "need_block_VmwGFM": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "01",
+            "spec_title": "1920x1080",
+            "spec_text": "Screen Resolution"
+          }
+        },
+        "need_block_fjDpBQ": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "02",
+            "spec_title": "120°",
+            "spec_text": "Rear View"
+          }
+        },
+        "need_block_LzqYYV": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "03",
+            "spec_title": "7.0\"",
+            "spec_text": "Screen Size"
+          }
+        },
+        "need_block_R6Hwiz": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "04",
+            "spec_title": "Built-In",
+            "spec_text": "Battery"
+          }
+        },
+        "need_block_CUFT3C": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "05",
+            "spec_title": "78",
+            "spec_text": "Languages"
+          }
+        },
+        "need_block_PD3B76": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "06",
+            "spec_title": "50+",
+            "spec_text": "Compatible Apps"
+          }
+        },
+        "need_block_7eUrRf": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "08",
+            "spec_title": "All Vehicles",
+            "spec_text": "Compatible"
+          }
+        },
+        "need_block_AGMbKm": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "07",
+            "spec_title": "Hardwiring",
+            "spec_text": "Compatible"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_VmwGFM",
+        "need_block_fjDpBQ",
+        "need_block_LzqYYV",
+        "need_block_R6Hwiz",
+        "need_block_CUFT3C",
+        "need_block_PD3B76",
+        "need_block_7eUrRf",
+        "need_block_AGMbKm"
+      ],
+      "settings": {
+        "section_bg_color": "#fafdfd",
+        "section_text_color": "",
+        "section_title": "Specifications",
+        "section_des": ""
+      }
+    },
+    "product_page_support_KaPiTY": {
+      "type": "product-page-support",
+      "blocks": {
+        "need_block_e48LYj": {
+          "type": "need_block",
+          "settings": {
+            "question": "Does it support Apple CarPlay?",
+            "answer": "Yes, both wireless and wired Apple CarPlay are supported."
+          }
+        },
+        "need_block_xpBfbm": {
+          "type": "need_block",
+          "settings": {
+            "question": "Does it support Android Auto?",
+            "answer": "Yes, both wireless and wired Android Auto are supported."
+          }
+        },
+        "need_block_kdTEti": {
+          "type": "need_block",
+          "settings": {
+            "question": "Can I install it myself?",
+            "answer": "Yes, it is designed for DIY installation using the included mount."
+          }
+        },
+        "need_block_n8iXW9": {
+          "type": "need_block",
+          "settings": {
+            "question": "Can I connect a reverse camera?",
+            "answer": "Yes, models supplied with a rear camera support reverse view."
+          }
+        },
+        "need_block_kzRNyU": {
+          "type": "need_block",
+          "settings": {
+            "question": "Why won't Apple CarPlay connect?",
+            "answer": "Make sure Bluetooth and Wi-Fi are enabled on your phone. Remove any previous pairing, then reconnect."
+          }
+        },
+        "need_block_d9PFzJ": {
+          "type": "need_block",
+          "settings": {
+            "question": "Why is there no sound?",
+            "answer": "Check that the audio output is set correctly to FM, AUX or the built-in speaker, depending on your setup."
+          }
+        }
+      },
+      "block_order": [
+        "need_block_e48LYj",
+        "need_block_xpBfbm",
+        "need_block_kdTEti",
+        "need_block_n8iXW9",
+        "need_block_kzRNyU",
+        "need_block_d9PFzJ"
+      ],
+      "settings": {
+        "section_bg_color": "#f1f1f1",
+        "section_text_color": "#6b6b6b",
+        "section_title": "Frequently Asked Questions",
+        "caption": "",
+        "contact_bg_color": "#d7dadf",
+        "contact_text_color": "#000000",
+        "contact_title": "Looking for an answer?",
+        "contact_desc": "Get in touch via the form below and a member of staff will get back to you within 1 working day!",
+        "contact_img": "shopify://shop_images/Group_942.png"
+      }
+    },
+    "1717013687aa44515d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_DrpdKg": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_DrpdKg"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_page_static_features_MLjWED",
+    "product_page_features_RifWqt",
+    "index_section_product_feature_R8WYpQ",
+    "product_page_in_box_zbDwPr",
+    "product_page_specifications_f7bXLL",
+    "product_page_support_KaPiTY",
+    "1717013687aa44515d"
+  ]
+}

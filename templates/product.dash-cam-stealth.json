@@ -1,0 +1,649 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1",
+            "custom_title": ""
+          }
+        },
+        "custom_reviews_iUM7e7": {
+          "type": "custom-reviews",
+          "settings": {
+            "img_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_text": "Rated 4.80 out of 292 reviews"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "caption_qPMeWA": {
+          "type": "caption",
+          "settings": {
+            "caption_img_1": "shopify://shop_images/icon-star-white.png",
+            "caption_1": "This product is in high-demand!",
+            "caption_2": ""
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "methods_XGKNX3": {
+          "type": "methods",
+          "settings": {
+            "clearpay_img": "shopify://shop_images/Group_842.png",
+            "clearpay_text": "or 4 interest-free payments of £22.50 with",
+            "klarna_img": "shopify://shop_images/Group_843.png",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "text_FQKenD": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Featuring 2K camera quality for ultra-clear recordings, this device offers comprehensive protection with front and rear monitoring. It ensures 24/7 surveillance and automatic collision detection without the need for a screen, as it is fully app compatible.</strong></p><p>✓ Parking mode with Hard Wiring Kit (sold separately)<br/>✓ Reduces insurance premium by 29%<br/>✓ WiFi/App compatible for seamless viewing<br/>✓ Easy installation and user-friendly operation</p>"
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#81d7ff",
+            "atc_button_text_color": "#fffcfc",
+            "payment_button_background": "#73d3ff",
+            "payment_button_text_color": "#ffffff"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "block",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "features_mxUqy8": {
+          "type": "features",
+          "settings": {
+            "feat_title": "top features",
+            "feat_img_1": "shopify://shop_images/Untitled_design_-_2024-06-17T173254.017.png",
+            "feat_text_1": "2K Quality",
+            "feat_img_2": "shopify://shop_images/11_54792158-b7ee-446f-9eb1-a4bae171fe0c.png",
+            "feat_text_2": "WiFi/App",
+            "feat_img_3": "shopify://shop_images/Untitled_design_-_2024-06-17T222555.419.png",
+            "feat_text_3": "64GB SD Card",
+            "feat_img_4": "shopify://shop_images/12.png",
+            "feat_text_4": "24/7 Monitoring",
+            "feat_img_5": "shopify://shop_images/5_37b3f72e-f242-41fa-a76c-b7f78d98ee1e.png",
+            "feat_text_5": "Rear Camera",
+            "feat_img_6": "shopify://shop_images/22.png",
+            "feat_text_6": "Built-In Mic",
+            "feat_img_7": "shopify://shop_images/Untitled_design_-_2024-06-17T173736.786.png",
+            "feat_text_7": "170° View",
+            "feat_img_8": "shopify://shop_images/2K_QUALITY_3.png",
+            "feat_text_8": "Screenless",
+            "feat_img_9": "shopify://shop_images/3_0ace3c1e-3927-432f-9432-33a7385b3252.png",
+            "feat_text_9": "G-Sensor",
+            "feat_img_10": "shopify://shop_images/Untitled_design_-_2024-06-17T170450.207.png",
+            "feat_text_10": "Night Vision",
+            "feat_img_11": "shopify://shop_images/2K_QUALITY_7_77f72df4-a760-43be-970a-addd30a0cf30.png",
+            "feat_text_11": "Weatherproof",
+            "feat_img_12": "shopify://shop_images/2K_QUALITY_5_10727c52-9f33-4e90-a7ec-eabaf2b445cd.png",
+            "feat_text_12": "Plug In & Ride",
+            "feat_text_13": "",
+            "feat_text_14": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "caption_qPMeWA",
+        "rating",
+        "methods_XGKNX3",
+        "text_FQKenD",
+        "description",
+        "payment_terms",
+        "separator",
+        "buy_buttons",
+        "variant_picker",
+        "quantity_selector",
+        "features_mxUqy8"
+      ],
+      "settings": {
+        "custom_title": "",
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_left",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "dots",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": false,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": "",
+        "quantity_color": "",
+        "add_to_cart_color": ""
+      }
+    },
+    "product_page_static_features_MLjWED": {
+      "type": "product-page-static-features",
+      "blocks": {
+        "content_GAKc4f": {
+          "type": "content",
+          "settings": {
+            "text": "Free next working day delivery"
+          }
+        },
+        "content_gNVxRt": {
+          "type": "content",
+          "settings": {
+            "text": "64GB SD CARD INSTALLED"
+          }
+        },
+        "content_eBbU3p": {
+          "type": "content",
+          "settings": {
+            "text": "1 YEAR WARRANTY"
+          }
+        },
+        "content_NhdEA6": {
+          "type": "content",
+          "settings": {
+            "text": "SAVE 23.5% ON INSURANCE"
+          }
+        }
+      },
+      "block_order": [
+        "content_GAKc4f",
+        "content_gNVxRt",
+        "content_eBbU3p",
+        "content_NhdEA6"
+      ],
+      "settings": {
+        "background_color": "#000000",
+        "text_color": "#ffffff"
+      }
+    },
+    "index_section_product_feature_R8WYpQ": {
+      "type": "index-section-product-feature",
+      "blocks": {
+        "need_block_XmN7iT": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "G-SENSOR",
+            "feat_desc": "Detects sudden impacts, automatically saving and locking crucial footage to protect your evidence during an accident",
+            "feat_img": "shopify://shop_images/G_Sensor_e26f5d6a-7503-48d0-bd50-19a074c62c84.png"
+          }
+        },
+        "need_block_dJJm9T": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "MOTION DETECTION",
+            "feat_desc": "Automatically starts recording when it senses movement around your vehicle, providing added security even when parked.",
+            "feat_img": "shopify://shop_images/Motion_Detection_fa864cdc-6e9f-47b4-b3f8-e711dc45b4c5.png"
+          }
+        },
+        "need_block_7PRVVE": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Night Vision",
+            "feat_desc": "Ensuring clear and detailed recordings even in low-light conditions, so you stay safe and secure at all times.",
+            "feat_img": "shopify://shop_images/RANDOM_6ceb2257-c228-428b-b91a-cf205b4e2ab4.png"
+          }
+        },
+        "need_block_HJnBMh": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Loop Recording",
+            "feat_desc": "Automatically overwrites the oldest footage when the memory card is full, ensuring continuous and uninterrupted recording without any manual intervention.",
+            "feat_img": "shopify://shop_images/Loop_Recording_1_cd3b32bd-506d-4d71-b1b7-105e861cdcc8.png"
+          }
+        },
+        "need_block_VHiNeG": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Audio Recording",
+            "feat_desc": "Capturing all sounds inside and around your vehicle to provide comprehensive evidence and context for every incident.",
+            "feat_img": "shopify://shop_images/Untitled_850_x_650_px_800_x_800_px_6210c56e-2915-43c7-a5b7-19c2821e2a9c.png"
+          }
+        },
+        "need_block_9CAKjQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "1080p Rear camera",
+            "feat_desc": "Offering complete front and back coverage. It not only captures all angles for enhanced safety but also assists in parking by providing a clear view of what's behind your vehicle.",
+            "feat_img": "shopify://shop_images/Untitled_850_x_650_px_800_x_800_px_2_c9e9b9a7-9572-49c6-b44f-2c2ee1af62bb.png"
+          }
+        },
+        "need_block_VktNcq": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "2k quality",
+            "feat_desc": "Experience stunning clarity and detail with our Dash Cams' 2K resolution, capturing every moment in ultra-high definition.",
+            "feat_img": "shopify://shop_images/Car_be0f5a10-ec83-4782-9e07-e0cdac5ebe64.png"
+          }
+        },
+        "need_block_9P4iYk": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "24/7 Monitoring",
+            "feat_desc": "Round-the-clock surveillance, continuously monitoring your vehicle to help keep it protected whether you're driving or parked. A compatible hardwiring kit is required for 24/7 Parking Mode.",
+            "feat_img": "shopify://shop_images/24_Hour_Monitoring_ba65f59a-300f-4fd1-889d-7c3aa4aa5f47.png"
+          }
+        },
+        "need_block_icXGpk": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "170° Wide Angle",
+            "feat_desc": "Capture more of the road with our Dash Cams wide-angle lenses, reducing blind spots and enhancing your driving safety",
+            "feat_img": "shopify://shop_images/Wide_Angle_d991451b-5505-4787-8781-fc414676f1d8.png"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_XmN7iT",
+        "need_block_dJJm9T",
+        "need_block_7PRVVE",
+        "need_block_HJnBMh",
+        "need_block_VHiNeG",
+        "need_block_9CAKjQ",
+        "need_block_VktNcq",
+        "need_block_9P4iYk",
+        "need_block_icXGpk"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_subtitle": "",
+        "section_title": "TECHNICAL features",
+        "section_des": ""
+      }
+    },
+    "product_page_in_box_zbDwPr": {
+      "type": "product-page-in-box",
+      "blocks": {
+        "need_block_mGKwcy": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/27_aee2251c-1d22-4fb0-944b-ff63fc1e5700.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "DASH CAM STEALTH"
+          }
+        },
+        "need_block_jHiz3H": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/13.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "REAR CAMERA"
+          }
+        },
+        "need_block_Vrq79Y": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/2_ef2dad8e-fa73-47f8-abee-cdae950a74d6.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "64GB SD CARD"
+          }
+        },
+        "need_block_KVbtMQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/16_31fc0f11-fe7d-4928-8998-353207772d73.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "5.5M Rear Camera Wire"
+          }
+        },
+        "need_block_qVy4CG": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-06-17T230605.027.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "GIFT BOX"
+          }
+        },
+        "need_block_twTxhk": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/28_f99aee14-bd3a-4c1d-a748-a724a0e5f174.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "USER MANUAL"
+          }
+        },
+        "need_block_BpkBih": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/14.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "LIGHTER CABLE"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_mGKwcy",
+        "need_block_jHiz3H",
+        "need_block_Vrq79Y",
+        "need_block_KVbtMQ",
+        "need_block_qVy4CG",
+        "need_block_twTxhk",
+        "need_block_BpkBih"
+      ],
+      "settings": {
+        "section_bg_color": "#f2f2f2",
+        "section_text_color": "",
+        "section_title": "What's in the box?",
+        "section_des": ""
+      }
+    },
+    "product_page_specifications_f7bXLL": {
+      "type": "product-page-specifications",
+      "blocks": {
+        "need_block_VmwGFM": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "01",
+            "spec_title": "2560 x 1440",
+            "spec_text": "Video Resolution"
+          }
+        },
+        "need_block_fjDpBQ": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "02",
+            "spec_title": "170°",
+            "spec_text": "Viewing Angle"
+          }
+        },
+        "need_block_LzqYYV": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "03",
+            "spec_title": "Full HD (1080p)",
+            "spec_text": "Rear Camera"
+          }
+        },
+        "need_block_R6Hwiz": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "04",
+            "spec_title": "Built-In",
+            "spec_text": "Battery"
+          }
+        },
+        "need_block_CUFT3C": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "05",
+            "spec_title": "78",
+            "spec_text": "Languages"
+          }
+        },
+        "need_block_PD3B76": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "06",
+            "spec_title": "500 Pixels",
+            "spec_text": "Photo Mode"
+          }
+        },
+        "need_block_7eUrRf": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "08",
+            "spec_title": "30FPS/60FPS",
+            "spec_text": "Frames Per Second"
+          }
+        },
+        "need_block_AGMbKm": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "07",
+            "spec_title": "Up to 128GB",
+            "spec_text": "Storage Support"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_VmwGFM",
+        "need_block_fjDpBQ",
+        "need_block_LzqYYV",
+        "need_block_R6Hwiz",
+        "need_block_CUFT3C",
+        "need_block_PD3B76",
+        "need_block_7eUrRf",
+        "need_block_AGMbKm"
+      ],
+      "settings": {
+        "section_bg_color": "#fafdfd",
+        "section_text_color": "",
+        "section_title": "Specifications",
+        "section_des": ""
+      }
+    },
+    "index_section_savings_qr3biY": {
+      "type": "index-section-savings",
+      "settings": {
+        "background": "shopify://shop_images/saving-bg_bbd5b58f-bc30-41f7-82d1-5b17b40a632b.png",
+        "text_color": "",
+        "content": "UP TO 29% SAVING IN ANNUAL CAR INSURANCE WITH DASH CAM OMNI",
+        "btn_bg_color": "",
+        "btn_text_color": "",
+        "btn_text": "",
+        "btn_link": ""
+      }
+    },
+    "product_page_support_KaPiTY": {
+      "type": "product-page-support",
+      "blocks": {
+        "need_block_e48LYj": {
+          "type": "need_block",
+          "settings": {
+            "question": "Does the dashcam have an internal battery?",
+            "answer": "No. It requires continuous power from the vehicle."
+          }
+        },
+        "need_block_xpBfbm": {
+          "type": "need_block",
+          "settings": {
+            "question": "What SD card does it support?",
+            "answer": "A genuine Class 10 microSD card from 8GB up to 128GB. Format the card before first use."
+          }
+        },
+        "need_block_kdTEti": {
+          "type": "need_block",
+          "settings": {
+            "question": "Can I power it using USB instead of the cigarette lighter?",
+            "answer": "Yes, you can use a USB cable instead of the cigarette lighter."
+          }
+        },
+        "need_block_n8iXW9": {
+          "type": "need_block",
+          "settings": {
+            "question": "What is the loose red wire for?",
+            "answer": "It is only for optional reverse light hardwiring and is not required for normal recording."
+          }
+        },
+        "need_block_aDYrA7": {
+          "type": "need_block",
+          "settings": {
+            "question": "Why isn't my dashcam recording or why does it stop recording?",
+            "answer": "Check that the SD card has free space, is unlocked, compatible and properly formatted before use."
+          }
+        },
+        "need_block_EwciNV": {
+          "type": "need_block",
+          "settings": {
+            "question": "Why do my files show \"File Error\"?",
+            "answer": "Format the SD card using the dashcam before use."
+          }
+        },
+        "need_block_tFwR44": {
+          "type": "need_block",
+          "settings": {
+            "question": "How do I view footage?",
+            "answer": "Connect to the Viidure Dashcam Viewer app via Wi-Fi."
+          }
+        },
+        "need_block_8kTjTD": {
+          "type": "need_block",
+          "settings": {
+            "question": "Why does the image have black stripes?",
+            "answer": "Change the frequency setting to 50 Hz or 60 Hz, depending on your location."
+          }
+        }
+      },
+      "block_order": [
+        "need_block_e48LYj",
+        "need_block_xpBfbm",
+        "need_block_kdTEti",
+        "need_block_n8iXW9",
+        "need_block_aDYrA7",
+        "need_block_EwciNV",
+        "need_block_tFwR44",
+        "need_block_8kTjTD"
+      ],
+      "settings": {
+        "section_bg_color": "#f1f1f1",
+        "section_text_color": "#6b6b6b",
+        "section_title": "Frequently Asked Questions",
+        "caption": "See what questions other customers have had!",
+        "contact_bg_color": "#d7dadf",
+        "contact_text_color": "#000000",
+        "contact_title": "Looking for an answer?",
+        "contact_desc": "Get in touch via the form below and a member of staff will get back to you within 1 working day!",
+        "contact_img": "shopify://shop_images/Group_942.png"
+      }
+    },
+    "1717013687aa44515d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_DrpdKg": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_DrpdKg"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_page_static_features_MLjWED",
+    "index_section_product_feature_R8WYpQ",
+    "product_page_in_box_zbDwPr",
+    "product_page_specifications_f7bXLL",
+    "index_section_savings_qr3biY",
+    "product_page_support_KaPiTY",
+    "1717013687aa44515d"
+  ]
+}

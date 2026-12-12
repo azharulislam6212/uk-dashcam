@@ -1,0 +1,61 @@
+<section id="video-blk">
+  <div class="custom-container">
+    <div class="vid_blk">
+      {% if section.settings.video_poster != blank%}
+            <div class="video-poster">
+            <img src="{{section.settings.video_poster | image_url}}">
+            </div>
+        {% endif %}
+      {% if section.settings.play_btn != blank%}
+          <button type="button" class="playBtn play-vid"><img src="{{section.settings.play_btn | image_url}}" alt=""></button>
+      {% endif %}
+    </div>
+  </div>
+  <div class="video_popup">
+      <div class="crossBtn"></div>
+      <div class="tableDv">
+          <div class="tableCell">
+              <div class="custom-container">
+                  <div class="_inner">
+                      <div class="video_blk">
+                          <iframe class="youtube-video" width="560" height="315" src="" data-src="https://www.youtube.com/embed/{{ section.settings.video_url | split: "v=" | last }}"></iframe>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Custom Video",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "video_poster",
+      "label": "Video poster"
+    },
+    {
+      "type": "image_picker",
+      "id": "play_btn",
+      "label": "Play icon"
+    },
+    {
+      "id": "video_url",
+      "type": "video_url",
+      "label": "Video URL",
+      "accept": ["youtube"],
+      "default": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+      "placeholder": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+    }
+  ],
+  
+  "presets": [
+    {
+      "name": "Custom Video"
+    }
+  ]
+}
+
+
+{% endschema %}

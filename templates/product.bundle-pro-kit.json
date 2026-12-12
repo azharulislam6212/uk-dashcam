@@ -1,0 +1,698 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1",
+            "custom_title": "Dash Cam Pro + Hardwiring Kit Bundle"
+          }
+        },
+        "custom_reviews_iUM7e7": {
+          "type": "custom-reviews",
+          "settings": {
+            "img_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_text": "Rated 4.81 out of 422 reviews"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "methods_XGKNX3": {
+          "type": "methods",
+          "settings": {
+            "clearpay_img": "shopify://shop_images/Group_842.png",
+            "clearpay_text": "or 4 interest-free payments of £15.00 with",
+            "klarna_img": "shopify://shop_images/Group_843.png",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "caption_qPMeWA": {
+          "type": "caption",
+          "settings": {
+            "caption_img_1": "shopify://shop_images/icon-star-white_2.png",
+            "caption_1": "BEST SELLER",
+            "caption_img_2": "shopify://shop_images/memory-card_1.png",
+            "caption_2": "INCLUDES FREE 64GB SD CARD (WORTH £14.99)"
+          }
+        },
+        "text_FQKenD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Upgrade your driving setup with the New & Improved Dash Cam Pro and compatible Hardwiring Kit. Record the road ahead and behind, with hardwired power to support parking monitoring while your car is unattended.</p><p><br/>✓&nbsp;24/7 Parking Protection While Your Car Is Parked<br/>✓&nbsp;Full HD 1080p front and rear recording<br/>✓&nbsp;170° ultra-wide front view<br/>✓&nbsp;Enhanced night vision and crash-locking G-Sensor<br/>✓&nbsp;Hardwired power for parking monitoring<br/>✓&nbsp;Built-in battery protection<br/>✓&nbsp;64GB microSD card included</p>"
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#2f393f",
+            "atc_button_text_color": "#fffcfc",
+            "payment_button_background": "#73d3ff",
+            "payment_button_text_color": "#ffffff"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "block",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "features_mxUqy8": {
+          "type": "features",
+          "settings": {
+            "feat_title": "top features",
+            "feat_img_1": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_Full_HD.png",
+            "feat_text_1": "Full HD",
+            "feat_img_2": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_64GB_SD_Card.png",
+            "feat_text_2": "64GB SD Card",
+            "feat_img_3": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_Motion_Detection.png",
+            "feat_text_3": "Motion Detection",
+            "feat_img_4": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_3-_Screen.png",
+            "feat_text_4": "3\" Screen",
+            "feat_img_5": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_Night_Vision.png",
+            "feat_text_5": "Night Vision",
+            "feat_img_6": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_G-Sensor.png",
+            "feat_text_6": "G-Sensor",
+            "feat_img_7": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_Loop_Recording.png",
+            "feat_text_7": "Loop Recording",
+            "feat_img_8": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_Audio_Recording.png",
+            "feat_text_8": "Audio Recording",
+            "feat_img_9": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_Front_Rear_Camera.png",
+            "feat_text_9": "Front & Rear Camera",
+            "feat_img_10": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_Battery_Protection.png",
+            "feat_text_10": "Battery Protection",
+            "feat_img_11": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_One-Time_Setup.png",
+            "feat_text_11": "One-Time Setup",
+            "feat_img_12": "shopify://shop_images/Dashvision_Dashcam_Pro_New_and_Improved_-_Hard_Wiring_Kit_Bundle_Website_-_PDP_Icons_-_Parking_Mode_Support.png",
+            "feat_text_12": "Parking Mode Support",
+            "feat_text_13": "",
+            "feat_text_14": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "rating",
+        "methods_XGKNX3",
+        "caption_qPMeWA",
+        "text_FQKenD",
+        "description",
+        "payment_terms",
+        "separator",
+        "buy_buttons",
+        "variant_picker",
+        "quantity_selector",
+        "features_mxUqy8"
+      ],
+      "settings": {
+        "custom_title": "Dash Cam Pro",
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "dots",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": false,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": "",
+        "quantity_color": "#ffffff",
+        "add_to_cart_color": "#e4f4fd"
+      }
+    },
+    "product_page_static_features_MLjWED": {
+      "type": "product-page-static-features",
+      "blocks": {
+        "content_GAKc4f": {
+          "type": "content",
+          "settings": {
+            "text": "FAST & FREE  DELIVERY"
+          }
+        },
+        "content_gNVxRt": {
+          "type": "content",
+          "settings": {
+            "text": "64GB SD CARD INSTALLED"
+          }
+        },
+        "content_eBbU3p": {
+          "type": "content",
+          "settings": {
+            "text": "1 YEAR WARRANTY"
+          }
+        },
+        "content_NhdEA6": {
+          "type": "content",
+          "settings": {
+            "text": "SAVE ON INSURANCE COSTS!"
+          }
+        }
+      },
+      "block_order": [
+        "content_GAKc4f",
+        "content_gNVxRt",
+        "content_eBbU3p",
+        "content_NhdEA6"
+      ],
+      "settings": {
+        "background_color": "#3b7ff7",
+        "text_color": "#ffffff"
+      }
+    },
+    "product_page_features_RifWqt": {
+      "type": "product-page-features",
+      "blocks": {
+        "need_block_eJ7Rmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/iad1la3i.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#ffffff",
+            "feat_border_color": "",
+            "feat_text": "G-Sensor"
+          }
+        },
+        "need_block_hmbJre": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/ds3vz9up.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Night<br>Vision"
+          }
+        },
+        "need_block_p4e3T3": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/55308.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "Loop<br>Recording"
+          }
+        },
+        "need_block_c4bLDD": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-05-30T001016.174.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "G-Sensor"
+          }
+        },
+        "need_block_7tkGmm": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/cam_01_20868c1c-5364-4859-a121-ee4cfc76102c.png",
+            "feat_bg_color": "#61c6ff",
+            "feat_text_color": "#fafdfd",
+            "feat_border_color": "#151515",
+            "feat_text": "170° Wide Angle"
+          }
+        },
+        "need_block_TUP9At": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Untitled_design_-_2024-05-30T001016.174.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_border_color": "",
+            "feat_text": "24/7 Parking Monitoring"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_eJ7Rmm",
+        "need_block_hmbJre",
+        "need_block_p4e3T3",
+        "need_block_c4bLDD",
+        "need_block_7tkGmm",
+        "need_block_TUP9At"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "#ffffff",
+        "section_text_color": "#000000",
+        "section_title": "technical features",
+        "section_des": "Explore the cutting-edge technology and advanced features of the Dash Cam Pro for ultimate driving security"
+      }
+    },
+    "index_section_product_feature_R8WYpQ": {
+      "type": "index-section-product-feature",
+      "blocks": {
+        "need_block_dJJm9T": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Monitor Your Car While Parked",
+            "feat_desc": "The Hardwiring Kit powers your Dash Cam Pro for parking monitoring, helping record activity around your vehicle when you're away.",
+            "feat_img": "shopify://shop_images/Untitled_850_x_650_px_800_x_800_px_2.png"
+          }
+        },
+        "need_block_XmN7iT": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Record Every Journey",
+            "feat_desc": "Capture Full HD 1080p footage from the front and rear cameras, with a 170° ultra-wide front view for a broader view of the road.",
+            "feat_img": "shopify://shop_images/G_Sensor.png"
+          }
+        },
+        "need_block_7PRVVE": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Keep Important Footage Safe",
+            "feat_desc": "The built-in G-Sensor detects sudden impacts and locks key footage to help prevent it from being overwritten during loop recording.",
+            "feat_img": "shopify://shop_images/RANDOM.png"
+          }
+        },
+        "need_block_HJnBMh": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "See More After Dark",
+            "feat_desc": "Enhanced night vision delivers clearer recordings on night-time drives, even in low-light conditions. ",
+            "feat_img": "shopify://shop_images/Loop_Recording_1.png"
+          }
+        },
+        "need_block_VHiNeG": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Enjoy a Neat Installation",
+            "feat_desc": "Connect directly to your vehicle's electrical system for a tidy setup with fewer visible cables around the dashboard.",
+            "feat_img": "shopify://shop_images/Untitled_850_x_650_px_800_x_800_px.png"
+          }
+        },
+        "need_block_9CAKjQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "Protect Your Car Battery",
+            "feat_desc": "The Hardwiring Kit includes built-in battery protection to help prevent unnecessary battery drain while your vehicle is parked.",
+            "feat_img": "shopify://shop_images/720p_Rear_Camera_Dashcam_Pro.png"
+          }
+        },
+        "need_block_izqfkE": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_title": "64GB SD CARD",
+            "feat_desc": "Get started right away with our Dash Cams, which come with a 64GB SD card already installed, providing ample storage for your recordings.",
+            "feat_img": "shopify://shop_images/Micro_SD_CARD.png"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_dJJm9T",
+        "need_block_XmN7iT",
+        "need_block_7PRVVE",
+        "need_block_HJnBMh",
+        "need_block_VHiNeG",
+        "need_block_9CAKjQ",
+        "need_block_izqfkE"
+      ],
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_subtitle": "",
+        "section_title": "KEY BENEFITS",
+        "section_des": ""
+      }
+    },
+    "product_page_in_box_q9BWC9": {
+      "type": "product-page-in-box",
+      "blocks": {
+        "need_block_qy43Vb": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/1_b11b401e-62f2-4631-940d-643f354ff38f.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "DASH CAM PRO (NEW & IMPROVED)"
+          }
+        },
+        "need_block_cwaWmn": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/2_ef2dad8e-fa73-47f8-abee-cdae950a74d6.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "64GB MICRO SD CARD"
+          }
+        },
+        "need_block_nyXVKA": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Rear_Camera.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "REAR VIEW CAMERA"
+          }
+        },
+        "need_block_FdLfnC": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/3_2d14e082-5d1d-4609-bfb9-71a35309b184.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "SUCTION MOUNT"
+          }
+        },
+        "need_block_MmmfcT": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/6_7fc50c49-467d-4464-973d-1a9f3e6be8b7.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "USER MANUAL"
+          }
+        },
+        "need_block_tn8GXy": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/2_1_4a8b454c-299c-4b4f-a8e1-17669de4b275.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "USB-C CABLE"
+          }
+        },
+        "need_block_iNAYFX": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/3_1.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "CIGARETTE LIGHTER CHARGER"
+          }
+        },
+        "need_block_FWTniy": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/Rear_Camera_Wire.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "5.5M REAR CAMERA WIRE"
+          }
+        },
+        "need_block_TrEBhc": {
+          "type": "need_block",
+          "settings": {
+            "feat_img": "shopify://shop_images/9_a7c33cc9-841b-4458-9fa8-9e48ac3fbff9.png",
+            "feat_bg_color": "",
+            "feat_text_color": "",
+            "feat_text": "Hardwiring Kit"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_qy43Vb",
+        "need_block_cwaWmn",
+        "need_block_nyXVKA",
+        "need_block_FdLfnC",
+        "need_block_MmmfcT",
+        "need_block_tn8GXy",
+        "need_block_iNAYFX",
+        "need_block_FWTniy",
+        "need_block_TrEBhc"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "#f2f2f2",
+        "section_text_color": "",
+        "section_title": "What's in the box?",
+        "section_des": ""
+      }
+    },
+    "product_page_specifications_f7bXLL": {
+      "type": "product-page-specifications",
+      "blocks": {
+        "need_block_VmwGFM": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "01",
+            "spec_title": "1080p",
+            "spec_text": "Full HD Recording"
+          }
+        },
+        "need_block_fjDpBQ": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "02",
+            "spec_title": "170°",
+            "spec_text": "Ultra-Wide View"
+          }
+        },
+        "need_block_LzqYYV": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "03",
+            "spec_title": "Front & Rear",
+            "spec_text": "Dual Camera Coverage"
+          }
+        },
+        "need_block_R6Hwiz": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "04",
+            "spec_title": "Parking Mode",
+            "spec_text": "Monitor While Parked"
+          }
+        },
+        "need_block_CUFT3C": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "05",
+            "spec_title": "Night Vision",
+            "spec_text": "Clearer Low-Light Footage"
+          }
+        },
+        "need_block_PD3B76": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "06",
+            "spec_title": "G-Sensor",
+            "spec_text": "Impact Detection"
+          }
+        },
+        "need_block_7eUrRf": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "08",
+            "spec_title": "Battery Guard",
+            "spec_text": "Built-In Protection"
+          }
+        },
+        "need_block_AGMbKm": {
+          "type": "need_block",
+          "settings": {
+            "spec_count": "07",
+            "spec_title": "Hardwired",
+            "spec_text": "Neat Power Connection"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_VmwGFM",
+        "need_block_fjDpBQ",
+        "need_block_LzqYYV",
+        "need_block_R6Hwiz",
+        "need_block_CUFT3C",
+        "need_block_PD3B76",
+        "need_block_7eUrRf",
+        "need_block_AGMbKm"
+      ],
+      "settings": {
+        "section_bg_color": "#fafdfd",
+        "section_text_color": "",
+        "section_title": "Specifications",
+        "section_des": ""
+      }
+    },
+    "index_section_savings_qr3biY": {
+      "type": "index-section-savings",
+      "settings": {
+        "background": "shopify://shop_images/saving-bg_bbd5b58f-bc30-41f7-82d1-5b17b40a632b.png",
+        "text_color": "",
+        "content": "UP TO 29% SAVING IN ANNUAL CAR INSURANCE WITH DASH CAM PRO",
+        "btn_bg_color": "",
+        "btn_text_color": "",
+        "btn_text": "",
+        "btn_link": ""
+      }
+    },
+    "product_page_support_KaPiTY": {
+      "type": "product-page-support",
+      "blocks": {
+        "need_block_e48LYj": {
+          "type": "need_block",
+          "settings": {
+            "question": "How does the Hardwiring Kit work with the dash cam?",
+            "answer": "The Hardwiring Kit powers the Dash Cam Pro through your vehicle’s electrical system, supporting parking monitoring, reducing visible cables and providing built-in battery protection. "
+          }
+        },
+        "need_block_xpBfbm": {
+          "type": "need_block",
+          "settings": {
+            "question": "Does the bundle help protect my car battery?",
+            "answer": "Yes. The Hardwiring Kit includes built-in battery protection to help prevent excessive battery drain while the dash cam is powered when parked."
+          }
+        },
+        "need_block_kdTEti": {
+          "type": "need_block",
+          "settings": {
+            "question": "Is a memory card included with the bundle?",
+            "answer": "Yes. A 64GB microSD card is included with the Dash Cam Pro to store your recordings."
+          }
+        },
+        "need_block_n8iXW9": {
+          "type": "need_block",
+          "settings": {
+            "question": "Can I use the Dash Cam Pro without hardwiring it?",
+            "answer": "Yes. The Dash Cam Pro can use its included power accessories. However, the Hardwiring Kit is needed to provide the hardwired power connection for parking monitoring."
+          }
+        }
+      },
+      "block_order": [
+        "need_block_e48LYj",
+        "need_block_xpBfbm",
+        "need_block_kdTEti",
+        "need_block_n8iXW9"
+      ],
+      "settings": {
+        "section_bg_color": "#f1f1f1",
+        "section_text_color": "#6b6b6b",
+        "section_title": "Frequently Asked Questions",
+        "caption": "See what questions other customers have had!",
+        "contact_bg_color": "#d7dadf",
+        "contact_text_color": "#000000",
+        "contact_title": "Looking for an answer?",
+        "contact_desc": "Get in touch via the form below and a member of staff will get back to you within 1 working day!",
+        "contact_img": "shopify://shop_images/Group_942.png"
+      }
+    },
+    "1717013687aa44515d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_DrpdKg": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_DrpdKg"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_page_static_features_MLjWED",
+    "product_page_features_RifWqt",
+    "index_section_product_feature_R8WYpQ",
+    "product_page_in_box_q9BWC9",
+    "product_page_specifications_f7bXLL",
+    "index_section_savings_qr3biY",
+    "product_page_support_KaPiTY",
+    "1717013687aa44515d"
+  ]
+}

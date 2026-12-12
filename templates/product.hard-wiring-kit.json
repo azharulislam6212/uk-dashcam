@@ -1,0 +1,408 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h1",
+            "custom_title": "Hardwiring Kit"
+          }
+        },
+        "custom_reviews_iUM7e7": {
+          "type": "custom-reviews",
+          "settings": {
+            "img_1": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_2": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_3": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_4": "shopify://shop_images/1_67a17fe4-628d-418b-9298-23dafc2c2fc4.png",
+            "img_5": "shopify://shop_images/2_07096252-c4c8-4259-b6a1-e51fa8520434.png",
+            "reviews_text": "Rated 4.77 out of 84 reviews"
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "methods_XGKNX3": {
+          "type": "methods",
+          "settings": {
+            "clearpay_img": "shopify://shop_images/Group_842_97d925c5-76b4-4600-93c8-2842a1da1aba.png",
+            "clearpay_text": "or 4 interest-free payments of £5.00 with",
+            "klarna_img": "shopify://shop_images/Group_843.png",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "caption_qPMeWA": {
+          "type": "caption",
+          "disabled": true,
+          "settings": {
+            "caption_1": "",
+            "caption_2": "OUR BIGGEST SALE IS NOW LIVE! <br>+ BUY 2 FOR £100! JUST ADD 2 TO CART!"
+          }
+        },
+        "text_FQKenD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Unlock advanced features and elevate your driving experience with our cutting-edge Hard Wiring Kit. By providing a consistent and reliable power source, this kit enables seamless operation of your devices, enhancing both convenience and safety on the road.</p><p>✓ <strong>Consistent power supply unlocking new features<br/></strong>✓ <strong>Clean & tidy installation connecting directly to car<br/></strong>✓ Enhanced safety ensuring 24/7 monitoring<br/>✓ Built-in battery saving protection</p>"
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "dropdown",
+            "color_mode": "dropdown",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "#81d7ff",
+            "atc_button_text_color": "#fffcfc",
+            "payment_button_background": "#73d3ff",
+            "payment_button_text_color": "#ffffff"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "features_mxUqy8": {
+          "type": "features",
+          "settings": {
+            "feat_title": "WHY HARDWIRE",
+            "feat_img_1": "shopify://shop_images/1_d3269b4a-966f-4b1c-b8df-bf8f053b4f51.png",
+            "feat_text_1": "Reliability",
+            "feat_img_2": "shopify://shop_images/2_cb72a2a1-0fc2-4cb5-bbf5-f1b90a351eaf.png",
+            "feat_text_2": "Convenience",
+            "feat_img_3": "shopify://shop_images/3_5c18d1b8-4508-40af-97b1-1ee1e70104e4.png",
+            "feat_text_3": "Safety",
+            "feat_img_4": "shopify://shop_images/4_b8cdd4c0-da7f-45d4-9c26-ebfcc841fb58.png",
+            "feat_text_4": "Wires-Free",
+            "feat_img_5": "shopify://shop_images/5_a4520c42-ef22-4ebd-8baf-9c77602dcdca.png",
+            "feat_text_5": "Extra Security",
+            "feat_img_6": "shopify://shop_images/6_3dd9106d-88bc-42da-874e-d4c16d10be85.png",
+            "feat_text_6": "24/7 Monitoring",
+            "feat_img_7": "shopify://shop_images/7_9bd6473b-7601-48f7-bab5-aae395a4f8fa.png",
+            "feat_text_7": "Battery Protection",
+            "feat_img_8": "shopify://shop_images/8_e4f55853-e9d9-4c6a-9a94-0f7d62cd31fb.png",
+            "feat_text_8": "Performance",
+            "feat_img_9": "shopify://shop_images/9_a0f1ce55-7cfc-4d04-8cbc-13ecbb8bdb58.png",
+            "feat_text_9": "Durability",
+            "feat_img_10": "shopify://shop_images/11_658a527a-f55f-46a2-b47d-351cb263c285.png",
+            "feat_text_10": "All Vehicles",
+            "feat_img_11": "shopify://shop_images/10_45f5a17c-394c-4886-95a1-9b232af3422a.png",
+            "feat_text_11": "One-time setup",
+            "feat_img_12": "shopify://shop_images/8_e4f55853-e9d9-4c6a-9a94-0f7d62cd31fb.png",
+            "feat_text_12": "Extra Features",
+            "feat_text_13": "Space-Saving",
+            "feat_text_14": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "custom_reviews_iUM7e7",
+        "badges",
+        "price",
+        "rating",
+        "methods_XGKNX3",
+        "caption_qPMeWA",
+        "text_FQKenD",
+        "description",
+        "payment_terms",
+        "separator",
+        "variant_picker",
+        "buy_buttons",
+        "quantity_selector",
+        "features_mxUqy8"
+      ],
+      "settings": {
+        "custom_title": "Hardwiring Kit",
+        "full_width": true,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "dots",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": false,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": "",
+        "quantity_color": "",
+        "add_to_cart_color": ""
+      }
+    },
+    "product_page_static_features_MLjWED": {
+      "type": "product-page-static-features",
+      "blocks": {
+        "content_GAKc4f": {
+          "type": "content",
+          "settings": {
+            "text": "Free next working day delivery"
+          }
+        },
+        "content_eBbU3p": {
+          "type": "content",
+          "settings": {
+            "text": "LIFE TIME WARRANTY"
+          }
+        },
+        "content_LFUX3g": {
+          "type": "content",
+          "settings": {
+            "text": "COMPATIBLE WITH ALL VEHICLES"
+          }
+        },
+        "content_iFbXHA": {
+          "type": "content",
+          "settings": {
+            "text": "ONE-TIME SETUP"
+          }
+        }
+      },
+      "block_order": [
+        "content_GAKc4f",
+        "content_eBbU3p",
+        "content_LFUX3g",
+        "content_iFbXHA"
+      ],
+      "settings": {
+        "background_color": "#000000",
+        "text_color": "#ffffff"
+      }
+    },
+    "index_section_product_feature_R8WYpQ": {
+      "type": "index-section-product-feature",
+      "blocks": {
+        "need_block_XmN7iT": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/icon-car-accident_7d2fe475-5ced-481a-b339-e2ebb44cbd5a.png",
+            "feat_title": "G-SENSOR",
+            "feat_desc": "Detects sudden impacts, automatically saving and locking crucial footage to protect your evidence during an accident",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        },
+        "need_block_dJJm9T": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/icon-car-accident_7d2fe475-5ced-481a-b339-e2ebb44cbd5a.png",
+            "feat_title": "MOTION DETECTION",
+            "feat_desc": "Automatically starts recording when it senses movement around your vehicle, providing added security even when parked.",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        },
+        "need_block_7PRVVE": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/icon-car-accident_7d2fe475-5ced-481a-b339-e2ebb44cbd5a.png",
+            "feat_title": "Night Vision",
+            "feat_desc": "Ensuring clear and detailed recordings even in low-light conditions, so you stay safe and secure at all times.",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        },
+        "need_block_HJnBMh": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/3_5cbb4c0d-1830-49ed-b865-50a2c4a73949.png",
+            "feat_title": "Loop Recording",
+            "feat_desc": "Automatically overwrites the oldest footage when the memory card is full, ensuring continuous and uninterrupted recording without any manual intervention.",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        },
+        "need_block_VHiNeG": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/3_5cbb4c0d-1830-49ed-b865-50a2c4a73949.png",
+            "feat_title": "Audio Recording",
+            "feat_desc": "Capturing all sounds inside and around your vehicle to provide comprehensive evidence and context for every incident.",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        },
+        "need_block_9CAKjQ": {
+          "type": "need_block",
+          "settings": {
+            "feat_blk_bg_color": "",
+            "feat_blk_text_color": "",
+            "feat_icon": "shopify://shop_images/3_5cbb4c0d-1830-49ed-b865-50a2c4a73949.png",
+            "feat_title": "Rear camera",
+            "feat_desc": "Offering complete front and back coverage. It not only captures all angles for enhanced safety but also assists in parking by providing a clear view of what's behind your vehicle.",
+            "feat_img": "shopify://shop_images/dash-feat-image_b1b57a2d-225f-4262-b163-cf8fa8df9983.png"
+          }
+        }
+      },
+      "block_order": [
+        "need_block_XmN7iT",
+        "need_block_dJJm9T",
+        "need_block_7PRVVE",
+        "need_block_HJnBMh",
+        "need_block_VHiNeG",
+        "need_block_9CAKjQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_bg_color": "",
+        "section_text_color": "",
+        "section_subtitle": "",
+        "section_title": "MORE FEATURES",
+        "section_des": ""
+      }
+    },
+    "product_page_support_KaPiTY": {
+      "type": "product-page-support",
+      "blocks": {
+        "need_block_e48LYj": {
+          "type": "need_block",
+          "settings": {
+            "question": "What is hard-wiring? Can I use a Dash Cam without it?",
+            "answer": "Hard-wiring is the process of directly connecting a device to your vehicle’s electrical system, ensuring a continuous and reliable power supply.Using a Dash Cam without hard-wiring is absolutely possible. All Dash Cameras sold on DashVision come with everything you need, including a power cable, so you can instantly use your Dash Cam the same day with our easy DIY (5-minute) setup."
+          }
+        },
+        "need_block_xpBfbm": {
+          "type": "need_block",
+          "settings": {
+            "question": "Which hard-wiring cable do I purchase for my Dash Camera?",
+            "answer": "This refers to the cable that connects to the camera.If you have purchased a Dash Cam from our store please refer to the following:Dash Cam Pro | USB C Dash Cam Apex | Mini USB Dash Cam Mini | Mini USB Dash Cam Stealth | Micro USB Dash Cam Omni | USB C Car Play Pro | USB C If you have not purchased from our website, please check the cable that connects to power on your Dash Cam and purchase the matching Kit."
+          }
+        },
+        "need_block_kdTEti": {
+          "type": "need_block",
+          "settings": {
+            "question": "Will connecting to the power source directly drain my car battery?",
+            "answer": "No, absolutely not. Our hard-wiring kit includes a pre-built battery protection system to ensure that when there's no motion detected by your Dash Cam, it stops recording automatically. This feature prevents any unnecessary drain on your vehicle's battery."
+          }
+        },
+        "need_block_n8iXW9": {
+          "type": "need_block",
+          "settings": {
+            "question": "What features can the Hard-Wiring kit unlock?",
+            "answer": "If your Dash Cam includes features such as a GPS system, 24/7 monitoring, and motion detection, these will all be activated with the hard-wiring kit. Additionally, features that are already included will become more enhanced, improving the overall experience of your Dash Cam. The hard-wiring kit ensures that these advanced features operate seamlessly, providing a more reliable and efficient performance."
+          }
+        }
+      },
+      "block_order": [
+        "need_block_e48LYj",
+        "need_block_xpBfbm",
+        "need_block_kdTEti",
+        "need_block_n8iXW9"
+      ],
+      "settings": {
+        "section_bg_color": "#f1f1f1",
+        "section_text_color": "#6b6b6b",
+        "section_title": "Frequently Asked Questions",
+        "caption": "",
+        "contact_bg_color": "#d7dadf",
+        "contact_text_color": "#000000",
+        "contact_title": "Looking for an answer?",
+        "contact_desc": "Get in touch via the form below and a member of staff will get back to you within 1 working day!",
+        "contact_img": "shopify://shop_images/Group_942.png"
+      }
+    },
+    "1717013687aa44515d": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_DrpdKg": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_DrpdKg"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, rgba(255, 194, 102, 1), rgba(255, 163, 26, 1) 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product_page_static_features_MLjWED",
+    "index_section_product_feature_R8WYpQ",
+    "product_page_support_KaPiTY",
+    "1717013687aa44515d"
+  ]
+}
