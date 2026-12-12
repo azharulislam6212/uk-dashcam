@@ -39,13 +39,40 @@
         </variant-sku>
 
       {%- when 'price' -%}
+        {%- liquid
+          comment
+            Pricing Policy ("Comp value" link + popup): main product page only, and only when at least one variant has a
+            compare-at price. The link hides itself for variants that are not on sale (see snippet "price-list").
+          endcomment
+          assign pricing_policy_id = ''
+          if settings.enable_pricing_policy and update_url
+            for pricing_variant in product.variants
+              if pricing_variant.compare_at_price > pricing_variant.price
+                assign pricing_policy_id = 'PricingPolicy-' | append: section.id
+                break
+              endif
+            endfor
+          endif
+        -%}
         <div class="product-info__price">
           <div class="rating-with-text">
-            {%- render 'price-list', variant: product.selected_or_first_available_variant, form_id: product_form_id, size: 'lg', block: block -%}
+            {%- render 'price-list',
+              variant: product.selected_or_first_available_variant,
+              form_id: product_form_id,
+              size: 'lg',
+              block: block,
+              pricing_policy_id: pricing_policy_id
+            -%}
             {% if product.metafields.custom.custom_compare_at_price.value != blank %}
               <div class="compare-price-custom">{{ product.metafields.custom.custom_compare_at_price.value }}</div>
             {% endif %}
             {%- render 'product-badges', types: 'sold_out, discount', product: product, form_id: product_form_id, class: 'product-info__badge-list' -%}
+            {%- render 'product-badges',
+              types: 'sale',
+              product: product,
+              form_id: product_form_id,
+              class: 'product-info__sale-badge'
+            -%}
             {%- comment -%}If the next block is a rating block, then we add it as part of this one to have it inline{%- endcomment -%}
             {%- if next_block.type == 'rating' -%}
               {%- render 'product-rating', product: product, show_empty: next_block.settings.show_empty, block: next_block -%}
@@ -67,7 +94,9 @@
           {%- endif -%}
         </div>
 
-
+        {%- if pricing_policy_id != blank -%}
+          {%- render 'pricing-policy-modal', id: pricing_policy_id -%}
+        {%- endif -%}
 
       {%- when 'methods' -%}
         <ul class="custom-payment" {% if shop.locale =="nl" %} style="display:none"{% endif %}>

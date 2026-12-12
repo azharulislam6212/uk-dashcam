@@ -10,13 +10,13 @@ Supported variables
 ********************************************
 
 * product: the product to render the badges
-* types: the types of badge to output. Can be "custom", "sold_out" or "discount" (or a combination separated by comma). If nothing is set, all badges are outputted.
+* types: the types of badge to output. Can be "custom", "sold_out", "discount" or "sale" (or a combination separated by comma). If nothing is set, all badges are outputted.
 * form_id: an optional form ID to use to update the badges when a given variant changes
 * block: an optional block to output theme editor attributes
 * class: an extra class added on the container
 {%- endcomment -%}
 
-{%- assign badge_types = types | default: 'custom, sold_out, discount' | split: ',' -%}
+{%- assign badge_types = types | default: 'custom, sold_out, discount, sale' | split: ',' -%}
 {%- assign variant = product.selected_or_first_available_variant -%}
 
 {%- capture badges -%}
@@ -53,6 +53,46 @@ Supported variables
               {%- assign savings = variant.compare_at_price | minus: variant.price | times: 100.0 | divided_by: variant.compare_at_price | round | append: '%' -%}
             {%- else -%}
               {%- capture savings -%}{{ variant.compare_at_price | minus: variant.price | money }}{%- endcapture -%}
+
+{%- comment -%}
+"Sale" badge (Theme settings > Product card > Show "Sale" badge; colors in Theme settings > Colors > Product).
+Captured on its own because this snippet does not print {{ badges }} (only the custom metafield badge below).
+With a form_id (product page) it follows the selected variant through the theme's <on-sale-badge> element (no
+discount-mode attribute, so the "Sale" text is kept). Without it (product card) it uses the same rule as the card
+price (snippet "price-list").
+{%- endcomment -%}
+{%- assign render_sale_badge = false -%}
+{%- for badge_type in badge_types -%}
+  {%- assign stripped_badge_type = badge_type | strip -%}
+  {%- if stripped_badge_type == 'sale' -%}
+    {%- assign render_sale_badge = true -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- capture sale_badge -%}
+  {%- if render_sale_badge and settings.show_sale_badge -%}
+    {%- assign is_on_sale = false -%}
+
+    {%- if form_id != blank -%}
+      {%- if variant.compare_at_price > variant.price -%}
+        {%- assign is_on_sale = true -%}
+      {%- endif -%}
+    {%- elsif product.price_varies and product.compare_at_price -%}
+      {%- assign cheapest_variant = product.variants | sort: 'price' | first -%}
+      {%- if cheapest_variant.compare_at_price > cheapest_variant.price -%}
+        {%- assign is_on_sale = true -%}
+      {%- endif -%}
+    {%- elsif product.compare_at_price > product.price -%}
+      {%- assign is_on_sale = true -%}
+    {%- endif -%}
+
+    {%- if form_id != blank or is_on_sale -%}
+      <on-sale-badge {% unless is_on_sale %}hidden{% endunless %} {% if form_id != blank %}form="{{ form_id }}"{% endif %} class="badge badge--sale">
+        {{- 'product.general.sale_badge' | t -}}
+      </on-sale-badge>
+    {%- endif -%}
+  {%- endif -%}
+{%- endcapture -%}
             {%- endif -%}
 
             {%- comment -%}
@@ -72,10 +112,23 @@ Supported variables
   {%- endfor -%}
 {%- endcapture -%}
 
-{%- if product.metafields.custom.custom_badge.value  != blank and template.name == 'collection' -%}
-  <div class="product-card__badge-list">
-    <div class="badge" {{ block.shopify_attributes }} style=" color: {{  product.metafields.custom.custom_badge_text_color.value }}; background: {{  product.metafields.custom.custom_badge_background_color.value }}; ">
-      {{- product.metafields.custom.custom_badge.value -}}
-    </div>
+{%- liquid
+  assign show_custom_card_badge = false
+  if product.metafields.custom.custom_badge.value != blank and template.name == 'collection'
+    assign show_custom_card_badge = true
+  endif
+
+  assign sale_badge = sale_badge | strip
+-%}
+
+{%- if show_custom_card_badge or sale_badge != blank -%}
+  <div class="{% if show_custom_card_badge %}product-card__badge-list{% else %}{{ class }}{% endif %}">
+    {%- if show_custom_card_badge -%}
+      <div class="badge" {{ block.shopify_attributes }} style=" color: {{  product.metafields.custom.custom_badge_text_color.value }}; background: {{  product.metafields.custom.custom_badge_background_color.value }}; ">
+        {{- product.metafields.custom.custom_badge.value -}}
+      </div>
+    {%- endif -%}
+
+    {{- sale_badge -}}
   </div>
 {%- endif -%}

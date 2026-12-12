@@ -3013,3 +3013,325 @@ span.jdgm-rev-widg__summary-average .jdgm-link  {
 #judgeme_product_reviews .jdgm-row-actions{
   display:none;
 }
+
+/* =====================================================================================================================
+   PRICE COLOR + PRICING POLICY ("Comp value") + SALE BADGE
+   Settings: Theme settings > Colors > Product / Price color, Theme settings > Product card > Show "Sale" badge,
+   Theme settings > Pricing Policy. Fonts: the store's Roobert families (one family per weight, so font-weight stays
+   normal) with the theme font variables as fallback. Design: dash-Option-3.svg, Dash-Pop-up.svg
+   ===================================================================================================================== */
+
+/* ---------- Price color (all price lists) ---------- */
+.price-list sale-price {
+  color: var(--price-regular-color);
+}
+
+.price-list:has(compare-at-price:not([hidden])) sale-price {
+  color: var(--price-sale-color);
+}
+
+.price-list compare-at-price {
+  color: var(--price-compare-color);
+}
+
+/* Collection page cards (#custom-collection) hardcode #EC0000 / #A6A6A6 with an id selector */
+#custom-collection .product-custom-card .price-list sale-price {
+  color: var(--price-regular-color);
+}
+
+#custom-collection .product-custom-card .price-list:has(compare-at-price:not([hidden])) sale-price {
+  color: var(--price-sale-color);
+}
+
+#custom-collection .product-custom-card .price-list compare-at-price {
+  color: var(--price-compare-color);
+}
+
+/* Compare-at wrapper: invisible everywhere (quick buy, sticky bar...) unless it holds the "Comp value" link */
+.price-list__compare {
+  display: contents;
+}
+
+.price-list__compare--has-comp-value {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.price-list__compare--has-comp-value:has(> compare-at-price[hidden]) {
+  display: none;
+}
+
+/* ---------- "Comp value" link ---------- */
+.pricing-policy__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-family: 'roobertregular', var(--text-font-family);
+  font-size: 12px;
+  font-weight: normal;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: var(--price-compare-color);
+  text-decoration: none;
+}
+
+.pricing-policy__button:hover {
+  opacity: 0.75;
+}
+
+.pricing-policy__icon {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+}
+
+/* Variant without compare-at price: hide the link with the price */
+compare-at-price[hidden] + .pricing-policy__button {
+  display: none;
+}
+
+/* ---------- Product page price (design: big price | compare-at + "Comp value" | Sale badge) ----------
+   Selectors are (0,3,1) so they beat the store's .cusotm-product .price-list .text-on-sale / .text-subdued (0,3,0)
+   and .product-info__price sale-price (0,1,1) in style.css / responsive.css. */
+.product-info__price .rating-with-text {
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 8px;
+  row-gap: 8px;
+}
+
+.product-info__price .price-list.price-list--lg {
+  align-items: center;
+  column-gap: 12px;
+}
+
+.product-info__price .price-list.price-list--lg sale-price {
+  font-family: 'roobertbold', var(--text-font-family);
+  font-size: 30px;
+  font-weight: normal;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--price-regular-color);
+}
+
+.product-info__price .price-list.price-list--lg:has(compare-at-price:not([hidden])) sale-price {
+  color: var(--price-sale-color);
+}
+
+.product-info__price .price-list.price-list--lg compare-at-price {
+  font-family: 'roobertregular', var(--text-font-family);
+  font-size: 24px;
+  font-weight: normal;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--price-compare-color);
+  text-decoration-thickness: 2px;
+}
+
+.product-info__price .price-list.price-list--lg .price-list__compare--has-comp-value compare-at-price {
+  font-size: 18px;
+  text-decoration-thickness: 1px;
+}
+
+@media only screen and (max-width: 1199px) {
+  .product-info__price .price-list.price-list--lg sale-price {
+    font-size: 26px;
+  }
+
+  .product-info__price .price-list.price-list--lg compare-at-price {
+    font-size: 18px;
+    text-decoration-thickness: 1px;
+  }
+}
+
+/* ---------- Sale badge ---------- */
+.product-info__sale-badge {
+  display: flex;
+  align-items: center;
+}
+
+.badge.badge--sale {
+  justify-content: center;
+  background: var(--sale-badge-background);
+  color: var(--sale-badge-text);
+  border-radius: 5px;
+  font-family: 'roobertsemibold', var(--heading-font-family);
+  font-weight: normal;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* Product page: 53 x 31px, 16px semibold (design) */
+.product-info__sale-badge .badge.badge--sale {
+  min-height: 31px;
+  padding: 3px 10px;
+  font-size: 16px;
+  line-height: 25px;
+}
+
+/* Product cards: same badge, sized for the card (#custom-collection cards keep their own tab shape from style.css) */
+.product-card__badge-list .badge.badge--sale {
+  padding: 4px 8px;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+/* ---------- Pricing Policy popup (design: 732 x 377px white card, 25px corners, 25% black overlay) ---------- */
+.pricing-policy-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100001; /* above the store's highest layer (z-index 100000) */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.3s ease, visibility 0s linear 0.3s;
+}
+
+.pricing-policy-modal[open] {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.3s ease, visibility 0s linear 0s;
+}
+
+.pricing-policy-modal__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 0.25);
+}
+
+.pricing-policy-modal__content {
+  position: relative;
+  width: 100%;
+  max-width: 732px;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  padding: 56px 24px 40px;
+  background: #ffffff;
+  color: rgb(var(--text-primary));
+  border-radius: 25px;
+  text-align: start;
+  transform: translateY(16px) scale(0.97);
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.pricing-policy-modal[open] .pricing-policy-modal__content {
+  transform: none;
+}
+
+@media screen and (min-width: 700px) {
+  .pricing-policy-modal__content {
+    min-height: 377px;
+    padding: 64px 63px 56px; /* 63px sides (design) */
+  }
+}
+
+.pricing-policy-modal__close {
+  position: absolute;
+  top: 10px;
+  inset-inline-end: 11px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: rgb(var(--text-primary));
+  cursor: pointer;
+}
+
+.pricing-policy-modal__close:hover {
+  opacity: 0.7;
+}
+
+.pricing-policy-modal__close svg {
+  width: 12px;
+  height: 12px;
+}
+
+/* Heading: 25px Roobert Bold, title case as typed, always left aligned (design) */
+.pricing-policy-modal__heading {
+  margin: 0 0 24px;
+  font-family: 'roobertbold', var(--heading-font-family);
+  font-size: 25px;
+  font-weight: normal;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-transform: none;
+  color: rgb(var(--text-primary));
+  text-align: start;
+}
+
+/* Subheading: 16px Roobert Bold */
+.pricing-policy-modal__subheading {
+  margin: 0 0 24px;
+  font-family: 'roobertbold', var(--text-font-family);
+  font-size: 16px;
+  font-weight: normal;
+  line-height: 25px;
+  color: rgb(var(--text-primary));
+  text-align: start;
+}
+
+/* Paragraph: 16px / 25px Roobert Regular */
+.pricing-policy-modal__text,
+.pricing-policy-modal__text p {
+  font-family: 'roobertregular', var(--text-font-family);
+  font-size: 16px;
+  font-weight: normal;
+  line-height: 25px;
+  color: rgb(var(--text-primary));
+}
+
+.pricing-policy-modal__text strong,
+.pricing-policy-modal__text b {
+  font-family: 'roobertbold', var(--text-font-family);
+  font-weight: normal;
+}
+
+.pricing-policy-modal__text--left,
+.pricing-policy-modal__text--left * {
+  text-align: left;
+}
+
+.pricing-policy-modal__text--center,
+.pricing-policy-modal__text--center * {
+  text-align: center;
+}
+
+.pricing-policy-modal__text--right,
+.pricing-policy-modal__text--right * {
+  text-align: right;
+}
+
+@media screen and (max-width: 699px) {
+  .pricing-policy-modal__heading {
+    font-size: 22px;
+  }
+
+  .pricing-policy-modal__subheading,
+  .pricing-policy-modal__text,
+  .pricing-policy-modal__text p {
+    font-size: 15px;
+    line-height: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pricing-policy-modal,
+  .pricing-policy-modal[open],
+  .pricing-policy-modal__content {
+    transition: none;
+  }
+}
