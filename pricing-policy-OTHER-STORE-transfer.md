@@ -121,7 +121,7 @@ Impact's schema uses plain English labels (no `t:` keys) — keep that style.
 }
 ```
 
-**1c. New group "Pricing Policy"** — insert as its own group right before the `"Cart"` group. **`enable_pricing_policy` must default to `true`.**
+**1c. New group "Pricing Policy"** — insert as its own group right before the `"Cart"` group. **`enable_pricing_policy` must default to `true`, and `pricing_policy_alignment` must be a `select` (Left / Center / Right / Justify) that defaults to `justify`** — Shopify's `text_alignment` type has no justify option, so don't use it.
 ```json
 {
   "name": "Pricing Policy",
@@ -156,11 +156,29 @@ Impact's schema uses plain English labels (no `t:` keys) — keep that style.
       "visible_if": "{{ settings.enable_pricing_policy }}"
     },
     {
-      "type": "text_alignment",
+      "type": "select",
       "id": "pricing_policy_alignment",
       "label": "Content alignment",
       "info": "Aligns the popup content only. The heading and subheading stay left aligned.",
-      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        },
+        {
+          "value": "justify",
+          "label": "Justify"
+        }
+      ],
+      "default": "justify",
       "visible_if": "{{ settings.enable_pricing_policy }}"
     }
   ]
@@ -257,7 +275,7 @@ In the `{%- when 'price' -%}` block (and in any copy of `product-info` that has 
           {%- render 'pricing-policy-modal', id: pricing_policy_id -%}
         {%- endif -%}
 ```
-`enable_pricing_policy` defaults to **true**, so the link + popup show right after push on products with a compare-at price. Note: if the store already saved this setting as off, the saved value wins — tick it in the Theme Editor. When the setting is off (or no variant has a compare-at price) nothing is output: no link, no popup markup.
+`enable_pricing_policy` defaults to **true**, so the link + popup show right after push on products with a compare-at price. Note: if the store already saved this setting as off, the saved value wins — tick it in the Theme Editor. The same goes for Content alignment: a saved `left` stays until you pick **Justify**. When the setting is off (or no variant has a compare-at price) nothing is output: no link, no popup markup.
 
 ## Step 5 — Sale badge (`snippets/product-badges.liquid`)
 
@@ -378,7 +396,7 @@ Supported variables
     {%- endif -%}
 
     {%- if settings.pricing_policy_content != blank -%}
-      <div class="pricing-policy-modal__text prose pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'left' }}">
+      <div class="pricing-policy-modal__text prose pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'justify' }}">
         {{- settings.pricing_policy_content -}}
       </div>
     {%- endif -%}
@@ -750,6 +768,11 @@ compare-at-price[hidden] + .pricing-policy__button {
   text-align: right;
 }
 
+.pricing-policy-modal__text--justify,
+.pricing-policy-modal__text--justify * {
+  text-align: justify;
+}
+
 @media screen and (max-width: 699px) {
   .pricing-policy-modal__heading {
     font-size: 22px;
@@ -829,7 +852,7 @@ Skip partial override files that only hold a few keys and fall back to `en.defau
 - **On** + variant with compare-at price → 30px Roobert Bold red price | 18px grey struck compare-at with `Comp value ⓘ` (12px) right under it | red 53×31 Sale badge (16px Roobert SemiBold); all vertically centered (matches `dash-Option-3.svg`). DevTools: computed `font-family` is the Roobert family and `font-weight` is 400 (no faux bold).
 - Switch to a variant **without** compare-at price → compare-at, link and Sale badge disappear, price turns the Regular price color; back to a sale variant → they come back.
 - Click `Comp value` → popup fades in centered, 732×377 white card, 25px radius, "Pricing Policy" 25px (title case), bold "Comparable Value", 16px/25px paragraph (matches `Dash-Pop-up.svg`); page behind doesn't scroll; popup is above the header/sticky bar. Closes with X, overlay click and Esc; focus returns to the link.
-- Popup heading blank → translated "Pricing Policy"; subheading blank → hidden; Content alignment changes only the paragraph.
+- Popup heading blank → translated "Pricing Policy"; subheading blank → hidden; Content alignment offers Left / Center / Right / Justify, is **Justify** by default, and changes only the paragraph (the last line of justified text stays left).
 - Product cards (incl. `#custom-collection`): price colors applied, red Sale badge in the card badge list next to any custom metafield badge (not on top of it); card font sizes unchanged.
 - Product page: the hidden sold-out/discount badges stay hidden; the `compare-price-custom` metafield text still shows where it did.
 - Theme settings → Colors → Price color / Sale badge colors change the storefront.
